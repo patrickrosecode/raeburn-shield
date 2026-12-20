@@ -3,6 +3,9 @@ name: Update and publish
 on:
   push:
     branches: [main]
+  schedule: # times are UTC
+    - cron: '17 6 * * *'         # every morning
+    - cron: '47 12-23 * * 5,6,0' # hourly through Friday, Saturday and Sunday afternoons and evenings
   workflow_dispatch:
     inputs:
       accept:

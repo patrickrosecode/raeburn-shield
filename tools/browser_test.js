@@ -1,6 +1,6 @@
 // Drives the real site in headless Chrome: screenshots, console errors and key interactions.
 const { spawn } = require('child_process'), fs = require('fs'), path = require('path');
-const out = process.argv[2], only = process.argv[3], url = 'file://' + encodeURI(path.resolve(__dirname, '../site/index.html'));
+const out = process.argv[2], only = process.argv[3], url = process.env.SITE_URL || 'file://' + encodeURI(path.resolve(__dirname, '../site/index.html'));  // SITE_URL tests the live site
 const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + path.join(out, '../chrome'), '--no-first-run', '--hide-scrollbars', '--allow-file-access-from-files', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
 const ws = new Promise((ok, no) => { let b = ''; chrome.stderr.on('data', d => { b += d; const m = b.match(/ws:\/\/\S+/); if (m) ok(m[0]); }); chrome.on('exit', () => no(new Error('chrome exited ' + b.slice(0, 300)))); });
 const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.exit(2); }, 280000);
