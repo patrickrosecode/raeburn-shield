@@ -1,0 +1,10 @@
+{
+ "exclude": [
+  {"date": "1985-10-19", "pair": ["FRA", "JPN"], "why": "France did not treat these 1985 games as full Tests; only Japan's list has them"},
+  {"date": "1985-10-26", "pair": ["FRA", "JPN"], "why": "as above"}
+ ],
+ "fix": [
+  {"g": "w", "date": "2014-02-07", "pair": ["IRE", "WAL"], "hilo": [14, 6], "source": "https://www.rte.ie/sport/six-nations/2014/0207/502999-ireland-women-wales-women"},
+  {"g": "w", "date": "2015-02-06", "pair": ["ENG", "WAL"], "newdate": "2015-02-08", "source": "https://en.wikipedia.org/wiki/2015_Women's_Six_Nations_Championship"}
+ ]
+}

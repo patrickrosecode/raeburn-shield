@@ -1,0 +1,83 @@
+name: Update and publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      accept:
+        description: Publish even if a safety check objects
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency: # one at a time, so two runs can't publish over each other
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Bring back the pages downloaded last time
+        if: github.event_name != 'push'
+        uses: actions/cache/restore@v6
+        with:
+          path: tools/.cache
+          key: wikipedia-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: wikipedia-
+
+      - name: Fetch new results and check them
+        id: update
+        if: github.event_name != 'push'
+        env:
+          ACCEPT: ${{ inputs.accept && '--accept' || '' }}
+        timeout-minutes: 40 # stops before the whole job does, so the next step can still keep what was downloaded
+        run: python tools/update.py $ACCEPT
+
+      - name: Keep the downloaded pages for next time # even half of them, so a slow first run carries on next time
+        if: always() && github.event_name != 'push' && hashFiles('tools/.cache/revisions.json') != ''
+        uses: actions/cache/save@v6
+        with:
+          path: tools/.cache
+          key: wikipedia-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Set up the website
+        if: github.event_name == 'push' || steps.update.outputs.changed == 'true'
+        uses: actions/configure-pages@v6
+      - name: Pack the website
+        if: github.event_name == 'push' || steps.update.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - name: Publish it
+        id: deploy
+        if: github.event_name == 'push' || steps.update.outputs.changed == 'true'
+        uses: actions/deploy-pages@v5
+
+      - name: Save the new data # last, so that if publishing fails the next run sees the change again and retries
+        if: steps.update.outputs.changed == 'true'
+        env:
+          WHAT: ${{ steps.update.outputs.what }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/data.js tools/expected.json
+          git commit -m "Update results: $WHAT"
+          git push
