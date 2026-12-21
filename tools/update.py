@@ -67,6 +67,8 @@ def main():
         subprocess.run([sys.executable, os.path.join(HERE, 'export.py')], check=True, stdout=subprocess.DEVNULL)
         try: subprocess.run([sys.executable, os.path.join(HERE, 'places.py')], check=True, timeout=900, stdout=subprocess.DEVNULL)  # places any new grounds on the map
         except Exception as e: print('Grounds not looked up this time (the map keeps what it had):', e)
+        try: subprocess.run([sys.executable, os.path.join(HERE, 'special.py')], check=True, timeout=600, stdout=subprocess.DEVNULL)  # the holders' defeats by the Lions, the Barbarians and clubs
+        except Exception as e: print('Beaten-but-kept-it list not refreshed (the site keeps what it had):', e)
         new, now = load(), json.load(open(EXPECT))
         bad = problems(old, new, was, now, today)
         if bad and '--accept' not in sys.argv: stop('NOT PUBLISHED. The site still shows the last good data.\n - ' + '\n - '.join(bad), 1)

@@ -23,7 +23,7 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   await js("['shield-features', 'shield-period'].forEach(k=>localStorage.removeItem(k)); Object.keys(localStorage).filter(k=>k.startsWith('shield-quiz')).forEach(k=>localStorage.removeItem(k))");
   await send('Page.reload'); await new Promise(r => setTimeout(r, 500)); await until("document.querySelector('#who')", 8000);  // start as a new visitor would
   // every new page, on a laptop and a phone: a heading, nothing wider than the screen, no broken text, easy to read
-  const pages = ['more', 'records', 'table', 'table/rate', 'challengers', 'streaks', 'streaks/winless', 'decades', 'handovers', 'handovers/NZL/RSA', 'both', 'day/03-17', 'day/02-29', 'map', 'map/1905-12-16', 'quiz', 'quiz/practice', 'machine', 'chances', 'best', 'finder', 'compare', 'calendar', 'alerts', 'embed', 'features', 'ground/0', 'nation/NZL', 'h2h/ENG/SCO'];
+  const pages = ['more', 'records', 'table', 'table/rate', 'challengers', 'streaks', 'streaks/winless', 'decades', 'handovers', 'handovers/NZL/RSA', 'both', 'day/03-17', 'day/02-29', 'map', 'map/1905-12-16', 'quiz', 'quiz/practice', 'beaten', 'machine', 'chances', 'best', 'finder', 'compare', 'calendar', 'alerts', 'embed', 'features', 'ground/0', 'nation/NZL', 'h2h/ENG/SCO'];
   for (const [w, h, n] of [[1280, 860, 'laptop'], [390, 844, 'phone']]) {
     await size(w, h);
     for (const g of ['m', 'w']) for (const p of pages) {
@@ -60,6 +60,22 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   ok(await crest() === logos.m[code], 'the shield shows the holder\'s logo: ' + now + ', ' + await crest());
   await go('#/w/date/1989-03-04'); await new Promise(r => setTimeout(r, 300)); ok(await crest() === '' && /Great ?Britain/.test(await js("document.querySelector('#dial .cn').textContent")), 'Great Britain, with no logo, keeps its name alone');
   await js("ShieldApp.tryFeature('logos', false)"); await go('#/m/more'); await go('#/m'); await new Promise(r => setTimeout(r, 300)); ok(await crest() === '', 'no logo when logos are switched off');
+  await js("localStorage.removeItem('shield-features')"); await send('Page.reload'); await new Promise(r => setTimeout(r, 500)); await until("document.querySelector('#who')", 8000);
+  // union emblems on player and nation pages and in the players table
+  const mccaw = await js("ShieldApp.D.players.findIndex(p => p[0] === 'Richie McCaw')");
+  await go('#/m/player/' + mccaw); ok(await js("document.querySelector('.card-top .emblem img').getAttribute('src')") === logos.m.NZL, 'a player page shows the union emblem');
+  await go('#/m/nation/NZL'); ok(await js("!!document.querySelector('.titled .emblem img') && /New Zealand/.test(document.querySelector('h1').textContent)"), 'a nation page shows the union emblem beside its name');
+  await go('#/m/players'); ok(await js("document.querySelectorAll('#plist .emblem img').length >= 20"), 'the players table shows each player\'s union emblem');
+  // beaten, but kept the shield: only matches while that nation held it, on the page, nation pages and player pages
+  ok(await js("(()=>{const l=ShieldApp.beaten('m');return l.length>20&&l.every(x=>x.reign.team===x.t&&x.reign.from<=x.d&&(!x.reign.to||x.d<x.reign.to)&&/^[LD]$/.test(x.r))})()"), 'every listed match came while that nation held the shield: ' + await js("ShieldApp.beaten('m').length"));
+  ok(await js("ShieldApp.beaten('m').some(x=>x.d==='1973-01-27'&&x.t==='NZL'&&x.o==='Barbarians'&&x.s[0]===11&&x.s[1]===23)"), 'the Barbarians\' 23–11 win over New Zealand in 1973 is there');
+  await go('#/m/beaten'); ok(await js("document.querySelectorAll('table.beaten tbody tr').length") === await js("ShieldApp.beaten('m').length"), 'the page lists them all');
+  await js("[...document.querySelectorAll('.chips .chip')].find(b=>b.dataset.k==='lions').click()"); ok(await js("[...document.querySelectorAll('table.beaten tbody tr')].every(r=>/Lions/.test(r.textContent))&&document.querySelectorAll('table.beaten tbody tr').length>3"), 'the Lions filter shows only the Lions');
+  await go('#/m/nation/NZL'); ok(await js("/Barbarians/.test(document.querySelector('.beatensec').textContent)"), 'New Zealand\'s page lists its defeats by the Barbarians');
+  const jenkins = await js("ShieldApp.D.players.findIndex(p => p[0] === 'Neil Jenkins' && p[1] === 'WAL')");
+  await go('#/m/player/' + jenkins); ok(await js("/Played for the British & Irish Lions when they beat South Africa 18–15, the holders/.test(document.querySelector('.beatensec').textContent)"), 'a Lion\'s page shows the holders they beat');
+  await go('#/w/beaten'); ok(await js("/haven’t found any/.test(document.querySelector('.page').textContent)"), 'the women\'s page says when there are none');
+  await js("ShieldApp.tryFeature('beaten', false)"); await go('#/m/more'); await go('#/m/nation/NZL'); ok(!await js("document.querySelector('.beatensec')"), 'the section goes when switched off');
   await js("localStorage.removeItem('shield-features')"); await send('Page.reload'); await new Promise(r => setTimeout(r, 500)); await until("document.querySelector('#who')", 8000);
   // the daily quiz: the same five questions all day, answers are marked, the score is kept
   await go('#/m/quiz'); const q1 = await js("document.querySelector('h1.q').textContent"); await go('#/m'); await go('#/m/quiz'); ok(await js("document.querySelector('h1.q').textContent") === q1, 'the same first question on a second visit: ' + q1);

@@ -50,7 +50,7 @@
   }
 
   // ---- the evidence each question shows
-  function logo(g, t) { var f = A.on('logos') && window.ShieldLogos && ShieldLogos[g] && ShieldLogos[g][t]; return f ? '<img class="qlogo" src="' + f + '" alt="">' : '<span class="qlogo none"></span>'; }
+  function logo(g, t) { var f = A.on('logos') && window.ShieldLogos && ShieldLogos[g] && ShieldLogos[g][t]; return f ? '<span class="qlogo"><img src="' + f + '" alt=""></span>' : '<span class="qlogo none"></span>'; }
   // a scoreboard; hide is 'home', 'away' or 'score' for the blank, lit marks what was just filled in
   function board(m, g, hide, meta, lit) {
     function row(t, pts, side) {

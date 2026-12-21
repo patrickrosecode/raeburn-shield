@@ -7,8 +7,8 @@ The shields were created by Dave Algie. Their official home is [raeburnandutrech
 - `tools/update.py` fetches pages edited on Wikipedia, rebuilds `site/data.js`, and puts the old data back if anything looks wrong.
 - `.github/workflows/publish.yml` runs that every morning, and hourly on Friday, Saturday and Sunday afternoons and evenings.
 
-Each run also looks up any new ground (`tools/places.py`) and rewrites the calendars, the alerts feeds and the
-current-holder box (`tools/feeds.js`).
+Each run also looks up any new ground (`tools/places.py`), adds any new defeat of a nation by the Lions, the Barbarians,
+an invitation side or a club (`tools/special.py`), and rewrites the calendars, the alerts feeds and the current-holder box (`tools/feeds.js`).
 
 ## Hiding features
 
@@ -38,4 +38,8 @@ at its town, with no link. To correct one, edit its line in `tools/places.json` 
 Team logos (`site/logos/`, 256 x 256 PNG) come from each team's Wikipedia infobox; `tools/logos.json` lists every file and its licence.
 Most are shown on Wikipedia as non-free logos, and all are trademarks of their unions: they are not covered by the CC BY-SA licence above.
 To take them off the site, add `'logos'` to the list in `site/features.js`.
+`site/special.js` lists the matches nations lost or drew against sides that aren't nations, read by `tools/special.py` from
+Wikipedia's tour pages and its pages on the Lions and the Barbarians. The site shows those that came while that nation held the shield.
+Each run adds new finds and keeps the old ones; to build it again from scratch, run `python3 tools/special.py --fresh`.
+A wrong date in a source page can be put right in the script's `FIX` list.
 The world map is drawn from [Natural Earth](https://www.naturalearthdata.com/) land (public domain) by `tools/world.py`.
