@@ -20,7 +20,8 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   const contrast = require('./contrast.js');
   fs.mkdirSync(out, { recursive: true });
   await size(1280, 860); await send('Page.navigate', { url: url + '#/m' }); await until("document.querySelector('#who')", 8000);
-  await js("localStorage.removeItem('shield-features'); Object.keys(localStorage).filter(k=>k.startsWith('shield-quiz')).forEach(k=>localStorage.removeItem(k))");
+  await js("['shield-features', 'shield-period'].forEach(k=>localStorage.removeItem(k)); Object.keys(localStorage).filter(k=>k.startsWith('shield-quiz')).forEach(k=>localStorage.removeItem(k))");
+  await send('Page.reload'); await new Promise(r => setTimeout(r, 500)); await until("document.querySelector('#who')", 8000);  // start as a new visitor would
   // every new page, on a laptop and a phone: a heading, nothing wider than the screen, no broken text, easy to read
   const pages = ['more', 'records', 'table', 'table/rate', 'challengers', 'streaks', 'streaks/winless', 'decades', 'handovers', 'handovers/NZL/RSA', 'both', 'day/03-17', 'day/02-29', 'map', 'map/1905-12-16', 'quiz', 'quiz/practice', 'machine', 'chances', 'best', 'finder', 'compare', 'calendar', 'alerts', 'embed', 'features', 'ground/0', 'nation/NZL', 'h2h/ENG/SCO'];
   for (const [w, h, n] of [[1280, 860, 'laptop'], [390, 844, 'phone']]) {
@@ -79,7 +80,9 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
     await go('#/m/map'); ok(await js("document.querySelectorAll('#mdots circle').length>100"), 'the map shows ' + await js("document.querySelectorAll('#mdots circle').length") + ' grounds');
     const at = await js("+document.querySelector('#mrange').value"); await js("document.querySelector('#mplay').click()"); await new Promise(r => setTimeout(r, 1500)); await js("document.querySelector('#mplay').click()");
     ok(await js("+document.querySelector('#mrange').value") !== at, 'Play moves the shield on the map');
-    await go('#/m/map/1905-12-16'); ok(await js("document.documentElement.dataset.era==='s'&&/Wales/.test(document.querySelector('#mcap').textContent)"), 'the map opens on a date, dressed for its time'); await shot('map-1905', 1200);
+    await go('#/m/map/1905-12-16'); ok(await js("document.documentElement.dataset.era==='n'&&/Wales/.test(document.querySelector('#mcap').textContent)"), 'the map opens on a date, in the standard look');
+    await js("document.querySelector('#mpswitch .period').click()"); ok(await js("document.documentElement.dataset.era==='s'"), 'its switch dresses it for its time'); await shot('map-1905', 1200);
+    await js("document.querySelector('#mpswitch .period').click()"); ok(await js("document.documentElement.dataset.era==='n'"), 'and back');
   } else console.log('skip the map: no grounds placed yet');
   ok(!errors.length, 'no console errors ' + errors.slice(0, 5).join(' | ')); clearTimeout(kill); chrome.kill(); process.exit(bad ? 1 : 0);
 })().catch(e => { console.log('ERROR', e.message); chrome.kill(); process.exit(1); });

@@ -126,12 +126,12 @@
   function showTip(e, html) { tip.innerHTML = html; tip.hidden = false; var w = tip.offsetWidth, h = tip.offsetHeight; tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, e.clientX - w / 2)) + 'px'; tip.style.top = (e.clientY - h - 16 < 4 ? e.clientY + 20 : e.clientY - h - 16) + 'px'; }
   function reignTip(r, g) { return '<strong>' + esc(nm(r.team)) + '</strong><br>' + date(r.from) + ' to ' + (r.to ? date(r.to) : 'now') + '<br>' + span(r.from, r.to || now(g)) + ', ' + plural(r.defences, 'defence'); }
 
-  // ---------- the look of each period. The page is dressed for the date being shown.
+  // ---------- the look of each period. With the switch on, the page is dressed for the date being shown.
   var LOOK = window.ShieldLooks, lookOf = LOOK.at; // the list of looks and their dates is in looks.js
-  var period = true; try { period = localStorage.getItem('shield-period') !== 'off'; } catch (e) { /* fine without */ }
+  var period = false; try { period = localStorage.getItem('shield-period') === 'on'; } catch (e) { /* fine without */ } // the modern look unless the reader turns the period looks on
   function look(d) { return period && d ? lookOf(d)[1] : 'n'; }
   function dress(d) { var e = look(d); if (document.documentElement.dataset.era !== e) document.documentElement.dataset.era = e; }
-  function periodSwitch(d) { return '<label class="check"><input type="checkbox" class="period"' + (period ? ' checked' : '') + '><span>Change the look with the date' + (period && d && lookOf(d)[1] !== 'n' ? ' (now: ' + lookOf(d)[2] + ')' : '') + '</span></label>'; }
+  function periodSwitch(d) { return '<label class="check"><input type="checkbox" role="switch" class="period"' + (period ? ' checked' : '') + '><span>Change the look with the date' + (period && d && lookOf(d)[1] !== 'n' ? ' (now: ' + lookOf(d)[2] + ')' : '') + '</span></label>'; }
   document.addEventListener('change', function (e) { if (!e.target.classList.contains('period')) return; period = e.target.checked; try { localStorage.setItem('shield-period', period ? 'on' : 'off'); } catch (x) { /* fine without */ } if (cur.redress) cur.redress(); });
 
   // ---------- pages

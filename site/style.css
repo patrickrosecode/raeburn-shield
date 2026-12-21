@@ -96,6 +96,11 @@ nav.main a[aria-current] { border-color: var(--ink); font-weight: 600; }
 .controls .field { margin-top: 4px; color: var(--ink); }
 .check { display: inline-flex; gap: 8px; align-items: center; min-height: 32px; font-size: .9375rem; cursor: pointer; }
 .check input { width: 18px; height: 18px; margin: 0; flex: none; accent-color: var(--ink); }
+/* the period-look switch: a track with a knob, drawn in the text colour so it shows on any kit or period */
+.check input.period { appearance: none; -webkit-appearance: none; width: 40px; height: 22px; border: 2px solid currentColor; border-radius: 11px; cursor: pointer;
+  background: radial-gradient(circle at 9px 50%, currentColor 5.5px, transparent 6.5px); }
+.check input.period:checked { background: radial-gradient(circle at 27px 50%, currentColor 5.5px, transparent 6.5px), color-mix(in srgb, currentColor 35%, transparent); }
+.check input.period:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .dialbox { grid-area: dial; min-width: 0; position: relative; }
 .hint { text-align: center; margin: 10px auto 0; font-size: .9375rem; max-width: none !important; }
 

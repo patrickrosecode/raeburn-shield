@@ -18,6 +18,7 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   const shot = async (name, full) => { const p = { format: 'png' }; if (full) { const m = await send('Page.getLayoutMetrics'); p.captureBeyondViewport = true; p.clip = { x: 0, y: 0, width: m.cssContentSize.width, height: Math.min(full, m.cssContentSize.height), scale: 1 }; } fs.writeFileSync(path.join(out, name + '.png'), Buffer.from((await send('Page.captureScreenshot', p)).data, 'base64')); };
   let bad = 0; const ok = (c, t) => { console.log((c ? 'ok   ' : 'FAIL ') + t); if (!c) bad++; };
   await size(1280, 860); await send('Page.navigate', { url }); await until("document.readyState==='complete' && !!document.querySelector('#who')"); await js('document.fonts.ready.then(()=>1)');
+  await js("localStorage.removeItem('shield-period')"); await send('Page.reload'); await new Promise(r => setTimeout(r, 500)); await until("document.readyState==='complete' && !!document.querySelector('#who')"); await js('document.fonts.ready.then(()=>1)');  // start as a new visitor would
   const who = () => js("document.querySelector('#who').textContent"), when = () => js("document.querySelector('#when').textContent");
   if (errors.length) console.log('PAGE ERRORS', errors.slice(0, 3));
   ok(await who() === 'Ireland', 'home opens on Ireland'); await shot('home', 1500);
@@ -44,6 +45,7 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   const looks = { n: '2015-10-10', w: '1999-10-15', t: '1987-06-20', k: '1970-08-29', m: '1958-09-20', f: '1934-08-11', s: '1905-12-16', v: '1890-03-01' };
   const turns = [['1899-12-31', 'v'], ['1900-01-01', 's'], ['1927-10-05', 's'], ['1927-10-06', 'f'], ['1939-09-02', 'f'], ['1939-09-03', 'm'], ['1959-12-31', 'm'], ['1960-01-01', 'k'], ['1973-12-31', 'k'], ['1974-01-01', 't'], ['1994-12-31', 't'], ['1995-01-01', 'w'], ['2009-01-01', 'n']];
   ok(await js(`(${JSON.stringify(turns)}).every(x=>ShieldLooks.at(x[0])[1]===x[1])`), 'every look starts on its real date');
+  await go('#/m/date/1890-03-01'); await settle(); ok(await era() === 'n', 'a new visitor sees the standard look, even in 1890'); await js("document.querySelector('.period').click()"); ok(await era() === 'v', 'the switch turns the period looks on');
   for (const [k, d] of Object.entries(looks)) { await go('#/m/date/' + d); await settle(); ok(await era() === k, d + ' looks like ' + k + ': ' + await who()); await shot('era-' + k, 1000); }
   await js("document.querySelector('.period').click()"); ok(await era() === 'n', 'period look can be switched off'); await js("document.querySelector('.period').click()"); ok(await era() === 'v', 'and back on');
   // the holder's name keeps one size through each look, whoever holds it (it used to grow and shrink, e.g. Scotland v England in the 1800s)
