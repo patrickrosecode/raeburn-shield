@@ -777,6 +777,20 @@ table.switches td { vertical-align: middle; }
   table.machine .pick { padding: 6px 8px; }
 }
 /* beaten, but kept the shield */
-.beaten .src { margin-left: 6px; font-size: .85em; }
 .beatenlist { list-style: none; padding: 0; margin: 0 0 12px; }
 .beatenlist li { display: flex; align-items: center; gap: 4px; padding: 10px 0; border-top: 1px solid var(--line); }
+.beaten .src, .lionst .src { margin-left: 6px; font-size: .85em; }
+.lions .tour { margin-top: 32px; }
+.lions .tour h2 { margin-bottom: 4px; }
+.lions .tour p { margin: 0 0 8px; max-width: 70ch; }
+.lionst { table-layout: fixed; min-width: 640px; }
+.lionst th:nth-child(1) { width: 15%; } .lionst th:nth-child(2) { width: 30%; } .lionst th:nth-child(3) { width: 9%; } .lionst th:nth-child(4) { width: 9%; }
+.lions #lcsv { margin-top: 24px; }
+@media (max-width: 560px) {
+  .lionst { min-width: 0; }
+  .lionst th:nth-child(1) { width: 30%; } .lionst th:nth-child(2) { width: 40%; } .lionst th:nth-child(3), .lionst th:nth-child(4) { width: 15%; }
+  .lionst th:nth-child(5), .lionst td:nth-child(5) { display: none; }
+  .lionst .tag { display: none; }
+  .lionst tr.held td:nth-child(2)::after { content: ' (holders)'; color: var(--soft); font-size: .85em; }
+  .titled h1 { flex: 1 1 0; min-width: 8ch; }
+}

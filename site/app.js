@@ -219,8 +219,12 @@
     return SHIELDS[g].name + ': who holds it, and who held it on any day since ' + y0;
   };
 
+  // other scripts' pages a search can lead to: { rx (tested on the folded text), path(g, q), title, about, feat }
+  var FINDS = [];
+  function finds(text, q, g) { var t = Q.fold(text); return FINDS.filter(function (f) { return on(f.feat) && f.rx.test(t); }).map(function (f) { return { href: '#/' + g + '/' + f.path(g, q), title: f.title, about: f.about }; }); }
   pages.search = function (g, args) {
-    var text = args.join('/'), q = Q.parse(text, D.teams, local()), words = q.rest ? q.rest.split(' ') : [], notes = [], html = '';
+    var text = args.join('/'), q = Q.parse(text, D.teams, local()), words = q.rest ? q.rest.split(' ') : [], notes = [], html = '', fx = finds(text, q, g);
+    fx.forEach(function (f) { html += '<div class="answer" style="--a:var(--soft)"><div class="big"><a href="' + f.href + '">' + esc(f.title) + '</a></div><p>' + esc(f.about) + '</p></div>'; });
     el('q').value = text;
     var ps = words.length ? players(g).list.filter(function (p) { return Q.nameHit(words, p.name) && (!q.nations.length || q.nations.indexOf(p.team) > -1); }).sort(function (a, b) { return b.n - a.n; }) : [];
     var inVenue = words.length ? M[g].some(function (m) { return Q.venueHit(words, m.venue); }) : false, scope = args.all ? 'all' : 'shield';
@@ -256,7 +260,7 @@
       html += '<div class="head" style="margin-top:28px"><h2>' + (sh.length ? plural(sh.length, 'shield match', 'shield matches') : 'No shield matches') + (notes.length ? ': ' + esc(notes.join(', ')) : '') + '</h2>' + (q.nations.length === 2 ? '<a href="#/' + g + '/h2h/' + q.nations.join('/') + '">Open the full head-to-head</a>' : q.nations.length === 1 ? '<a href="#/' + g + '/nation/' + q.nations[0] + '">Open ' + esc(nm(q.nations[0])) + '’s page</a>' : '') + '</div>';
       if (list.length !== sh.length) html += '<div class="chips"><button type="button" data-s="shield" aria-pressed="true">Shield matches (' + num(sh.length) + ')</button><button type="button" data-s="all" aria-pressed="false">All Tests (' + num(list.length) + ')</button></div>';
       html += '<div id="list" style="margin-top:12px"></div>';
-    } else if (words.length && !ps.length && !inVenue) {
+    } else if (words.length && !ps.length && !inVenue && !fx.length) {
       var og = g === 'm' ? 'w' : 'm', ot = players(og).list.filter(function (p) { return Q.nameHit(words, p.name); });
       html += '<p class="lede">Nothing matched “' + esc(q.rest) + '” in the ' + SHIELDS[g].name + '.</p>' + (ot.length ? '<p><a href="#/' + og + '/search/' + encodeURIComponent(text) + '">' + esc(ot[0].name) + ' played for the ' + SHIELDS[og].name + '. Switch to that shield</a></p>' : '<p class="soft">Players appear here only when a line-up or scorer list confirms they took the field in a shield match. Records are thin before 2000.</p>');
     }
@@ -635,6 +639,7 @@
     if (q.day && q.day >= start(g) && q.day <= now(g)) { var r = S.at(H[g], q.day); picks.unshift(['#/' + g + '/date/' + q.day, sw(r.team) + '<b>' + esc(nm(r.team)) + '</b>', 'held the shield on ' + date(q.day)]); }
     if (q.nations.length === 2) picks.unshift(['#/' + g + '/h2h/' + q.nations.join('/'), '<b>' + esc(q.nations.map(nm).join(' v ')) + '</b>', 'Head-to-head']);
     if (q.nations.length === 1 && !q.rest) picks.unshift(['#/' + g + '/nation/' + q.nations[0], sw(q.nations[0]) + '<b>' + esc(nm(q.nations[0])) + '</b>', 'Nation']);
+    finds(text, q, g).reverse().forEach(function (f) { picks.unshift([f.href, '<b>' + esc(f.title) + '</b>', esc(f.about)]); });
     picks.push(['#/' + g + '/search/' + encodeURIComponent(text), 'Search for “' + esc(text) + '”', '']);
     sug.innerHTML = picks.map(function (p, i) { return '<a id="sg' + i + '" role="option" aria-selected="false" tabindex="-1" href="' + p[0] + '"><span>' + p[1] + '</span><span class="soft">' + p[2] + '</span></a>'; }).join('');
     sug.hidden = false; el('q').setAttribute('aria-expanded', 'true');
@@ -656,7 +661,7 @@
   });
   // the other scripts (map, quiz and the rest) add their pages through this, then the first page is drawn
   window.ShieldApp = { D: D, S: S, Q: Q, SHIELDS: SHIELDS, M: M, H: H, F: F, STEP: STEP, cur: cur, pages: pages, NAV: NAV, PARENT: PARENT, KEEP: KEEP, NEEDS: NEEDS, FEATURES: FEATURES, on: on, feature: feature, hook: hook, tryFeature: tryFeature, app: app,
-    el: el, esc: esc, nm: nm, pad: pad, local: local, num: num, plural: plural, MON: MON, WD: WD, date: date, span: span, kit: kit, emblem: emblem, ink: ink, lum: lum, vars: vars, sw: sw, team: team, opts: opts, now: now, start: start,
+    el: el, esc: esc, nm: nm, pad: pad, local: local, num: num, plural: plural, MON: MON, WD: WD, date: date, span: span, kit: kit, emblem: emblem, FINDS: FINDS, ink: ink, lum: lum, vars: vars, sw: sw, team: team, opts: opts, now: now, start: start,
     scoreOf: scoreOf, outcome: outcome, row: row, table: table, story: story, totals: totals, showTip: showTip, reignTip: reignTip, look: look, dress: dress, periodSwitch: periodSwitch, players: players, scorers: scorers,
     matchCard: matchCard, worth: worth, nations: nations, sideName: sideName, reignTable: reignTable, playerTable: playerTable, coverage: coverage, route: route, stop: stop, LOOK: LOOK };
   document.addEventListener('DOMContentLoaded', function () { load(); rebuild(); route(); });

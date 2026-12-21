@@ -2,7 +2,7 @@
    Example: window.ShieldHidden = ['quiz', 'chances'];
 
    Pages in the menu    players, h2h (head-to-head), whatif, next (my team's next chance), map, quiz, admin (add a result)
-   History              decades, handovers, both, history (year by year on nation pages), rivalry (on head-to-heads), grounds, day (on this day), beaten (beaten but kept the shield: on its page, nation pages and player pages)
+   History              decades, handovers, both, history (year by year on nation pages), rivalry (on head-to-heads), grounds, day (on this day), beaten (beaten but kept the shield: on its page, nation pages and player pages), lions (the Lions: every match against a nation, in the menu, on nation and player pages)
    Records and tables   records, counter (this year so far, on the home page), table, challengers, streaks
    Tools                machine (Shield Machine), chances, best (is the holder the best team), finder, compare, csv (spreadsheet buttons)
    Sharing              cards, embed (current-holder box)

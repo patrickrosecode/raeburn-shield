@@ -38,8 +38,8 @@ at its town, with no link. To correct one, edit its line in `tools/places.json` 
 Team logos (`site/logos/`, 256 x 256 PNG) come from each team's Wikipedia infobox; `tools/logos.json` lists every file and its licence.
 Most are shown on Wikipedia as non-free logos, and all are trademarks of their unions: they are not covered by the CC BY-SA licence above.
 To take them off the site, add `'logos'` to the list in `site/features.js`.
-`site/special.js` lists the matches nations lost or drew against sides that aren't nations, read by `tools/special.py` from
-Wikipedia's tour pages and its pages on the Lions and the Barbarians. The site shows those that came while that nation held the shield.
+`site/special.js` lists every match against the British & Irish Lions, and the matches nations lost or drew against other sides that aren't nations, read by `tools/special.py` from
+Wikipedia's tour pages and its pages on the Lions and the Barbarians. The Beaten page shows those that came while that nation held the shield; the Lions page shows every Lions match, won or lost.
 Each run adds new finds and keeps the old ones; to build it again from scratch, run `python3 tools/special.py --fresh`.
 A wrong date in a source page can be put right in the script's `FIX` list.
 The world map is drawn from [Natural Earth](https://www.naturalearthdata.com/) land (public domain) by `tools/world.py`.

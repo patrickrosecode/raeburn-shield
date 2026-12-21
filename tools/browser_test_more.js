@@ -23,7 +23,7 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   await js("['shield-features', 'shield-period'].forEach(k=>localStorage.removeItem(k)); Object.keys(localStorage).filter(k=>k.startsWith('shield-quiz')).forEach(k=>localStorage.removeItem(k))");
   await send('Page.reload'); await new Promise(r => setTimeout(r, 500)); await until("document.querySelector('#who')", 8000);  // start as a new visitor would
   // every new page, on a laptop and a phone: a heading, nothing wider than the screen, no broken text, easy to read
-  const pages = ['more', 'records', 'table', 'table/rate', 'challengers', 'streaks', 'streaks/winless', 'decades', 'handovers', 'handovers/NZL/RSA', 'both', 'day/03-17', 'day/02-29', 'map', 'map/1905-12-16', 'quiz', 'quiz/practice', 'beaten', 'machine', 'chances', 'best', 'finder', 'compare', 'calendar', 'alerts', 'embed', 'features', 'ground/0', 'nation/NZL', 'h2h/ENG/SCO'];
+  const pages = ['more', 'records', 'table', 'table/rate', 'challengers', 'streaks', 'streaks/winless', 'decades', 'handovers', 'handovers/NZL/RSA', 'both', 'day/03-17', 'day/02-29', 'map', 'map/1905-12-16', 'quiz', 'quiz/practice', 'beaten', 'lions', 'lions/RSA', 'machine', 'chances', 'best', 'finder', 'compare', 'calendar', 'alerts', 'embed', 'features', 'ground/0', 'nation/NZL', 'h2h/ENG/SCO'];
   for (const [w, h, n] of [[1280, 860, 'laptop'], [390, 844, 'phone']]) {
     await size(w, h);
     for (const g of ['m', 'w']) for (const p of pages) {
@@ -73,7 +73,22 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   await js("[...document.querySelectorAll('.chips .chip')].find(b=>b.dataset.k==='lions').click()"); ok(await js("[...document.querySelectorAll('table.beaten tbody tr')].every(r=>/Lions/.test(r.textContent))&&document.querySelectorAll('table.beaten tbody tr').length>3"), 'the Lions filter shows only the Lions');
   await go('#/m/nation/NZL'); ok(await js("/Barbarians/.test(document.querySelector('.beatensec').textContent)"), 'New Zealand\'s page lists its defeats by the Barbarians');
   const jenkins = await js("ShieldApp.D.players.findIndex(p => p[0] === 'Neil Jenkins' && p[1] === 'WAL')");
-  await go('#/m/player/' + jenkins); ok(await js("/Played for the British & Irish Lions when they beat South Africa 18–15, the holders/.test(document.querySelector('.beatensec').textContent)"), 'a Lion\'s page shows the holders they beat');
+  await go('#/m/player/' + jenkins); ok(await js("/For the Lions against South Africa, the holders: won 18–15/.test(document.querySelector('.lionssec').textContent) && !document.querySelector('.beatensec')"), 'a Lion\'s page shows the holders they beat, under the Lions');
+  // the Lions: every match against a nation, in the menu, by nation, on nation pages, in search
+  const lions = await js("ShieldApp.special('m').filter(x => x.k === 'lions')");
+  ok(lions.length > 120 && lions.every(x => /^(British|Lions|Anglo)/.test(x.o)) && !lions.some(x => /Golden|Gauteng/.test(x.o)), lions.length + ' Lions matches, none against South Africa\'s Golden Lions');
+  ok(lions.filter(x => x.t === 'NZL' && x.d.startsWith('1971')).map(x => x.r).join('') === 'LWLD' && lions.some(x => x.d === '1971-08-14'), 'the 1971 series in New Zealand, with the fourth Test on 14 August');
+  await go('#/m'); ok(await js("[...document.querySelectorAll('#nav a')].some(a => a.getAttribute('href') === '#/m/lions')"), 'Lions is in the menu');
+  await go('#/m/lions'); ok(await js("document.querySelectorAll('.lionst tbody tr').length") === lions.length && await js("/Won the series against South Africa 2–1/.test(document.getElementById('llist').textContent)"), 'the Lions page lists every match, with the 1997 series won');
+  ok(await js("document.querySelector('.titled .emblem img').getAttribute('src')") === 'logos/BIL.png', 'with the Lions\' emblem');
+  await go('#/m/lions/NZL'); ok(await js("[...document.querySelectorAll('.lionst tbody tr')].every(r => /New Zealand/.test(r.children[1].textContent)) && document.querySelector('.chip[data-f=NZL]').getAttribute('aria-pressed') === 'true'"), 'one nation\'s matches from its address');
+  await js("document.querySelector('.chip[data-f=holders]').click()"); ok(await js("[...document.querySelectorAll('.lionst tbody tr')].every(r => r.classList.contains('held'))"), 'the holders filter shows only matches against the holders');
+  await go('#/m/nation/RSA'); ok(await js("/South Africa have played the Lions 49 times/.test(document.querySelector('.lionssec').textContent)"), 'South Africa\'s page has its record against the Lions');
+  await go('#/m/search/lions'); ok(await js("!!document.querySelector('#app a[href=\"#/m/lions\"]')"), 'searching for lions leads to the page');
+  await go('#/w/lions'); ok(await js("/haven’t played a women’s Test/.test(document.getElementById('app').textContent)"), 'the women\'s Lions page says there are none');
+  await js("ShieldApp.tryFeature('lions', false)"); await go('#/m/more'); await go('#/m/player/' + jenkins); ok(await js("!document.querySelector('.lionssec') && /beat South Africa 18–15, the holders/.test(document.querySelector('.beatensec').textContent)"), 'with the Lions switched off, their wins go back under Beaten');
+  ok(!await js("[...document.querySelectorAll('#nav a')].some(a => a.getAttribute('href') === '#/m/lions')"), 'and Lions leaves the menu');
+  await js("localStorage.removeItem('shield-features')"); await send('Page.reload'); await new Promise(r => setTimeout(r, 500)); await until("document.querySelector('#who')", 8000);
   await go('#/w/beaten'); ok(await js("/haven’t found any/.test(document.querySelector('.page').textContent)"), 'the women\'s page says when there are none');
   await js("ShieldApp.tryFeature('beaten', false)"); await go('#/m/more'); await go('#/m/nation/NZL'); ok(!await js("document.querySelector('.beatensec')"), 'the section goes when switched off');
   await js("localStorage.removeItem('shield-features')"); await send('Page.reload'); await new Promise(r => setTimeout(r, 500)); await until("document.querySelector('#who')", 8000);

@@ -13,21 +13,23 @@
     if (!KEYS) { KEYS = {}; D.players.forEach(function (p, i) { KEYS[p[2] + ':' + (p[3] || p[0] + '|' + p[1])] = i; }); }
     return KEYS[k];
   }
-  var memo = {};
-  // every such match that came while that nation held the shield, oldest first
-  function list(g) {
+  var memo = {}, held = {};
+  // every match in special.js up to today, oldest first, with the reign it fell in and whether that nation held the shield
+  function all(g) {
     if (memo[g]) return memo[g];
     var rs = A.H[g].reigns, out = [];
     ((window.SHIELD_SPECIAL || {})[g] || []).forEach(function (x) {
       var d = x[0], t = x[1], reign = null;
+      if (d > A.now(g)) return;
       for (var i = 0; i < rs.length; i++) if (rs[i].from <= d && (!rs[i].to || d < rs[i].to)) { reign = rs[i]; break; }
-      if (!reign || reign.team !== t || d > A.now(g)) return;
       var ids = function (l) { return (l || []).map(function (k) { return pid(g + ':' + k); }).filter(function (i) { return i != null; }); };
-      out.push({ d: d, t: t, o: x[2], k: x[3], s: x[4], r: x[5], v: x[6], w: x[7], p: x[8], mine: ids(x[9]), theirs: ids(x[10]), reign: reign });
+      out.push({ d: d, t: t, o: x[2], k: x[3], s: x[4], r: x[5], v: x[6], w: x[7], p: x[8], lineups: !!x[9], mine: ids(x[9]), theirs: ids(x[10]), reign: reign, holders: !!reign && reign.team === t });
     });
     return (memo[g] = out);
   }
-  A.beaten = list;
+  // the ones that came while that nation held the shield and lost or drew
+  function list(g) { return held[g] || (held[g] = all(g).filter(function (x) { return x.holders && x.r !== 'W'; })); }
+  A.special = all; A.beaten = list;
 
   function the(o) { return /^(British|Barbarians|Lions|Pacific Islanders|French Barbarians|World XV|Penguins)/.test(o) ? 'the ' + o : o; }
   function wiki(t, text) { return t ? '<a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(t.replace(/ /g, '_')) + '">' + esc(text || t) + '</a>' : esc(text); }
@@ -39,6 +41,7 @@
         '<td>' + what(x) + '</td><td class="score">' + score(x) + '</td><td>' + SHORT[x.k] + '</td><td>' + esc(x.v || '') + (A.on('wiki') && x.p ? ' <a class="src" href="https://en.wikipedia.org/wiki/' + encodeURIComponent(x.p.replace(/ /g, '_')) + '" title="Source: ' + esc(x.p) + '">Source</a>' : '') + '</td></tr>';
     }).join('') + '</tbody></table></div>';
   }
+  A.the = the; A.wikiLink = wiki;
   var WHY = 'Only a Test between two nations can move the shield, so these results don’t count.';
 
   // ---------- the page: every time, both shields
@@ -72,7 +75,7 @@
   // ---------- on each player's page: for the holders that lost, or for the side that beat them
   A.hook('player', function (g, args) {
     var id = +args[0]; if (!A.on('beaten') || !D.players[id]) return;
-    var l = list(g).filter(function (x) { return x.mine.indexOf(id) > -1 || x.theirs.indexOf(id) > -1; }); if (!l.length) return;
+    var l = list(g).filter(function (x) { return (x.mine.indexOf(id) > -1 || x.theirs.indexOf(id) > -1) && !(x.k === 'lions' && A.on('lions')); }); if (!l.length) return;
     var body = '<ul class="beatenlist">' + l.slice().reverse().map(function (x) {
       var mine = x.mine.indexOf(id) > -1, sc = x.s ? (mine ? x.s[0] + '–' + x.s[1] : x.s[1] + '–' + x.s[0]) : '';
       var line = mine ? 'Played for ' + esc(nm(x.t)) + ', the holders, when they ' + (x.r === 'D' ? 'drew ' + sc + ' with ' : 'lost ' + sc + ' to ') + esc(the(x.o))
