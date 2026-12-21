@@ -68,6 +68,9 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   for (let i = 0; i < 5; i++) { await js("document.querySelector('.opt').click()"); ok(await js("document.querySelectorAll('.opt.right').length===1&&[...document.querySelectorAll('.opt')].every(b=>b.disabled)"), 'question ' + (i + 1) + ' shows the right answer and locks'); await js("(document.querySelector('#qnext')||document.querySelector('.quiz .btn')).click()"); }
   ok(await js("/out of 5/.test(document.querySelector('h1').textContent)"), 'the results: ' + await js("document.querySelector('h1').textContent")); await shot('quiz-done', 1400);
   await go('#/m'); await go('#/m/quiz'); ok(await js("/out of 5/.test(document.querySelector('h1').textContent)"), 'coming back shows the score, not the questions again');
+  ok(await js("(()=>{let hid=0,bad=0;for(let d=1;d<=28;d++){ShieldApp.quiz.round('2027-03-'+String(d).padStart(2,'0'),'y'+d).forEach(q=>{if(/class=\"[^\"]*blank/.test(q.card)){hid++;if(/class=\"[^\"]*blank/.test(q.done))bad++}})}return hid>10&&!bad})()"), 'questions hide one piece of the scoreboard and fill it in once answered');
+  await go('#/m/quiz/practice'); await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'2',bubbles:true}))");
+  ok(await js("(()=>{const b=document.querySelectorAll('.opt')[1];return b.disabled&&/right|wrong/.test(b.className)})()"), 'pressing 2 answers with the second option');
   // shareable cards
   await go('#/m'); await js("[...document.querySelectorAll('.cardbtn')][0].click()"); ok(await until("document.querySelector('#cardbox:not([hidden]) img')&&document.querySelector('#cardbox img').naturalWidth===1080", 6000), 'the home card opens as a 1080 by 1080 picture'); await shot('card', 1100);
   await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}))"); ok(await js("document.querySelector('#cardbox').hidden"), 'Escape closes it');
