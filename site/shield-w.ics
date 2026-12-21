@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Raeburn Shield unofficial//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Utrecht Shield matches
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:w-2027-04-09-CAN-NZL@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Canada v New Zealand (Utrecht Shield match)
+LOCATION:Trafalgar Park\, Nelson
+DESCRIPTION:Pacific Four Series. Canada hold the Utrecht Shield as of 20 D
+ ecember 2026. https://patrickrosecode.github.io/raeburn-shield/#/w/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/w/next
+END:VEVENT
+BEGIN:VEVENT
+UID:w-2027-04-16-NZL-USA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:New Zealand v United States (Could be a Utrecht Shield match)
+LOCATION:Fraser Park\, Timaru
+DESCRIPTION:Pacific Four Series. Canada hold the Utrecht Shield as of 20 D
+ ecember 2026. https://patrickrosecode.github.io/raeburn-shield/#/w/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/w/next
+END:VEVENT
+BEGIN:VEVENT
+UID:w-2027-04-24-AUS-NZL@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Australia v New Zealand (Could be a Utrecht Shield match)
+LOCATION:Suncorp Stadium\, Brisbane
+DESCRIPTION:Pacific Four Series. Canada hold the Utrecht Shield as of 20 D
+ ecember 2026. https://patrickrosecode.github.io/raeburn-shield/#/w/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/w/next
+END:VEVENT
+BEGIN:VEVENT
+UID:w-2027-08-20-AUS-NZL@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Australia v New Zealand (Could be a Utrecht Shield match)
+LOCATION:Palmy Arena\, Palmerston North
+DESCRIPTION:Test match. Canada hold the Utrecht Shield as of 20 December 2
+ 026. https://patrickrosecode.github.io/raeburn-shield/#/w/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/w/next
+END:VEVENT
+END:VCALENDAR

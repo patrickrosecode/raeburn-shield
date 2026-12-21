@@ -1,0 +1,15032 @@
+{
+"(Prince of Wales C.C.), Santiago": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"?": [
+null,
+null,
+"not found",
+""
+],
+"A Malata Ferrol": [
+null,
+null,
+"not found",
+""
+],
+"ANZ National Stadium, Suva": [
+-18.15,
+178.449,
+"ground",
+"HFC Bank Stadium"
+],
+"ANZ National Stadium, Suva, Fiji": [
+-18.15,
+178.449,
+"ground",
+"HFC Bank Stadium"
+],
+"Aachen, Germany": [
+50.776,
+6.084,
+"ground",
+""
+],
+"Aalborg": [
+null,
+null,
+"not found",
+""
+],
+"Aarhus": [
+null,
+null,
+"not found",
+""
+],
+"Aberavon, Wales": [
+51.599,
+-3.802,
+"ground",
+""
+],
+"Aberdeen Sports Ground, Aberdeen": [
+22.25,
+114.172,
+"ground",
+"Aberdeen Sports Ground"
+],
+"Aberdeen Sports Ground, Aberdeen, Hong Kong": [
+22.25,
+114.172,
+"ground",
+"Aberdeen Sports Ground"
+],
+"Aberdeen Sports Ground, Hong Kong": [
+22.25,
+114.172,
+"ground",
+"Aberdeen Sports Ground"
+],
+"Aberdeen Stadium, Hong Kong": [
+22.25,
+114.172,
+"search",
+"Aberdeen Sports Ground"
+],
+"Abovyan, Armenia": [
+null,
+null,
+"not found",
+""
+],
+"Abowjan": [
+null,
+null,
+"not found",
+""
+],
+"Academy of Rugby, Vilnius, Lithuania": [
+null,
+null,
+"not found",
+""
+],
+"Accra Sports Stadium, Accra": [
+null,
+null,
+"not found",
+""
+],
+"Achvala Stadium, Tbilisi": [
+41.722,
+44.792,
+"town",
+""
+],
+"Adcock Stadium, Port Elizabeth": [
+-33.958,
+25.6,
+"town",
+""
+],
+"Adelaide Oval, Adelaide": [
+-34.916,
+138.596,
+"ground",
+"Adelaide Oval"
+],
+"Adelaide Oval, Adelaide (Australia)": [
+-34.916,
+138.596,
+"ground",
+"Adelaide Oval"
+],
+"Adelaide Oval, Adelaide, Australia": [
+-34.916,
+138.596,
+"ground",
+"Adelaide Oval"
+],
+"Adjarabet Arena, Batumi": [
+41.635,
+41.619,
+"ground",
+"Batumi Arena"
+],
+"Adjarabet Arena, Batumi, Georgia": [
+41.635,
+41.619,
+"ground",
+"Batumi Arena"
+],
+"Agronomia Stadium, Iași": [
+47.162,
+27.589,
+"town",
+"Agronomia Stadium"
+],
+"Aia Arena, Kutaisi": [
+42.241,
+42.686,
+"search",
+"Aia Arena (Kutaisi)"
+],
+"Aia Arena, Kutaisi, Georgia": [
+42.241,
+42.686,
+"search",
+"Aia Arena (Kutaisi)"
+],
+"Aia Arena, Kutaissi": [
+42.25,
+42.7,
+"town",
+""
+],
+"Ajax, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Ajinomoto Stadium, Chōfu, Tokyo": [
+35.664,
+139.527,
+"ground",
+"Ajinomoto Stadium"
+],
+"Ajinomoto Stadium, Japan": [
+35.664,
+139.527,
+"ground",
+"Ajinomoto Stadium"
+],
+"Ajinomoto Stadium, Tokyo": [
+35.664,
+139.527,
+"ground",
+"Ajinomoto Stadium"
+],
+"Ajinomoto Stadium, Tokyo, Japan": [
+35.664,
+139.527,
+"ground",
+"Ajinomoto Stadium"
+],
+"Ajinomoto-Stadion, Chōfu": [
+35.664,
+139.527,
+"search",
+"Ajinomoto Stadium"
+],
+"Akademia Wychowania Fizycznego, Warschau": [
+null,
+null,
+"not found",
+""
+],
+"Akçaabat Fatih Stadium, Trabzon, Turkey": [
+41.017,
+39.585,
+"ground",
+"Akçaabat Fatih Stadium"
+],
+"Al Ain Rugby Club, Al-Ain": [
+null,
+null,
+"not found",
+""
+],
+"Al Ain, Dubai": [
+null,
+null,
+"not found",
+""
+],
+"Albacete": [
+38.996,
+-1.856,
+"ground",
+""
+],
+"Albena": [
+null,
+null,
+"not found",
+""
+],
+"Albert Park, Suva": [
+-18.147,
+178.425,
+"search",
+"Albert Park (Suva)"
+],
+"Aldershot Military Stadium": [
+51.265,
+-0.756,
+"ground",
+"Aldershot Military Stadium"
+],
+"Allianz Park, London": [
+51.604,
+-0.224,
+"ground",
+"Barnet Copthall"
+],
+"Allianz Parque, São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"Allianz Riviera, France": [
+43.705,
+7.192,
+"ground",
+"Allianz Riviera"
+],
+"Allianz Riviera, Nice": [
+43.705,
+7.192,
+"ground",
+"Allianz Riviera"
+],
+"Allianz Stadium, Sydney": [
+-33.868,
+151.21,
+"town",
+""
+],
+"Almaty Central Stadium": [
+43.238,
+76.924,
+"ground",
+"Almaty Central Stadium"
+],
+"Almaty Central Stadium, Kazakhstan": [
+43.238,
+76.924,
+"ground",
+"Almaty Central Stadium"
+],
+"Almaty Sports Training Complex, Almaty": [
+43.233,
+76.95,
+"town",
+""
+],
+"Almería": [
+36.842,
+-2.464,
+"ground",
+""
+],
+"Almería, Spain": [
+36.842,
+-2.464,
+"ground",
+""
+],
+"Altenburg": [
+null,
+null,
+"not found",
+""
+],
+"Altrad Stadium, Montpellier": [
+43.593,
+3.85,
+"ground",
+"Septeo Stadium"
+],
+"America First Field, Salt Lake City, USA": [
+40.583,
+-111.893,
+"ground",
+"America First Field"
+],
+"America First Field, Salt Lake City, United States": [
+40.583,
+-111.893,
+"ground",
+"America First Field"
+],
+"America First Field, Sandy": [
+40.583,
+-111.893,
+"ground",
+"America First Field"
+],
+"American Legion Memorial Stadium, Charlotte, North Carolina": [
+35.218,
+-80.828,
+"ground",
+"American Legion Memorial Stadium"
+],
+"Amersfoort": [
+52.15,
+5.383,
+"ground",
+""
+],
+"Amnéville, France": [
+49.261,
+6.143,
+"ground",
+""
+],
+"Amsterdam": [
+52.373,
+4.894,
+"ground",
+""
+],
+"Amsterdam National Stadium, Amsterdam, Netherlands": [
+52.373,
+4.894,
+"town",
+""
+],
+"Amsterdam, Netherlands": [
+52.373,
+4.894,
+"ground",
+""
+],
+"Andorra": [
+42.55,
+1.55,
+"ground",
+""
+],
+"Andorra La Vella": [
+42.5,
+1.5,
+"ground",
+""
+],
+"Andorra La Vella, Andorra": [
+42.5,
+1.5,
+"ground",
+""
+],
+"Andorra la Vella": [
+42.5,
+1.5,
+"ground",
+""
+],
+"Andorra la Vella, Andorra": [
+42.5,
+1.5,
+"ground",
+""
+],
+"Andorra-la-Vella": [
+42.5,
+1.5,
+"ground",
+""
+],
+"Andorre": [
+42.55,
+1.55,
+"ground",
+""
+],
+"Anenii-Noi": [
+null,
+null,
+"not found",
+""
+],
+"Angoulême (France)": [
+45.65,
+0.16,
+"ground",
+""
+],
+"Anoeta Stadium, San Sebastián, Spain": [
+43.301,
+-1.974,
+"ground",
+"Anoeta Stadium"
+],
+"Anouvong Stadium, Vientiane": [
+null,
+null,
+"not found",
+""
+],
+"Ansan-Wa~-Stadion, Ansan": [
+37.317,
+126.833,
+"town",
+""
+],
+"Antananarivo": [
+null,
+null,
+"not found",
+""
+],
+"Aomori Stadium": [
+null,
+null,
+"not found",
+""
+],
+"Aomori-Stadion, Aomori": [
+40.823,
+140.747,
+"town",
+""
+],
+"Aosta": [
+45.733,
+7.317,
+"ground",
+""
+],
+"Apeldoorn": [
+52.217,
+5.967,
+"ground",
+""
+],
+"Apia": [
+-13.833,
+-171.75,
+"ground",
+""
+],
+"Apia Par, Apia": [
+-13.833,
+-171.75,
+"town",
+""
+],
+"Apia Park": [
+-13.837,
+-171.752,
+"ground",
+"Apia Park"
+],
+"Apia Park, Apia": [
+-13.837,
+-171.752,
+"ground",
+"Apia Park"
+],
+"Apia Park, Apia, Samoa": [
+-13.837,
+-171.752,
+"ground",
+"Apia Park"
+],
+"Apollo Projects Stadium, Christchurch": [
+-43.544,
+172.604,
+"ground",
+"Rugby League Park"
+],
+"Aranduroga Rugby Club, Corrientes": [
+-27.483,
+-58.817,
+"town",
+""
+],
+"Archerstown Road, Ashbourne, Leinster": [
+53.512,
+-6.398,
+"manual",
+""
+],
+"Arcul de Triumf Stadium, Bucharest": [
+44.469,
+26.075,
+"ground",
+"Arcul de Triumf Stadium (2021)"
+],
+"Arcul de Triumf Stadium, Bucharest, Romania": [
+44.469,
+26.075,
+"ground",
+"Arcul de Triumf Stadium (2021)"
+],
+"Arena Barueri, Barueri": [
+null,
+null,
+"not found",
+""
+],
+"Arena Barueri, Barueri, Brazil": [
+null,
+null,
+"not found",
+""
+],
+"Arena Barueri, Barueri, São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"Arena Civca, Mailand": [
+null,
+null,
+"not found",
+""
+],
+"Arena Civica, Mailand": [
+45.476,
+9.179,
+"ground",
+"Arena Civica"
+],
+"Arena Civica, Milan": [
+45.476,
+9.179,
+"ground",
+"Arena Civica"
+],
+"Arena Lublin, Lublin": [
+null,
+null,
+"not found",
+""
+],
+"Arena Manawatu, Palmerston North": [
+-40.357,
+175.601,
+"ground",
+"Arena Manawatu"
+],
+"Arena Manawatu, Palmerston North (New Zealand)": [
+-40.357,
+175.601,
+"ground",
+"Arena Manawatu"
+],
+"Arena Zimbrilor, Baia Mare": [
+47.657,
+23.572,
+"town",
+""
+],
+"Arenaccia, Naples": [
+40.859,
+14.268,
+"ground",
+""
+],
+"Areál Jana Navrátila, Vyškov": [
+null,
+null,
+"not found",
+""
+],
+"Arizona Stadium, Tucson, Arizona": [
+32.229,
+-110.949,
+"ground",
+"Casino Del Sol Stadium"
+],
+"Arlon": [
+49.683,
+5.817,
+"ground",
+""
+],
+"Army Barracks, Port Moresby": [
+null,
+null,
+"not found",
+""
+],
+"Arstad": [
+null,
+null,
+"not found",
+""
+],
+"Arusha": [
+null,
+null,
+"not found",
+""
+],
+"Ashbourne RFC": [
+null,
+null,
+"not found",
+""
+],
+"Ashbourne RFC, Ashbourne": [
+null,
+null,
+"not found",
+""
+],
+"Ashbourne RFC, Meath": [
+53.667,
+-6.667,
+"town",
+""
+],
+"Ashbourne, County Meath": [
+53.512,
+-6.398,
+"ground",
+""
+],
+"Ashbourne, Ireland": [
+null,
+null,
+"not found",
+""
+],
+"Ashton Gate Stadium, Bristol": [
+51.44,
+-2.62,
+"ground",
+"Ashton Gate (stadium)"
+],
+"Ashton Gate, Bristol": [
+51.44,
+-2.62,
+"manual",
+"Ashton Gate (stadium)"
+],
+"Asti": [
+44.9,
+8.207,
+"ground",
+""
+],
+"Athletic Complex, Salt Lake": [
+40.761,
+-111.891,
+"manual",
+""
+],
+"Athletic Ground, Richmond": [
+51.467,
+-0.303,
+"ground",
+"Athletic Ground, Richmond"
+],
+"Athletic Ground, Richmond, Richmond, London": [
+51.467,
+-0.303,
+"ground",
+"Athletic Ground, Richmond"
+],
+"Athletic Park, Wellington": [
+-41.317,
+174.777,
+"ground",
+"Athletic Park, Wellington"
+],
+"Athletic Park, Wellington (New Zealand)": [
+-41.317,
+174.777,
+"ground",
+"Athletic Park, Wellington"
+],
+"Athlone Stadium, Cape Town": [
+-33.962,
+18.517,
+"ground",
+"Athlone Stadium"
+],
+"Athlone Stadium, Cape Town|": [
+-33.962,
+18.517,
+"ground",
+"Athlone Stadium"
+],
+"Audi Field, Washington, D.C.": [
+38.868,
+-77.013,
+"ground",
+"Audi Field"
+],
+"Audi Field, Washington, D.C., United States": [
+38.868,
+-77.013,
+"ground",
+"Audi Field"
+],
+"Auestadion, Kassel": [
+51.299,
+9.484,
+"ground",
+"Auestadion"
+],
+"Aukstaitijos Sporto Kompleksas, Panevėžys": [
+null,
+null,
+"not found",
+""
+],
+"Aurora Stadium, Launceston": [
+-41.426,
+147.139,
+"ground",
+"York Park"
+],
+"Austria": [
+null,
+null,
+"not found",
+""
+],
+"Avarua": [
+null,
+null,
+"not found",
+""
+],
+"Avarua National Stadium, Avarua": [
+null,
+null,
+"not found",
+""
+],
+"Avarua National Stadium, Rarotonga": [
+null,
+null,
+"not found",
+""
+],
+"Avaya Stadium, San Jose, California": [
+37.351,
+-121.925,
+"ground",
+"PayPal Park"
+],
+"Avaya Stadium, San Jose, California, USA": [
+37.351,
+-121.925,
+"ground",
+"PayPal Park"
+],
+"Avchala Rugby Stadium, Tbilisi": [
+41.799,
+44.8,
+"ground",
+"Avchala Rugby Stadium"
+],
+"Avchala Stadium, Tbilisi": [
+41.799,
+44.8,
+"ground",
+"Avchala Rugby Stadium"
+],
+"Avchala Stadium, Tbilisi, Georgia": [
+41.799,
+44.8,
+"ground",
+"Avchala Rugby Stadium"
+],
+"Avezzano": [
+42.041,
+13.44,
+"ground",
+""
+],
+"Aviva Stadium, Dublin": [
+53.335,
+-6.228,
+"ground",
+"Aviva Stadium"
+],
+"Aviva Stadium, Dublin, Ireland": [
+53.335,
+-6.228,
+"ground",
+"Aviva Stadium"
+],
+"Aviva Stadium, Ireland": [
+53.335,
+-6.228,
+"ground",
+"Aviva Stadium"
+],
+"Awtschala-Rugbystadion, Tiflis": [
+41.722,
+44.792,
+"town",
+""
+],
+"Awtschala-Stadion, Tiflis": [
+41.722,
+44.792,
+"town",
+""
+],
+"BBVA Compass Stadium, Houston, Texas": [
+29.752,
+-95.352,
+"ground",
+"Shell Energy Stadium"
+],
+"BC Place, Vancouver": [
+49.277,
+-123.112,
+"ground",
+"BC Place"
+],
+"BC Place, Vancouver, British Columbia": [
+49.277,
+-123.112,
+"ground",
+"BC Place"
+],
+"BCU International Stadium, Coffs Harbour": [
+-30.323,
+153.095,
+"ground",
+"Coffs Harbour International Stadium"
+],
+"BLZ Atzgersdorf, Vienna": [
+null,
+null,
+"not found",
+""
+],
+"BMO Field, Toronto": [
+43.633,
+-79.419,
+"ground",
+"BMO Field"
+],
+"BMO Field, Toronto, Ontario": [
+43.633,
+-79.419,
+"ground",
+"BMO Field"
+],
+"BRITA-Arena, Wiesbaden, Germany": [
+50.071,
+8.257,
+"ground",
+"Brita-Arena"
+],
+"Backhurst Park, Suva": [
+-18.142,
+178.442,
+"town",
+""
+],
+"Bahrain Sports Club, Manama": [
+null,
+null,
+"not found",
+""
+],
+"Ballymore Stadium Brisbane": [
+null,
+null,
+"not found",
+""
+],
+"Ballymore Stadium, Brisbane": [
+-27.442,
+153.018,
+"ground",
+"Ballymore Stadium"
+],
+"Ballymore Stadium, Brisbane (Australia)": [
+-27.442,
+153.018,
+"ground",
+"Ballymore Stadium"
+],
+"Ballymore Stadium, Brisbane, Australia": [
+-27.442,
+153.018,
+"ground",
+"Ballymore Stadium"
+],
+"Ballymore Stadium, Brisbane, Queensland": [
+-27.442,
+153.018,
+"ground",
+"Ballymore Stadium"
+],
+"Ballymore, Brisbane": [
+-27.442,
+153.018,
+"search",
+"Ballymore Stadium"
+],
+"Balmoral Showgrounds, Balmoral": [
+54.567,
+-5.967,
+"ground",
+"King's Hall, Belfast"
+],
+"Balmoral Showgrounds, Belfast": [
+54.567,
+-5.967,
+"ground",
+"King's Hall, Belfast"
+],
+"Baltimore, Maryland, United States": [
+39.289,
+-76.615,
+"ground",
+""
+],
+"Banbury": [
+52.061,
+-1.336,
+"ground",
+""
+],
+"Bangkok": [
+null,
+null,
+"not found",
+""
+],
+"Barcelona": [
+41.383,
+2.177,
+"ground",
+""
+],
+"Barcelona, Spain": [
+41.383,
+2.177,
+"ground",
+""
+],
+"Bardos": [
+null,
+null,
+"not found",
+""
+],
+"Barnet Copthall, London": [
+51.604,
+-0.224,
+"ground",
+"Barnet Copthall"
+],
+"Barnet Copthall, London, England": [
+51.604,
+-0.224,
+"ground",
+"Barnet Copthall"
+],
+"Barquisimeto": [
+null,
+null,
+"not found",
+""
+],
+"Basil Kenyon Stadium, East London": [
+51.55,
+0.1,
+"town",
+""
+],
+"Batumi Stadium, Batumi": [
+41.635,
+41.619,
+"ground",
+"Batumi Arena"
+],
+"Batumi-Stadion, Batumi": [
+41.646,
+41.642,
+"town",
+""
+],
+"Bautzen": [
+null,
+null,
+"not found",
+""
+],
+"Bava Park, Port Moresby": [
+null,
+null,
+"not found",
+""
+],
+"Bear Mountain Stadium, Langford": [
+48.443,
+-123.524,
+"ground",
+"Starlight Stadium"
+],
+"Beauvais": [
+49.43,
+2.095,
+"ground",
+""
+],
+"Beek": [
+50.933,
+5.8,
+"ground",
+""
+],
+"Belgrade, Serbia": [
+null,
+null,
+"not found",
+""
+],
+"Belgrano Athletic Club, Buenos Aires": [
+-34.574,
+-58.463,
+"ground",
+""
+],
+"Belle Vue, Wakefield (England)": [
+53.67,
+-1.479,
+"ground",
+"Belle Vue (Wakefield)"
+],
+"Belluno": [
+46.14,
+12.217,
+"ground",
+""
+],
+"Belluno, Italy": [
+46.14,
+12.217,
+"ground",
+""
+],
+"Benevento": [
+41.133,
+14.783,
+"ground",
+""
+],
+"Bergen, Norway": [
+null,
+null,
+"not found",
+""
+],
+"Bergerac, Agen": [
+44.205,
+0.621,
+"town",
+""
+],
+"Berlin": [
+52.52,
+13.405,
+"ground",
+""
+],
+"Bermuda National Stadium, Devonshire Parish, Bermuda": [
+null,
+null,
+"not found",
+""
+],
+"Bern": [
+46.948,
+7.447,
+"ground",
+""
+],
+"Bialsytok": [
+null,
+null,
+"not found",
+""
+],
+"Biella": [
+45.567,
+8.067,
+"ground",
+""
+],
+"Biella, Italy": [
+45.567,
+8.067,
+"ground",
+""
+],
+"Bilino Polje, Zenica": [
+44.206,
+17.907,
+"ground",
+""
+],
+"Billings Park UCD, Dublin": [
+53.31,
+-6.228,
+"ground",
+"Billings Park UCD"
+],
+"Billings Park UCD, Dublin, Ireland": [
+53.31,
+-6.228,
+"ground",
+"Billings Park UCD"
+],
+"Birkenhead Park, Birkenhead": [
+53.393,
+-3.041,
+"manual",
+"Birkenhead Park"
+],
+"Birkenhead Park, Birkenhead (England)": [
+53.393,
+-3.041,
+"ground",
+""
+],
+"Bislett Stadion, Oslo, Norway": [
+null,
+null,
+"not found",
+""
+],
+"Blackbaud Stadium, Charleston, South Carolina, United States": [
+32.87,
+-79.92,
+"ground",
+"MUSC Health Stadium"
+],
+"Blackheath Rugby Club, London": [
+51.458,
+0.046,
+"ground",
+""
+],
+"Blackrock, Dublin": [
+53.301,
+-6.178,
+"ground",
+""
+],
+"Blaine, Minnesota": [
+45.157,
+-93.226,
+"manual",
+"National Sports Center"
+],
+"Bleeker Stadium, Albany, New York, United States": [
+null,
+null,
+"not found",
+""
+],
+"Bluetongue Central Coast Stadium, Gosford": [
+-33.428,
+151.338,
+"ground",
+"Central Coast Stadium"
+],
+"Boet Erasmus Stadium, Port Elizabeth": [
+-33.982,
+25.639,
+"ground",
+"EPRU Stadium"
+],
+"Boet Erasmus Stadium, Port Elizabeth, South Africa": [
+-33.982,
+25.639,
+"ground",
+"EPRU Stadium"
+],
+"Boet Erasmus, Port Elizabeth": [
+-33.958,
+25.6,
+"town",
+""
+],
+"Boisfort, Belgium": [
+null,
+null,
+"not found",
+""
+],
+"Boitsfort, Belgium": [
+50.8,
+4.417,
+"ground",
+""
+],
+"Boland Stadium, Wellington, South Africa": [
+-41.289,
+174.777,
+"town",
+""
+],
+"Bon-Encontre, France": [
+44.187,
+0.673,
+"ground",
+""
+],
+"Bond University, Gold Coast": [
+-28.074,
+153.416,
+"ground",
+""
+],
+"Bond University, Gold Coast, Australia": [
+-28.074,
+153.416,
+"ground",
+""
+],
+"Bond University, Robina": [
+-28.074,
+153.416,
+"ground",
+""
+],
+"Bondoufle, Paris": [
+48.614,
+2.381,
+"ground",
+""
+],
+"Bonn": [
+50.735,
+7.102,
+"ground",
+""
+],
+"Bonney Field, Sacramento (United States)": [
+38.591,
+-121.438,
+"ground",
+"Heart Health Park"
+],
+"Bonney Field, Sacramento, California": [
+38.591,
+-121.438,
+"ground",
+"Heart Health Park"
+],
+"Boris Paichadze Dinamo Arena, Tbilisi, Georgia": [
+41.723,
+44.79,
+"ground",
+"Boris Paichadze Dinamo Arena"
+],
+"Boris Paichadze National Stadium, Tbilisi": [
+41.723,
+44.79,
+"ground",
+"Boris Paichadze Dinamo Arena"
+],
+"Boris Paichadze National Stadium, Tbilisi, Georgia": [
+41.723,
+44.79,
+"ground",
+"Boris Paichadze Dinamo Arena"
+],
+"Boris Paichadze Stadium, Tbilisi": [
+41.723,
+44.79,
+"ground",
+"Boris Paichadze Dinamo Arena"
+],
+"Boris Paichadze Stadium, Tbilisi, Georgia": [
+41.723,
+44.79,
+"ground",
+"Boris Paichadze Dinamo Arena"
+],
+"Boris Paichadze, Tbilisi": [
+41.723,
+44.79,
+"search",
+"Boris Paichadze Dinamo Arena"
+],
+"Boris-Paitschadse-Dinamo-Arena, Tiflis": [
+41.722,
+44.792,
+"town",
+""
+],
+"Boris-Paitschadse-Nationalstadion, Tiflis": [
+41.722,
+44.792,
+"town",
+""
+],
+"Boroughmuir": [
+55.928,
+-3.234,
+"manual",
+"Boroughmuir RFC"
+],
+"Boroughmuir RFC": [
+null,
+null,
+"not found",
+""
+],
+"Boroughmuir RFC, Edinburgh": [
+55.953,
+-3.189,
+"town",
+""
+],
+"Borrebanen, Horten": [
+null,
+null,
+"not found",
+""
+],
+"Bosman Stadium, Brakpan": [
+-26.232,
+28.364,
+"ground",
+"Bosman Stadium"
+],
+"Bosnia and Herzegovina": [
+null,
+null,
+"not found",
+""
+],
+"Botoșani Municipal Stadium, Botoșani": [
+47.749,
+26.669,
+"town",
+"Botoșani Municipal Stadium"
+],
+"Boulder, Colorado": [
+39,
+-105.5,
+"town",
+""
+],
+"Bourg-en-Bresse": [
+46.206,
+5.229,
+"ground",
+""
+],
+"Bourg-en-Bresse, France": [
+46.206,
+5.229,
+"ground",
+""
+],
+"Bourg-en-Bresse, Lyon": [
+45.767,
+4.835,
+"town",
+""
+],
+"Boxer Stadium, San Francisco, California": [
+37.726,
+-122.445,
+"ground",
+"Boxer Stadium"
+],
+"Brampton, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Bramwell Clarke Sports Complex, Ewarton": [
+null,
+null,
+"not found",
+""
+],
+"Brandenburg an der Havel": [
+null,
+null,
+"not found",
+""
+],
+"Braunschweig": [
+52.267,
+10.517,
+"ground",
+""
+],
+"Breukelen": [
+52.172,
+5.002,
+"ground",
+""
+],
+"Brewery Field, Bridgend": [
+51.51,
+-3.582,
+"ground",
+"Brewery Field"
+],
+"Brewery Field, Bridgend, Mid Glamorgan": [
+51.51,
+-3.582,
+"ground",
+"Brewery Field"
+],
+"Bridgend": [
+51.505,
+-3.577,
+"ground",
+""
+],
+"Bridgetown": [
+null,
+null,
+"not found",
+""
+],
+"Bridgetown, Barbados": [
+null,
+null,
+"not found",
+""
+],
+"Brighton & Hove Albion Stadium, Brighton": [
+50.862,
+-0.083,
+"manual",
+"Falmer Stadium"
+],
+"Brighton Community Stadium, Brighton": [
+50.862,
+-0.083,
+"ground",
+"Falmer Stadium"
+],
+"Brighton Community Stadium, Brighton, England": [
+50.862,
+-0.083,
+"ground",
+"Falmer Stadium"
+],
+"Brighton and Hove Albion Stadium, Brighton": [
+50.821,
+-0.138,
+"town",
+""
+],
+"Brisbane": [
+-27.468,
+153.028,
+"ground",
+""
+],
+"Brisbane Cricket Ground, Brisbane": [
+-27.486,
+153.038,
+"ground",
+"The Gabba"
+],
+"Brisbane Exhibition Ground, Brisbane": [
+-27.45,
+153.033,
+"ground",
+"Brisbane Showgrounds"
+],
+"Brisbane Stadium, Brisbane": [
+-27.45,
+153.02,
+"ground",
+"Brisbane Stadium"
+],
+"Brisbane Stadium, Brisbane, Australia": [
+-27.45,
+153.02,
+"ground",
+"Brisbane Stadium"
+],
+"Brno": [
+null,
+null,
+"not found",
+""
+],
+"Brno Bystrc, Brno, Czech Republic": [
+null,
+null,
+"not found",
+""
+],
+"Broadwood Stadium, Cumbernauld": [
+55.945,
+-4.037,
+"ground",
+"Broadwood Stadium"
+],
+"Broadwood Stadium, Cumbernauld, North Lanarkshire": [
+55.945,
+-4.037,
+"ground",
+"Broadwood Stadium"
+],
+"Brockton Oval, Vancouver": [
+49.3,
+-123.124,
+"ground",
+"Brockton Oval"
+],
+"Brook Fields, Wilmington, North Carolina": [
+null,
+null,
+"not found",
+""
+],
+"Bruno-Plache-Stadion, Leipzig": [
+51.303,
+12.419,
+"ground",
+"Bruno-Plache-Stadion"
+],
+"Brussels": [
+50.847,
+4.353,
+"ground",
+""
+],
+"Brügge": [
+null,
+null,
+"not found",
+""
+],
+"Brüssel": [
+50.847,
+4.353,
+"ground",
+""
+],
+"Brăila Municipal Stadium, Brăila": [
+45.258,
+27.947,
+"ground",
+"Brăila Municipal Stadium"
+],
+"Bucharest": [
+44.432,
+26.104,
+"ground",
+""
+],
+"Buck Shaw Stadium, Santa Clara, California": [
+37.351,
+-121.937,
+"ground",
+"Stevens Stadium"
+],
+"Buckhurst Park, Suva": [
+-18.142,
+178.442,
+"town",
+""
+],
+"Budapest": [
+null,
+null,
+"not found",
+""
+],
+"Budapest Rugby Center, Budapest": [
+null,
+null,
+"not found",
+""
+],
+"Budapest, Hungary": [
+null,
+null,
+"not found",
+""
+],
+"Buenos Aires Cricket & Rugby Club, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Buenos Aires Cricket & Rugby Club, San Fernando, Argentina": [
+null,
+null,
+"not found",
+""
+],
+"Buenos Aires Cricket Club Ground, Buenos Aires, Argentina": [
+-34.57,
+-58.412,
+"ground",
+"Buenos Aires Cricket Club Ground"
+],
+"Buffalo City Stadium, East London": [
+-33.007,
+27.905,
+"ground",
+"Buffalo City Stadium"
+],
+"Buffalo City Stadium, East London (South Africa)": [
+51.55,
+0.1,
+"town",
+""
+],
+"Buffalo City Stadium, East London, South Africa": [
+-33.007,
+27.905,
+"ground",
+"Buffalo City Stadium"
+],
+"Bukarest": [
+44.432,
+26.104,
+"ground",
+""
+],
+"Bulawayo": [
+-20.17,
+28.58,
+"ground",
+""
+],
+"Bulgaria": [
+null,
+null,
+"not found",
+""
+],
+"Burlington": [
+null,
+null,
+"not found",
+""
+],
+"Burloch Arena, Ruda Śląska, Poland": [
+null,
+null,
+"not found",
+""
+],
+"Burnaby": [
+49.267,
+-122.967,
+"ground",
+""
+],
+"Burnaby Lake Sports Complex": [
+null,
+null,
+"not found",
+""
+],
+"Burnbrae, Glasgow": [
+55.935,
+-4.314,
+"ground",
+""
+],
+"Burnbrae, Milngavie": [
+55.935,
+-4.314,
+"ground",
+""
+],
+"Burnham, NZ": [
+-43.615,
+172.303,
+"manual",
+""
+],
+"Butarque Stadium, Leganés": [
+40.34,
+-3.761,
+"ground",
+"Butarque Stadium"
+],
+"Bytom": [
+null,
+null,
+"not found",
+""
+],
+"Bârlad": [
+46.217,
+27.667,
+"ground",
+""
+],
+"Bègles, France": [
+44.809,
+-0.548,
+"ground",
+""
+],
+"Béziers": [
+43.348,
+3.219,
+"ground",
+""
+],
+"CA San Isidro": [
+null,
+null,
+"not found",
+""
+],
+"CAR Jamor, Oeiras": [
+null,
+null,
+"not found",
+""
+],
+"CAR Rugby do Jamor, Lisbon": [
+38.725,
+-9.15,
+"town",
+""
+],
+"CAR Rugby do Jamor, Lisbon, Portugal": [
+38.725,
+-9.15,
+"town",
+""
+],
+"CAR Rugby do Jamor, Lissabon": [
+38.725,
+-9.15,
+"town",
+""
+],
+"CAR Rugby do Jamor, Oeiras": [
+null,
+null,
+"not found",
+""
+],
+"CARR Mahuida, La Reina": [
+-33.45,
+-70.55,
+"town",
+""
+],
+"CARR de La Reina, Santiago de Chile": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"CARR de la Reina, Santiago de Chile": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"CE Group Rugby Arena, Prag": [
+null,
+null,
+"not found",
+""
+],
+"CNR, Marcoussis": [
+48.642,
+2.231,
+"town",
+""
+],
+"CNR, Marcoussis Pitch 1": [
+48.642,
+2.231,
+"manual",
+""
+],
+"CNR, Marcoussis Pitch 2": [
+null,
+null,
+"not found",
+""
+],
+"COC Stadium Casablanca": [
+null,
+null,
+"not found",
+""
+],
+"COC Stadium, Casablanca": [
+33.533,
+-7.583,
+"town",
+""
+],
+"CPKC Stadium, Kansas City": [
+39.12,
+-94.566,
+"ground",
+"CPKC Stadium"
+],
+"CSR/Nanok Rugby Club, Copenhagen": [
+55.676,
+12.568,
+"town",
+""
+],
+"Cae Gwyn, Taff's Well, Rhondda Cynon Taff": [
+51.543,
+-3.269,
+"town",
+""
+],
+"Caerphilly": [
+51.578,
+-3.218,
+"ground",
+""
+],
+"Cal Expo Facility, Sacramento, California, United States": [
+38.581,
+-121.494,
+"town",
+""
+],
+"Calgary": [
+51.047,
+-114.062,
+"ground",
+""
+],
+"Calgary Rugby Park": [
+51.048,
+-114.063,
+"manual",
+""
+],
+"Calgary Rugby Park, Calgary": [
+51.048,
+-114.063,
+"manual",
+""
+],
+"Calgary, Alberta": [
+54.5,
+-115,
+"town",
+""
+],
+"California Field, Berkeley, California": [
+37.87,
+-122.257,
+"ground",
+"California Field"
+],
+"Calvisano": [
+45.35,
+10.333,
+"ground",
+""
+],
+"Camp Municipal El Vergeret, Tavernes de la Valldigna": [
+39.072,
+-0.266,
+"town",
+""
+],
+"Camp Municipal de Rugby La Foixarda, Barcelona": [
+41.353,
+2.147,
+"ground",
+"Camp Municipal de Rugby La Foixarda"
+],
+"Camp d'Esports del M.I. Consell General, Andorra la Vella, Andorra": [
+42.5,
+1.5,
+"town",
+""
+],
+"Camp de Les Corts, Barcelona": [
+41.386,
+2.136,
+"ground",
+"Camp de Les Corts"
+],
+"Camp del Consell, Andorra la Vella": [
+42.5,
+1.5,
+"town",
+""
+],
+"Campo Central CIU, Madrid": [
+40.417,
+-3.703,
+"town",
+""
+],
+"Campo Central Ciudad Universitaria, Madrid": [
+40.417,
+-3.703,
+"town",
+""
+],
+"Campo De Rugby Dos Ríos, Mexiko-Stadt": [
+null,
+null,
+"not found",
+""
+],
+"Campo Santa Rita, Lousã": [
+40.117,
+-8.25,
+"town",
+""
+],
+"Campo Sportivo Carlo Quaresima, Jesi": [
+43.524,
+13.239,
+"town",
+""
+],
+"Campo Testaccio, Rom": [
+41.877,
+12.478,
+"ground",
+"Campo Testaccio"
+],
+"Campo Universitaria": [
+null,
+null,
+"not found",
+""
+],
+"Campo Universitario, Madrid": [
+40.417,
+-3.703,
+"town",
+""
+],
+"Campo Universitário, Madrid": [
+40.417,
+-3.703,
+"town",
+""
+],
+"Campo de CEFA, Florianópolis": [
+null,
+null,
+"not found",
+""
+],
+"Campo de Rugby Amorós Palao, Alicante": [
+38.345,
+-0.483,
+"town",
+""
+],
+"Campo de Rugby Las Terrazas": [
+null,
+null,
+"not found",
+""
+],
+"Campo de Rugby Las Terrazas, Madrid": [
+40.417,
+-3.703,
+"town",
+"Campo de Rugby Las Terrazas"
+],
+"Campo de Santa Rita, Lousã": [
+40.117,
+-8.25,
+"town",
+""
+],
+"Campo del Pantano, Villajoyosa": [
+38.505,
+-0.233,
+"town",
+""
+],
+"Campos del Malecón, Torrelavega": [
+43.351,
+-4.064,
+"ground",
+"Estadio El Malecón"
+],
+"Campus de Maldonado, Maldonado": [
+-34.914,
+-54.955,
+"ground",
+"Estadio Domingo Burgueño"
+],
+"Canberra Stadium": [
+-35.25,
+149.103,
+"ground",
+"Canberra Stadium"
+],
+"Canberra Stadium, Canberra": [
+-35.25,
+149.103,
+"ground",
+"Canberra Stadium"
+],
+"Canberra Stadium, Canberra (Australia)": [
+-35.25,
+149.103,
+"ground",
+"Canberra Stadium"
+],
+"Canberra Stadium, Canberra, Australia": [
+-35.25,
+149.103,
+"ground",
+"Canberra Stadium"
+],
+"Cancún": [
+21.161,
+-86.847,
+"ground",
+""
+],
+"Cape Town Stadium, Cape Town": [
+-33.903,
+18.411,
+"manual",
+"Cape Town Stadium"
+],
+"Caprag, Sisak": [
+45.487,
+16.376,
+"town",
+""
+],
+"Car Jamor, Lisbon, Portugal": [
+38.725,
+-9.15,
+"town",
+""
+],
+"Cardiff": [
+51.482,
+-3.179,
+"ground",
+""
+],
+"Cardiff Arms Park": [
+51.48,
+-3.184,
+"ground",
+"Cardiff Arms Park"
+],
+"Cardiff Arms Park, Cardiff": [
+51.48,
+-3.184,
+"ground",
+"Cardiff Arms Park"
+],
+"Cardiff Arms Park/National Stadium": [
+51.48,
+-3.184,
+"ground",
+"Cardiff Arms Park"
+],
+"Cardiff City Stadium, Cardiff (Wales)": [
+51.473,
+-3.203,
+"ground",
+"Cardiff City Stadium"
+],
+"Cardigan Fields, Leeds": [
+53.797,
+-1.544,
+"town",
+""
+],
+"Carisbrook, Dunedin": [
+-45.894,
+170.491,
+"ground",
+"Carisbrook"
+],
+"Carisbrook, Dunedin, New Zealand": [
+-45.894,
+170.491,
+"ground",
+"Carisbrook"
+],
+"Carr de la Reina, Santiago de Chile": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Carrasco Polo Club, Montevideo": [
+-34.906,
+-56.184,
+"town",
+""
+],
+"Carrasco Polo Club, Montevideo, Uruguay": [
+-34.906,
+-56.184,
+"town",
+""
+],
+"Casablanca": [
+33.533,
+-7.583,
+"ground",
+""
+],
+"Castle Park Rugby Stadium, England": [
+53.534,
+-1.078,
+"manual",
+"Castle Park rugby stadium"
+],
+"Castle Park, Doncaster": [
+53.534,
+-1.078,
+"search",
+"Castle Park rugby stadium"
+],
+"Castres, France": [
+43.6,
+2.25,
+"ground",
+""
+],
+"Castricum": [
+52.55,
+4.667,
+"ground",
+""
+],
+"Castricum, Netherlands": [
+52.55,
+4.667,
+"ground",
+""
+],
+"Castricumse Rugbyclub, Castricum, Netherlands": [
+52.55,
+4.667,
+"town",
+""
+],
+"Cataratas Rugby Club, Puerto Iguazú": [
+-25.6,
+-54.567,
+"town",
+""
+],
+"Caucasus Arena, Telawi": [
+null,
+null,
+"not found",
+""
+],
+"Cbus Super Stadium, Gold Coast": [
+-28.067,
+153.379,
+"ground",
+"Robina Stadium"
+],
+"Central Broward Park, Lauderhill, Florida": [
+26.14,
+-80.199,
+"ground",
+"Central Broward Park"
+],
+"Central Coast Stadium, Gosford": [
+-33.428,
+151.338,
+"ground",
+"Central Coast Stadium"
+],
+"Central Coast Stadium, Gosford, New South Wales": [
+-33.428,
+151.338,
+"ground",
+"Central Coast Stadium"
+],
+"Centre National de Rugby, Marcoussis, Essonne": [
+48.642,
+2.231,
+"town",
+""
+],
+"Centre Sportif de Naimette-Xhovémont, Lüttich": [
+50.64,
+5.571,
+"town",
+""
+],
+"Centre sportif Nelson Mandela, Brüssel": [
+50.847,
+4.353,
+"town",
+""
+],
+"Centre sportif de Colovray, Nyon": [
+46.371,
+6.226,
+"ground",
+"Colovray Sports Centre"
+],
+"Centre sportif de Hautepierre, Strasbourg": [
+48.583,
+7.746,
+"town",
+""
+],
+"Centre sportif de Naimette-Xhovémont, Lüttich": [
+50.64,
+5.571,
+"town",
+""
+],
+"Centre sportif des Cherpines, Plan-les-Ouates": [
+46.167,
+6.117,
+"town",
+""
+],
+"Centre sportif, Chavannes-près-Renens": [
+46.533,
+6.583,
+"town",
+""
+],
+"Centro Cordoba, Rosario": [
+-32.958,
+-60.639,
+"town",
+""
+],
+"Centro Cultural Deportivo, Lima": [
+null,
+null,
+"not found",
+""
+],
+"Centro Deportivo Municipal Aluche, Madrid": [
+40.417,
+-3.703,
+"town",
+""
+],
+"Centro Esportivo Bernardo Werner, Blumenau": [
+null,
+null,
+"not found",
+""
+],
+"Centro Sportivo Rino Venegoni e Luciano Marazzini, Parabiago, Milan": [
+45.55,
+8.95,
+"town",
+""
+],
+"Centro Sportivo di Roma, Rome": [
+41.893,
+12.483,
+"town",
+""
+],
+"Centro de Alto Rendimiento de Rugby, Santiago de Chile": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Centro de Alto Rendimiento del Rugby, La Reina": [
+-33.45,
+-70.55,
+"town",
+""
+],
+"Centro de Alto Rendimiento del Rugby, Santiago": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Centro di Preparazione Olimpica, Rome": [
+41.893,
+12.483,
+"town",
+""
+],
+"Cessange": [
+49.588,
+6.104,
+"ground",
+""
+],
+"Ceylonese Rugby & Football Club, Colombo": [
+null,
+null,
+"not found",
+""
+],
+"Chalon-sur-Saône": [
+46.781,
+4.853,
+"ground",
+""
+],
+"Chalon-sur-Saône, France": [
+46.781,
+4.853,
+"ground",
+""
+],
+"Chambéry Savoie Stadium, Chambery (France)": [
+45.574,
+5.908,
+"ground",
+"Chambéry Savoie Stadium"
+],
+"Chambéry Savoie Stadium, Chambéry, France": [
+45.574,
+5.908,
+"ground",
+"Chambéry Savoie Stadium"
+],
+"Chanel College field, Apia": [
+-13.833,
+-171.75,
+"town",
+""
+],
+"Chanel College, Apia": [
+-13.833,
+-171.75,
+"town",
+""
+],
+"Chao Anou Vong stadium, Laos": [
+null,
+null,
+"not found",
+""
+],
+"Charleroi": [
+50.408,
+4.447,
+"ground",
+""
+],
+"Chatham-Kent, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Chester Dean Arena, Lusaka": [
+null,
+null,
+"not found",
+""
+],
+"Chichibunomiya Rugby Stadium, Japan": [
+null,
+null,
+"not found",
+"Chichibunomiya Rugby Stadium"
+],
+"Chichibunomiya Rugby Stadium, Minato, Tokyo": [
+35.69,
+139.692,
+"town",
+"Chichibunomiya Rugby Stadium"
+],
+"Chichibunomiya Rugby Stadium, Tokyo": [
+35.69,
+139.692,
+"town",
+"Chichibunomiya Rugby Stadium"
+],
+"Chichibunomiya Rugby Stadium, Tokyo (Japan)": [
+35.69,
+139.692,
+"town",
+"Chichibunomiya Rugby Stadium"
+],
+"Chichibunomiya Rugby Stadium, Tokyo, Japan": [
+35.69,
+139.692,
+"town",
+"Chichibunomiya Rugby Stadium"
+],
+"Chichibunomiya Stadium, Japan": [
+null,
+null,
+"not found",
+"Chichibunomiya Rugby Stadium"
+],
+"Chichibunomiya Stadium, Tokyo, Japan": [
+35.69,
+139.692,
+"town",
+"Chichibunomiya Rugby Stadium"
+],
+"Chief Sealth, Seattle, Washington, United States": [
+47.604,
+-122.33,
+"town",
+""
+],
+"Chingola": [
+null,
+null,
+"not found",
+""
+],
+"Chinon": [
+47.168,
+0.244,
+"ground",
+""
+],
+"Chişinău": [
+null,
+null,
+"not found",
+""
+],
+"Chișinău": [
+null,
+null,
+"not found",
+""
+],
+"Christchurch": [
+-43.531,
+172.636,
+"ground",
+""
+],
+"Chula Vista Elite Athlete Training Center, Chula Vista": [
+32.628,
+-117.048,
+"town",
+""
+],
+"Chula Vista, California": [
+32.628,
+-117.048,
+"ground",
+""
+],
+"Chula Vista, San Diego": [
+32.628,
+-117.048,
+"ground",
+""
+],
+"Chulalongkorn University Stadium, Bangkok": [
+null,
+null,
+"not found",
+""
+],
+"Chulalongkorn-Universität, Bangkok": [
+null,
+null,
+"not found",
+""
+],
+"Churchill Park, Lautoka": [
+-17.607,
+177.452,
+"ground",
+"Churchill Park, Lautoka"
+],
+"Churchill Park, Lautoka, Fiji": [
+null,
+null,
+"not found",
+""
+],
+"City Park, Cape Town": [
+-33.925,
+18.424,
+"town",
+""
+],
+"City of Manchester Stadium, Manchester": [
+53.483,
+-2.2,
+"ground",
+"Etihad Stadium"
+],
+"City of Toyota Stadium, Toyota": [
+35.084,
+137.171,
+"ground",
+"Toyota Stadium (Japan)"
+],
+"Ciudad Deportiva, Getafe": [
+40.324,
+-3.711,
+"search",
+"Ciudad Deportiva Getafe CF"
+],
+"Ciudad Universitaria, Caracas": [
+null,
+null,
+"not found",
+""
+],
+"Ciudad Universitaria, Madrid": [
+40.417,
+-3.703,
+"town",
+""
+],
+"Ciudad Universitaria, Madrid, Spain": [
+40.417,
+-3.703,
+"town",
+""
+],
+"Clarke Stadium, Edmonton": [
+53.557,
+-113.478,
+"ground",
+"Clarke Stadium"
+],
+"Clarke Stadium, Edmonton (Canada)": [
+53.557,
+-113.478,
+"ground",
+"Clarke Stadium"
+],
+"Club Atlético Concepción, San Miguel de Tucumán": [
+null,
+null,
+"not found",
+""
+],
+"Club Atlético San Isidro Ground, Buenos Aires, Argentina": [
+null,
+null,
+"not found",
+""
+],
+"Club Atlético San Isidro, Buenos Aires (Argentina)": [
+null,
+null,
+"not found",
+""
+],
+"Club Atlético de San Isidro, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Club Capri, Posadas": [
+null,
+null,
+"not found",
+""
+],
+"Club Cerro Porteño, Asunción": [
+null,
+null,
+"not found",
+""
+],
+"Club Cultural Deportivo, Lima": [
+null,
+null,
+"not found",
+""
+],
+"Club Everton, Viña del Mar": [
+-33.024,
+-71.552,
+"town",
+""
+],
+"Club Los Materos, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Club Los Matreros, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Club Monte Grande, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Club Natació Montjuïc, Barcelona": [
+41.383,
+2.177,
+"town",
+""
+],
+"Club Olympique, Casablanca": [
+33.533,
+-7.583,
+"town",
+""
+],
+"Club Universitario de Asuncion, Asuncion": [
+null,
+null,
+"not found",
+""
+],
+"Club Universitario de Asunción, Asunción": [
+null,
+null,
+"not found",
+""
+],
+"Cluj Arena, Cluj": [
+46.768,
+23.572,
+"ground",
+"Cluj Arena"
+],
+"Cluj Arena, Cluj-Napoca": [
+46.768,
+23.572,
+"ground",
+"Cluj Arena"
+],
+"Colegio Mackay, Viña del Mar": [
+-33.024,
+-71.552,
+"town",
+""
+],
+"Colegio San José, Asunción": [
+-25.28,
+-57.634,
+"town",
+""
+],
+"Colmar": [
+48.082,
+7.356,
+"ground",
+""
+],
+"Cologne": [
+50.936,
+6.953,
+"ground",
+""
+],
+"Colombes Stadium, Paris, France": [
+48.929,
+2.248,
+"ground",
+"Stade Yves-du-Manoir"
+],
+"Colombo Racecourse, Colombo": [
+null,
+null,
+"not found",
+"Colombo Racecourse"
+],
+"Colonial Stadium, Melbourne (Australia)": [
+-37.816,
+144.947,
+"ground",
+"Docklands Stadium"
+],
+"Colorado Springs, Colorado": [
+39,
+-105.5,
+"town",
+""
+],
+"Colovray Sports Centre, Nyon": [
+46.371,
+6.226,
+"ground",
+"Colovray Sports Centre"
+],
+"Commonwealth Stadium, Edmonton": [
+53.558,
+-113.475,
+"ground",
+"Commonwealth Stadium"
+],
+"Commonwealth Stadium, Edmonton, Alberta": [
+53.558,
+-113.475,
+"ground",
+"Commonwealth Stadium"
+],
+"Complejo Deportivo Andrés Avelino Cáceres, Lima": [
+null,
+null,
+"not found",
+""
+],
+"Complejo Rakiura, Luque": [
+null,
+null,
+"not found",
+""
+],
+"Complex Esportiu Palau Sacosta GEiEG, Girona": [
+41.984,
+2.821,
+"town",
+""
+],
+"Complexo Desportivo Municipal, Caldas da Rainha": [
+39.407,
+-9.136,
+"town",
+""
+],
+"Complexo Desportivo, Caldas da Rainha": [
+39.407,
+-9.136,
+"town",
+""
+],
+"Complexo Municipal de Atletismo, Setúbal": [
+38.524,
+-8.893,
+"town",
+""
+],
+"Complexul Sportiv Ghencea, Bukarest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Complexul Sportiv Raional, Orhei": [
+null,
+null,
+"not found",
+""
+],
+"Concord Oval, Sydney": [
+-33.868,
+151.109,
+"ground",
+"Concord Oval"
+],
+"Concord Oval, Sydney, New South Wales": [
+-33.868,
+151.109,
+"ground",
+"Concord Oval"
+],
+"Constance": [
+null,
+null,
+"not found",
+""
+],
+"Constanta": [
+44.167,
+28.633,
+"ground",
+""
+],
+"Constanța": [
+44.167,
+28.633,
+"ground",
+""
+],
+"Constructorul Cleopatra, Constanţa": [
+44.167,
+28.633,
+"town",
+""
+],
+"Cooks Gardens, Wanganui": [
+-39.934,
+175.049,
+"ground",
+"Cooks Gardens"
+],
+"Copenhagen": [
+55.676,
+12.568,
+"ground",
+""
+],
+"Cornellà de Llobregat, Barcelona": [
+41.355,
+2.071,
+"ground",
+""
+],
+"CorpAcq Stadium, Salford": [
+53.469,
+-2.375,
+"ground",
+"CorpAcq Stadium"
+],
+"Cotroceni Stadium, Bucharest": [
+44.428,
+26.075,
+"ground",
+"Cotroceni Stadium"
+],
+"Country Club Los Teros, Canelones": [
+null,
+null,
+"not found",
+""
+],
+"Cricket & Rugby Club, Buenos Aires, Argentina": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Cricket and Rugby Club Field, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Cricket and Rugby Club, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Cricket and Rugby Club, Buenos Aires, Argentina": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Croke Park, Dublin": [
+53.361,
+-6.251,
+"ground",
+"Croke Park"
+],
+"Cross Green, Otley, England": [
+53.908,
+-1.687,
+"ground",
+"Cross Green"
+],
+"Cross Keys": [
+null,
+null,
+"not found",
+""
+],
+"Cross Keys RFC, Crosskeys": [
+51.617,
+-3.121,
+"town",
+""
+],
+"Crown Flatt, Dewsbury": [
+53.691,
+-1.633,
+"town",
+""
+],
+"Crusaders (St George's Park), Port Elizabeth": [
+-33.966,
+25.607,
+"ground",
+""
+],
+"Crystal Palace, London": [
+51.419,
+-0.069,
+"manual",
+"Crystal Palace National Sports Centre"
+],
+"DHL Stadium, Cape Town": [
+-33.925,
+18.424,
+"town",
+"Cape Town Stadium"
+],
+"Daegu Stadium": [
+null,
+null,
+"not found",
+""
+],
+"Dairy Farmers Stadium, Townsville": [
+-19.316,
+146.712,
+"ground",
+"Willows Sports Complex"
+],
+"Danie Craven Stadium, Stellenbosch": [
+-33.94,
+18.874,
+"ground",
+"Danie Craven Stadium"
+],
+"Daugava Stadium, Riga, Latvia": [
+56.949,
+24.106,
+"town",
+""
+],
+"Dax, France": [
+null,
+null,
+"not found",
+""
+],
+"Delft": [
+52.012,
+4.359,
+"ground",
+""
+],
+"Dell Diamond, Round Rock, Texas": [
+30.527,
+-97.63,
+"ground",
+"Dell Diamond"
+],
+"Dell Diamond, Round Rock, Texas, United States": [
+30.527,
+-97.63,
+"ground",
+"Dell Diamond"
+],
+"Dendermonde": [
+51.033,
+4.1,
+"ground",
+""
+],
+"Denka Big Swan Stadium, Niigata": [
+37.883,
+139.059,
+"ground",
+"Denka Big Swan Stadium"
+],
+"Denka Big Swan Stadium, Niigata, Japan": [
+37.883,
+139.059,
+"ground",
+"Denka Big Swan Stadium"
+],
+"Denmark": [
+null,
+null,
+"not found",
+""
+],
+"Deportivo Alfredo Harp Helú, Mexiko-Stadt": [
+null,
+null,
+"not found",
+""
+],
+"Dexcom Stadium, Galway": [
+53.272,
+-9.049,
+"town",
+"The Sportsground"
+],
+"Dick's Sporting Goods Park, Commerce City": [
+39.806,
+-104.892,
+"ground",
+"Dick's Sporting Goods Park"
+],
+"Dick's Sporting Goods Park, Commerce City (United States)": [
+39.806,
+-104.892,
+"ground",
+"Dick's Sporting Goods Park"
+],
+"Dick's Sporting Goods Park, Commerce City, Colorado": [
+39.806,
+-104.892,
+"ground",
+"Dick's Sporting Goods Park"
+],
+"Dick's Sporting Goods Park, Commerce City, United States": [
+39.806,
+-104.892,
+"ground",
+"Dick's Sporting Goods Park"
+],
+"Diggers Rugby Club, Kitwe": [
+null,
+null,
+"not found",
+""
+],
+"Dignity Health Sports Park, Carson": [
+33.864,
+-118.261,
+"ground",
+"Dignity Health Sports Park"
+],
+"Dignity Health Sports Park, Carson, California, USA": [
+33.864,
+-118.261,
+"ground",
+"Dignity Health Sports Park"
+],
+"Dijon, France": [
+47.317,
+5.017,
+"ground",
+""
+],
+"Dillon Stadium, Hartford": [
+41.754,
+-72.661,
+"ground",
+"Trinity Health Stadium"
+],
+"Dillon Stadium, Hartford, Connecticut": [
+41.754,
+-72.661,
+"ground",
+"Trinity Health Stadium"
+],
+"Dimano Stadium, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Dimaolun Stadion, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Dimova mahala, Pernik": [
+null,
+null,
+"not found",
+""
+],
+"Dinamo Arena, Tbilisi": [
+41.723,
+44.79,
+"ground",
+"Boris Paichadze Dinamo Arena"
+],
+"Dinamo Arena, Tbilisi, Georgia": [
+41.723,
+44.79,
+"ground",
+"Boris Paichadze Dinamo Arena"
+],
+"Dinamo Stadion, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Dinamo Stadium": [
+null,
+null,
+"not found",
+""
+],
+"Dinamo Stadium, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Dinamo Stadium, Chisinau": [
+null,
+null,
+"not found",
+""
+],
+"Dinamo Stadium, Chișinău": [
+null,
+null,
+"not found",
+""
+],
+"Dinamo-Stadion, Bukarest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Dinant": [
+50.267,
+4.917,
+"ground",
+""
+],
+"Dirnelwiese, Vienna, Austria": [
+null,
+null,
+"not found",
+""
+],
+"Docklands Stadium, Melbourne": [
+-37.816,
+144.947,
+"ground",
+"Docklands Stadium"
+],
+"Docklands Stadium, Melbourne (Australia)": [
+-37.816,
+144.947,
+"ground",
+"Docklands Stadium"
+],
+"Doha Rugby Football Centre, Doha": [
+null,
+null,
+"not found",
+""
+],
+"Dolphin Stadium, Brisbane": [
+-27.219,
+153.097,
+"search",
+"Dolphin Stadium (Brisbane)"
+],
+"Dongdaemun Stadium, Seoul": [
+37.568,
+127.011,
+"ground",
+"Dongdaemun Stadium"
+],
+"Dongdaemun-Stadion, Seoul": [
+37.568,
+127.011,
+"search",
+"Dongdaemun Stadium"
+],
+"Donnybrook Stadium, Dublin": [
+53.321,
+-6.233,
+"ground",
+"Donnybrook Stadium"
+],
+"Donnybrook Stadium, Ireland": [
+53.321,
+-6.233,
+"ground",
+"Donnybrook Stadium"
+],
+"Donnybrook, Dublin": [
+53.321,
+-6.233,
+"manual",
+"Donnybrook Stadium"
+],
+"Donnybrook, Dublin, Ireland": [
+53.321,
+-6.233,
+"manual",
+"Donnybrook Stadium"
+],
+"Drachten, Netherlands": [
+53.1,
+6.1,
+"ground",
+""
+],
+"Dresden": [
+51.05,
+13.74,
+"ground",
+""
+],
+"Driebergen, Netherlands": [
+52.05,
+5.283,
+"ground",
+""
+],
+"Dubai Exiles Rugby Ground": [
+null,
+null,
+"not found",
+""
+],
+"Dublin": [
+53.35,
+-6.26,
+"ground",
+""
+],
+"Dublin, Ireland": [
+53.35,
+-6.26,
+"ground",
+""
+],
+"Dunaferr Aréna, Dunaújváros": [
+null,
+null,
+"not found",
+""
+],
+"Dunbar": [
+56.003,
+-2.517,
+"ground",
+""
+],
+"Durban, South Africa": [
+-29.883,
+31.05,
+"ground",
+""
+],
+"Dynamo Stadium, Chişinău": [
+null,
+null,
+"not found",
+""
+],
+"Dynamo-Stadion, Charkiw": [
+null,
+null,
+"not found",
+""
+],
+"ECOlight Stadium, Pukekohe": [
+-37.198,
+174.908,
+"ground",
+"Growers Stadium"
+],
+"EPRFU Stadium, Port Elizabeth": [
+-33.982,
+25.639,
+"ground",
+"EPRU Stadium"
+],
+"Eagle's Nest Stadium, Quezon City": [
+null,
+null,
+"not found",
+""
+],
+"Eagles Nest Stadium, Bagong Silangan": [
+null,
+null,
+"not found",
+""
+],
+"Eagles Nest Stadium, Laguna": [
+null,
+null,
+"not found",
+""
+],
+"East London, Eastern Cape": [
+-33.017,
+27.905,
+"ground",
+""
+],
+"Ebbw Vale": [
+51.78,
+-3.21,
+"ground",
+""
+],
+"Eden Park, Auckland": [
+-36.875,
+174.745,
+"ground",
+"Eden Park"
+],
+"Eden Park, Auckland (New Zealand)": [
+-36.875,
+174.745,
+"ground",
+"Eden Park"
+],
+"Eden Park, Auckland, New Zealand": [
+-36.875,
+174.745,
+"ground",
+"Eden Park"
+],
+"Edinburgh": [
+55.953,
+-3.189,
+"ground",
+""
+],
+"Edinburgh Academicals RFC": [
+null,
+null,
+"not found",
+""
+],
+"Edinburgh Academicals, Edinburgh": [
+55.953,
+-3.189,
+"town",
+""
+],
+"Edinburgh Rugby Stadium, Edinburgh": [
+55.942,
+-3.244,
+"ground",
+"Edinburgh Rugby Stadium"
+],
+"Edinburgh, Scotland": [
+55.953,
+-3.189,
+"ground",
+""
+],
+"Edmond Machtens Stadium, Brussels": [
+50.855,
+4.311,
+"ground",
+"Edmond Machtens Stadium"
+],
+"Edmonton": [
+53.534,
+-113.49,
+"ground",
+""
+],
+"Edmonton, Canada": [
+53.534,
+-113.49,
+"ground",
+""
+],
+"Edogawa Stadium, Tokyo": [
+35.655,
+139.852,
+"ground",
+"Edogawa Stadium"
+],
+"Eerikkilä Areena, Tammela": [
+null,
+null,
+"not found",
+""
+],
+"Egao Kenko Stadium, Kumamoto": [
+32.837,
+130.8,
+"ground",
+"Egao Kenko Stadium"
+],
+"Eindhoven, Netherlands": [
+51.433,
+5.483,
+"ground",
+""
+],
+"Eirias Stadium, Colwyn Bay, Wales": [
+53.291,
+-3.713,
+"ground",
+"Eirias Stadium"
+],
+"Ekeberg": [
+null,
+null,
+"not found",
+""
+],
+"Ekebergparken, Oslo": [
+null,
+null,
+"not found",
+""
+],
+"El Ejido": [
+36.783,
+-2.817,
+"ground",
+""
+],
+"El Ejido, Spain": [
+36.783,
+-2.817,
+"ground",
+""
+],
+"El Pantano Stadium, Alicante, Spain": [
+38.345,
+-0.483,
+"town",
+""
+],
+"El Puerto de Santa María": [
+36.601,
+-6.238,
+"ground",
+""
+],
+"Elland Road, Leeds, England": [
+53.778,
+-1.572,
+"ground",
+"Elland Road"
+],
+"Ellerslie Rugby Park, Edmonton": [
+53.427,
+-113.514,
+"ground",
+"Ellerslie Rugby Park"
+],
+"Ellerslie Rugby Park, Edmonton, Alberta": [
+53.427,
+-113.514,
+"ground",
+"Ellerslie Rugby Park"
+],
+"Ellis Park Stadium, Johannesburg": [
+-26.198,
+28.061,
+"ground",
+"Ellis Park Stadium"
+],
+"Ellis Park Stadium, Johannesburg (South Africa)": [
+-26.198,
+28.061,
+"ground",
+"Ellis Park Stadium"
+],
+"Ellis Park, Johannesburg (South Africa)": [
+-26.204,
+28.046,
+"town",
+""
+],
+"Emil Alexandrescu, Iași": [
+47.185,
+27.561,
+"search",
+"Emil Alexandrescu Stadium"
+],
+"Emirates Airline Park, Johannesburg": [
+-26.198,
+28.061,
+"ground",
+"Ellis Park Stadium"
+],
+"Englewood High School, Englewood, Colorado": [
+39,
+-105.5,
+"town",
+""
+],
+"Enkoping": [
+59.636,
+17.076,
+"ground",
+""
+],
+"Enkoping, Sweden": [
+59.636,
+17.076,
+"ground",
+""
+],
+"Enköping": [
+59.636,
+17.076,
+"ground",
+""
+],
+"Enköping Rugbyklubb, Enköping": [
+59.636,
+17.076,
+"town",
+""
+],
+"Enköping, Sweden": [
+59.636,
+17.076,
+"ground",
+""
+],
+"Enschede": [
+52.222,
+6.893,
+"ground",
+""
+],
+"Epsom Showgrounds, Auckland": [
+-36.891,
+174.778,
+"manual",
+"Auckland Showgrounds"
+],
+"Erritsø Idrætscenter, Fredericia": [
+null,
+null,
+"not found",
+""
+],
+"Esher, England": [
+51.369,
+-0.365,
+"ground",
+""
+],
+"Eskilstuna": [
+59.371,
+16.51,
+"ground",
+""
+],
+"Essen": [
+51.451,
+7.013,
+"ground",
+""
+],
+"Estadi Baldiri Aleu, Sant Boi de Llobregat": [
+41.336,
+2.043,
+"town",
+""
+],
+"Estadi De Rugby, L'Hospitalet de Llobregat": [
+41.36,
+2.1,
+"town",
+""
+],
+"Estadi Nacional, Andorra la Vella, Andorra": [
+42.505,
+1.518,
+"ground",
+"Estadi Nacional"
+],
+"Estadi Olimpic de Montjuic, Barcelona": [
+41.365,
+2.156,
+"ground",
+"Estadi Olímpic Lluís Companys"
+],
+"Estadi Olímpic Lluís Companys, Barcelona": [
+41.365,
+2.156,
+"ground",
+"Estadi Olímpic Lluís Companys"
+],
+"Estadi de Montjuïc, Barcelona": [
+41.383,
+2.177,
+"town",
+""
+],
+"Estadio 23 de Agosto, San Salvador de Jujuy": [
+-24.199,
+-65.291,
+"ground",
+"Estadio 23 de Agosto"
+],
+"Estadio Alfredo Harp Helú, Mexico City": [
+19.404,
+-99.085,
+"ground",
+"Estadio Alfredo Harp Helú"
+],
+"Estadio Arquitecto Ricardo Etcheverri, Buenos Aires": [
+-34.618,
+-58.448,
+"ground",
+"Estadio Arquitecto Ricardo Etcheverri"
+],
+"Estadio Arquitecto Ricardo Etcheverry, Buenos Aires": [
+-34.618,
+-58.448,
+"ground",
+"Estadio Arquitecto Ricardo Etcheverri"
+],
+"Estadio Arístides Pineda, Valencia": [
+39.47,
+-0.376,
+"town",
+""
+],
+"Estadio Atlético Tucumán, San Miguel de Tucumán": [
+-26.817,
+-65.217,
+"town",
+""
+],
+"Estadio Brigadier General Estanislao López, Santa Fe": [
+-31.663,
+-60.725,
+"ground",
+"Estadio Brigadier General Estanislao López"
+],
+"Estadio Centenario, Resistencia": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Chapina, Sevilla": [
+37.389,
+-5.995,
+"town",
+""
+],
+"Estadio Charrúa, Montevideo": [
+-34.878,
+-56.089,
+"ground",
+"Estadio Charrúa"
+],
+"Estadio Charrúa, Montevideo (Uruguay)": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Charrúa, Montevideo, Uruguay": [
+-34.878,
+-56.089,
+"ground",
+"Estadio Charrúa"
+],
+"Estadio Charrúa, Montevideo, uruguay": [
+-34.878,
+-56.089,
+"ground",
+"Estadio Charrúa"
+],
+"Estadio Cincuentenario, Antioquia": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Cincuentenario, Medellín": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Ciudad de La Plata, La Plata": [
+-34.914,
+-57.989,
+"ground",
+"Estadio Único Diego Armando Maradona"
+],
+"Estadio Ciudad de Málaga, Málaga": [
+36.681,
+-4.458,
+"ground",
+"Estadio Ciudad de Málaga"
+],
+"Estadio Domingo Burgueno, Maldonado, Uruguay": [
+-34.914,
+-54.955,
+"ground",
+"Estadio Domingo Burgueño"
+],
+"Estadio Domingo Burgueño Miguel, Punta del Este": [
+-34.914,
+-54.955,
+"search",
+"Estadio Domingo Burgueño"
+],
+"Estadio Domingo Burgueño, Maldonado": [
+-34.914,
+-54.955,
+"ground",
+"Estadio Domingo Burgueño"
+],
+"Estadio Domingo Burgueño, Punta del Este": [
+-34.914,
+-54.955,
+"ground",
+"Estadio Domingo Burgueño"
+],
+"Estadio Dr. Oswaldo Teixeira Duarte, São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"Estadio El Deleite, Aranjuez, Spain": [
+40.033,
+-3.603,
+"town",
+""
+],
+"Estadio El Malecón, Torrelavega": [
+43.351,
+-4.064,
+"ground",
+"Estadio El Malecón"
+],
+"Estadio El Pantan, Villajoyosa": [
+38.505,
+-0.233,
+"town",
+""
+],
+"Estadio El Salitre, Bogotá": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Elías Figueroa": [
+-33.022,
+-71.64,
+"ground",
+"Estadio Elías Figueroa Brander"
+],
+"Estadio Elías Figueroa Brander, Valparaíso": [
+-33.022,
+-71.64,
+"ground",
+"Estadio Elías Figueroa Brander"
+],
+"Estadio Elías Figueroa, Valparaíso": [
+-33.022,
+-71.64,
+"ground",
+"Estadio Elías Figueroa Brander"
+],
+"Estadio Ferro Carril Oeste, Buenos Aires": [
+-34.618,
+-58.448,
+"ground",
+"Estadio Arquitecto Ricardo Etcheverri"
+],
+"Estadio Ferro Carril Oeste, Buenos Aires (Argentina)": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Ferro Carril Oeste, Buenos Aires, Argentina": [
+-34.618,
+-58.448,
+"ground",
+"Estadio Arquitecto Ricardo Etcheverri"
+],
+"Estadio Fiscal de Talca, Talca": [
+-35.42,
+-71.674,
+"ground",
+"Estadio Fiscal de Talca"
+],
+"Estadio GEBA, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+"Estadio GEBA"
+],
+"Estadio General Adrián Jara, Luque": [
+null,
+null,
+"not found",
+""
+],
+"Estadio General Pablo Rojas, Asunción": [
+-25.3,
+-57.638,
+"ground",
+"Estadio General Pablo Rojas"
+],
+"Estadio Gigante de Arroyito, Rosario": [
+-32.914,
+-60.674,
+"ground",
+"Estadio Gigante de Arroyito"
+],
+"Estadio Gran Parque Central, Montevideo": [
+-34.884,
+-56.159,
+"ground",
+"Estadio Gran Parque Central"
+],
+"Estadio Gran Parque Central, Montevideo, Uruguay": [
+-34.884,
+-56.159,
+"ground",
+"Estadio Gran Parque Central"
+],
+"Estadio Héroes de Curupayty, Asunción": [
+-25.257,
+-57.531,
+"ground",
+"Estadio Héroes de Curupayty"
+],
+"Estadio Héroes de Curupayty, Luque": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Héroes de Curupaytí, Luque": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Jorge Luis Hirschi, Buenos Aires": [
+-34.912,
+-57.939,
+"manual",
+"Estadio Jorge Luis Hirschi"
+],
+"Estadio Jorge Luis Hirschi, La Plata": [
+-34.912,
+-57.939,
+"ground",
+"Estadio Jorge Luis Hirschi"
+],
+"Estadio José Amalfitani, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+"José Amalfitani Stadium"
+],
+"Estadio José María Minella, Mar del Plata": [
+-38.018,
+-57.582,
+"ground",
+"Estadio José María Minella"
+],
+"Estadio José Zorrilla, Valladolid": [
+41.645,
+-4.761,
+"manual",
+"José Zorrilla Stadium"
+],
+"Estadio La Granja, Curicó": [
+-34.974,
+-71.23,
+"ground",
+"Estadio La Granja"
+],
+"Estadio La Nueva Balastera, Palencia": [
+42.012,
+-4.516,
+"ground",
+"Estadio Nueva Balastera"
+],
+"Estadio La Portada, La Serena, Chile": [
+-29.911,
+-71.252,
+"ground",
+"Estadio La Portada"
+],
+"Estadio Libertadores de América, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Estadio Luis Franzini, Montevideo": [
+-34.917,
+-56.167,
+"ground",
+"Estadio Luis Franzini"
+],
+"Estadio Malvinas Argentinas, Mendoza": [
+-32.89,
+-68.88,
+"ground",
+"Estadio Malvinas Argentinas"
+],
+"Estadio Malvinas Argentinas, Mendoza, Argentina": [
+-32.89,
+-68.88,
+"ground",
+"Estadio Malvinas Argentinas"
+],
+"Estadio Manuel Martínez Valero, Elche": [
+38.267,
+-0.663,
+"ground",
+"Estadio Martínez Valero"
+],
+"Estadio Mario Alberto Kempes, Cordoba": [
+-31.369,
+-64.246,
+"ground",
+"Estadio Mario Alberto Kempes"
+],
+"Estadio Mario Alberto Kempes, Córdoba": [
+-31.369,
+-64.246,
+"ground",
+"Estadio Mario Alberto Kempes"
+],
+"Estadio Martins Pereira, São Jose dos Campos": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Metropolitano, Madrid": [
+40.436,
+-3.599,
+"ground",
+"Metropolitano Stadium"
+],
+"Estadio Monte Romero, Murcia": [
+37.983,
+-1.13,
+"town",
+""
+],
+"Estadio Monumental Antonio Vespucio Liberti, Buenos Aires": [
+-34.545,
+-58.45,
+"ground",
+"Estadio Monumental (Buenos Aires)"
+],
+"Estadio Monumental José Fierro, Tucumán": [
+-26.813,
+-65.199,
+"ground",
+"Estadio Monumental José Fierro"
+],
+"Estadio Municipal Juan Rojas, Almería": [
+36.862,
+-2.445,
+"ground",
+"Estadio Municipal Juan Rojas"
+],
+"Estadio Municipal de Butarque, Leganés": [
+40.34,
+-3.761,
+"ground",
+"Butarque Stadium"
+],
+"Estadio Municipal de La Pintana, Santiago de Chile": [
+-33.587,
+-70.636,
+"ground",
+"Estadio Municipal de La Pintana"
+],
+"Estadio Municipal, Medina del Campo": [
+41.3,
+-4.917,
+"town",
+""
+],
+"Estadio Nacional Complutense": [
+40.438,
+-3.728,
+"ground",
+"Estadio Nacional Complutense"
+],
+"Estadio Nacional Complutense, Madrid": [
+40.438,
+-3.728,
+"ground",
+"Estadio Nacional Complutense"
+],
+"Estadio Nacional Complutense, Madrid, Spain": [
+40.438,
+-3.728,
+"ground",
+"Estadio Nacional Complutense"
+],
+"Estadio Nacional Julio Martinez Pradanos, Santiago": [
+-33.464,
+-70.611,
+"ground",
+"Estadio Nacional Julio Martínez Prádanos"
+],
+"Estadio Nacional Julio Martinez Pradanos, Santiago (Chile)": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Nacional Universidad Complutense, Madrid": [
+40.438,
+-3.728,
+"search",
+"Estadio Nacional Complutense"
+],
+"Estadio Nacional de Chile, Santiago de Chile": [
+-33.464,
+-70.611,
+"ground",
+"Estadio Nacional Julio Martínez Prádanos"
+],
+"Estadio Nacional, Montevideo": [
+-34.906,
+-56.184,
+"town",
+""
+],
+"Estadio Nelson Mandela, Torrevieja": [
+37.978,
+-0.683,
+"town",
+""
+],
+"Estadio Nuevo Vivero, Badajoz": [
+38.859,
+-7.006,
+"ground",
+"Estadio Nuevo Vivero"
+],
+"Estadio Olímpico de la Cartuja, Seville": [
+37.417,
+-6.005,
+"ground",
+"Estadio de La Cartuja"
+],
+"Estadio Padre Ernesto Martearena, Salta": [
+-24.821,
+-65.419,
+"ground",
+"Estadio Padre Ernesto Martearena"
+],
+"Estadio Parque Artigas Las Piedras": [
+-34.724,
+-56.203,
+"ground",
+"Estadio Parque Artigas Las Piedras"
+],
+"Estadio Parque Artigas, Paysandú": [
+-32.323,
+-58.072,
+"ground",
+"Estadio Parque Artigas"
+],
+"Estadio Parque Federico Omar Saroldi, Montevideo": [
+-34.862,
+-56.202,
+"ground",
+"Estadio Saroldi"
+],
+"Estadio Pedro Escartín, Guadalajara": [
+20.677,
+-103.347,
+"town",
+"Estadio Pedro Escartín"
+],
+"Estadio Pedro Escartín, Guadalajara, Spain": [
+20.677,
+-103.347,
+"town",
+"Estadio Pedro Escartín"
+],
+"Estadio Pepe Rojo, Valladolid": [
+41.66,
+-4.673,
+"ground",
+"Estadio Pepe Rojo"
+],
+"Estadio Príncipes de España, Palma de Mallorca": [
+39.567,
+2.65,
+"town",
+""
+],
+"Estadio Raúl Conti, Puerto Madryn": [
+-42.778,
+-65.038,
+"ground",
+"Estadio Raúl Conti"
+],
+"Estadio Ricardo Etcheverry, Buenos Aires": [
+-34.618,
+-58.448,
+"ground",
+"Estadio Arquitecto Ricardo Etcheverri"
+],
+"Estadio Roberto Tapatio Mendez, Mexiko-Stadt": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Roberto Tapatio Méndez, Mexiko-Stadt": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Romelio Martínez, Barranquilla": [
+null,
+null,
+"not found",
+""
+],
+"Estadio San Carlos de Apoquindo, Las Condes": [
+-33.396,
+-70.501,
+"ground",
+"Claro Arena"
+],
+"Estadio San Carlos de Apoquindo, Santiago": [
+-33.396,
+-70.501,
+"ground",
+"Claro Arena"
+],
+"Estadio San Carlos de Apoquindo, Santiago de Chile": [
+-33.396,
+-70.501,
+"ground",
+"Claro Arena"
+],
+"Estadio San Carlos de Apoquindo, Santiago, Chile": [
+-33.396,
+-70.501,
+"ground",
+"Claro Arena"
+],
+"Estadio San Juan del Bicentenario, San Juan": [
+-31.612,
+-68.528,
+"ground",
+"Estadio San Juan del Bicentenario"
+],
+"Estadio San Lázaro, Santiago de Compostela": [
+42.878,
+-8.544,
+"town",
+""
+],
+"Estadio Santa Laura-Universidad SEK, Santiago, Chile": [
+-33.405,
+-70.659,
+"ground",
+"Estadio Santa Laura-Universidad SEK"
+],
+"Estadio Santiago Bueras, Maipu, Chile": [
+-33.507,
+-70.749,
+"ground",
+"Estadio Santiago Bueras"
+],
+"Estadio Saroldi, Montevideo, Uruguay": [
+-34.862,
+-56.202,
+"ground",
+"Estadio Saroldi"
+],
+"Estadio Sausalita, Viña del Mar": [
+-33.024,
+-71.552,
+"town",
+""
+],
+"Estadio Sausalito, Vina del Mar": [
+-33.014,
+-71.535,
+"ground",
+"Sausalito Stadium"
+],
+"Estadio Sausalito, Vina del Mar (Chile)": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Sausalito, Viña del Mar": [
+-33.014,
+-71.535,
+"ground",
+"Sausalito Stadium"
+],
+"Estadio Suppici, Colonia del Sacramento": [
+-34.467,
+-57.845,
+"ground",
+"Estadio Profesor Alberto Suppici"
+],
+"Estadio Universidad Complutense de Madrid, Madrid": [
+40.438,
+-3.728,
+"ground",
+"Estadio Nacional Complutense"
+],
+"Estadio Valle del Arcipreste, Majadahonda": [
+null,
+null,
+"not found",
+""
+],
+"Estadio Vallehermoso, Madrid": [
+40.442,
+-3.71,
+"ground",
+"Estadio de Vallehermoso"
+],
+"Estadio Villa Mitre, Bahía Blanca": [
+-38.717,
+-62.267,
+"town",
+""
+],
+"Estadio de La Cartuja, Sevilla": [
+37.417,
+-6.005,
+"ground",
+"Estadio de La Cartuja"
+],
+"Estadio de Rubgy de Villajoyosa, Villajoyosa": [
+38.505,
+-0.233,
+"town",
+""
+],
+"Estadio de San Juan": [
+null,
+null,
+"not found",
+""
+],
+"Estadio de Vallehermoso, Madrid": [
+40.442,
+-3.71,
+"ground",
+"Estadio de Vallehermoso"
+],
+"Estadio de la Fuerzas, Asunción": [
+-25.28,
+-57.634,
+"town",
+""
+],
+"Estadio Único Madre de Ciudades, Santiago del Estero": [
+-27.766,
+-64.27,
+"ground",
+"Estadio Único Madre de Ciudades"
+],
+"Estádio Alfredo da Silva, Lavradio": [
+38.665,
+-9.069,
+"town",
+""
+],
+"Estádio Algarve, São João da Venda, Portugal": [
+37.088,
+-7.975,
+"ground",
+"Estádio Algarve"
+],
+"Estádio António Coimbra da Mota, Estoril": [
+38.716,
+-9.406,
+"ground",
+"Estádio António Coimbra da Mota"
+],
+"Estádio Cidade de Coimbra, Coimbra, Portugal": [
+40.203,
+-8.408,
+"ground",
+"Estádio Cidade de Coimbra"
+],
+"Estádio Cidade de Coimbra, Portugal": [
+40.203,
+-8.408,
+"ground",
+"Estádio Cidade de Coimbra"
+],
+"Estádio Jayme Cintra, Jundiaí": [
+null,
+null,
+"not found",
+""
+],
+"Estádio Martins Pereira, São José dos Campos": [
+null,
+null,
+"not found",
+""
+],
+"Estádio Martins Pereira, São José dos Campos, Brazil": [
+null,
+null,
+"not found",
+""
+],
+"Estádio Municipal Du Cambusano, Jacareí": [
+null,
+null,
+"not found",
+""
+],
+"Estádio Municipal Prefeito José Liberatti, Osasco": [
+null,
+null,
+"not found",
+""
+],
+"Estádio Municipal Sérgio Conceição, Coimbra": [
+40.187,
+-8.51,
+"ground",
+"Estádio Municipal Sérgio Conceição"
+],
+"Estádio Municipal do Cartaxo, Cartaxo": [
+39.15,
+-8.783,
+"town",
+""
+],
+"Estádio Municipal, Arcos de Valdevez": [
+41.847,
+-8.419,
+"town",
+""
+],
+"Estádio Municipal, Caldas da Rainha": [
+39.407,
+-9.136,
+"town",
+""
+],
+"Estádio Municipal, Coimbra": [
+40.203,
+-8.414,
+"town",
+""
+],
+"Estádio Municipal, Varginha": [
+null,
+null,
+"not found",
+""
+],
+"Estádio Nacional, Lisbon": [
+38.709,
+-9.261,
+"ground",
+"Estádio Nacional"
+],
+"Estádio Nacional, Lissabon": [
+38.709,
+-9.261,
+"ground",
+"Estádio Nacional"
+],
+"Estádio Nacional, Oeiras": [
+38.709,
+-9.261,
+"ground",
+"Estádio Nacional"
+],
+"Estádio Nicolau Alayon, São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"Estádio Nogueirão, Mogi das Cruzes": [
+null,
+null,
+"not found",
+""
+],
+"Estádio Presidente Eurico Gaspar Dutra, Cuiabá": [
+null,
+null,
+"not found",
+""
+],
+"Estádio Universitária de Lisboa, Lissabon": [
+38.725,
+-9.15,
+"town",
+""
+],
+"Estádio Universitário de Coimbra, Coimbra": [
+40.206,
+-8.435,
+"ground",
+"Coimbra University Stadium"
+],
+"Estádio Universitário de Lisboa, Lisbon": [
+38.752,
+-9.162,
+"ground",
+"Lisbon University Stadium"
+],
+"Estádio Universitário de Lisboa, Lisbon, Portugal": [
+38.752,
+-9.162,
+"ground",
+"Lisbon University Stadium"
+],
+"Estádio Universitário de Lisboa, Lissabon": [
+38.752,
+-9.162,
+"ground",
+"Lisbon University Stadium"
+],
+"Estádio Universitário, Lisbon": [
+38.725,
+-9.15,
+"town",
+""
+],
+"Estádio da Montanha, Bento Gonçalves": [
+null,
+null,
+"not found",
+""
+],
+"Estádio do Canindé, São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"Estádio do Pacaembu, São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"Estádio do Restelo, Lisbon": [
+38.703,
+-9.208,
+"ground",
+"Estádio do Restelo"
+],
+"Estádio do Restelo, Lissabon": [
+38.703,
+-9.208,
+"ground",
+"Estádio do Restelo"
+],
+"Esztergom": [
+null,
+null,
+"not found",
+""
+],
+"Esztergom, Hungary": [
+null,
+null,
+"not found",
+""
+],
+"Exhibition Ground, Brisbane": [
+-27.45,
+153.033,
+"ground",
+"Brisbane Showgrounds"
+],
+"FC Total, Querétaro": [
+20.583,
+-100.383,
+"town",
+""
+],
+"FFC Rugby Aréna Tatra Smíchov, Czech Republic": [
+null,
+null,
+"not found",
+""
+],
+"FMG Stadium Waikato, Hamilton": [
+-37.781,
+175.268,
+"ground",
+"Waikato Stadium"
+],
+"FNB Stadium, Johannesburg": [
+-26.235,
+27.982,
+"ground",
+"FNB Stadium"
+],
+"FORFAIT": [
+null,
+null,
+"not found",
+""
+],
+"Fana Stadion, Bergen, Norway": [
+null,
+null,
+"not found",
+""
+],
+"Fana-Stadion, Bergen": [
+null,
+null,
+"not found",
+""
+],
+"Fanie du Toit Stadium, Potchefstroom": [
+-26.715,
+27.103,
+"town",
+""
+],
+"Fattori, L'Aquila": [
+42.356,
+13.404,
+"search",
+"Stadio Tommaso Fattori"
+],
+"FedExField, Washington D.C., United States": [
+38.908,
+-76.864,
+"ground",
+"Northwest Stadium"
+],
+"Feodosiya": [
+null,
+null,
+"not found",
+""
+],
+"Ferro Caril Oeste, Buenos Aires, Argentina": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Ferro Carrill Oeste Stadium, Buenos Aires": [
+-34.619,
+-58.448,
+"manual",
+"Estadio Arquitecto Ricardo Etcheverri"
+],
+"Ferrocarril Stadium, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Ferrocarrill Oeste, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Fiat Arena - Stadion Josefa Kohouta, Říčany": [
+null,
+null,
+"not found",
+""
+],
+"Fifth Third Bank Stadium, Kennesaw, Georgia": [
+34.029,
+-84.568,
+"ground",
+"Fifth Third Stadium"
+],
+"Fili Stadium, Moscow": [
+55.756,
+37.618,
+"town",
+""
+],
+"Fili-Stadion, Moskau": [
+null,
+null,
+"not found",
+""
+],
+"Finland": [
+null,
+null,
+"not found",
+""
+],
+"Fletcher's Fields, Markham": [
+43.918,
+-79.384,
+"ground",
+"Fletcher's Fields"
+],
+"Fletcher's Fields, Markham, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Fletcher's Fields, Toronto": [
+43.918,
+-79.384,
+"ground",
+"Fletcher's Fields"
+],
+"Focşani": [
+45.7,
+27.18,
+"ground",
+""
+],
+"Forsyth Barr Stadium, Dunedin": [
+-45.869,
+170.524,
+"ground",
+"Forsyth Barr Stadium"
+],
+"Forsyth Barr Stadium, Dunedin (New Zealand)": [
+-45.869,
+170.524,
+"ground",
+"Forsyth Barr Stadium"
+],
+"Fortuna Arena, Prag": [
+null,
+null,
+"not found",
+""
+],
+"Fosen": [
+null,
+null,
+"not found",
+""
+],
+"Frameries": [
+50.4,
+3.9,
+"ground",
+""
+],
+"Frankfurt": [
+50.111,
+8.682,
+"ground",
+""
+],
+"Frankfurt am Main": [
+50.111,
+8.682,
+"ground",
+""
+],
+"Frankfurter Volksbank Stadion, Frankfurt": [
+50.128,
+8.723,
+"ground",
+"BBBank Arena"
+],
+"Franklin's Gardens, Northampton": [
+52.239,
+-0.92,
+"ground",
+"Franklin's Gardens"
+],
+"Fraser Park, Timaru": [
+-44.397,
+171.226,
+"search",
+"Fraser Park (Timaru)"
+],
+"Frederiksberg Idrætspark, Kopenhagen": [
+55.68,
+12.498,
+"ground",
+"Frederiksberg Idrætspark"
+],
+"Frederiksberg stadion, Kopenhagen": [
+55.676,
+12.568,
+"town",
+""
+],
+"Frederiksberg-Stadion, Kopenhagen": [
+55.676,
+12.568,
+"town",
+""
+],
+"Fredriksberg Stadion, Kopenhagen": [
+55.676,
+12.568,
+"town",
+""
+],
+"Free State Stadium , Bloemfontein": [
+-29.117,
+26.209,
+"ground",
+"Free State Stadium"
+],
+"Free State Stadium, Bloemfontein": [
+-29.117,
+26.209,
+"ground",
+"Free State Stadium"
+],
+"Fritz Grunebaum, Heidelberg": [
+49.391,
+8.668,
+"search",
+"Fritz-Grunebaum-Sportpark"
+],
+"Fritz-Grunebaum-Sportpark, Heidelberg": [
+49.391,
+8.668,
+"ground",
+"Fritz-Grunebaum-Sportpark"
+],
+"Fukuoka Hakatanomori Stadium, Fukuoka": [
+33.59,
+130.402,
+"town",
+""
+],
+"Fukuoka Hakatanomori Stadium, Fukuoka, Japan": [
+33.59,
+130.402,
+"town",
+""
+],
+"Fukuoka, Japan": [
+33.59,
+130.402,
+"ground",
+""
+],
+"Fundo La Querencia, Lima": [
+null,
+null,
+"not found",
+""
+],
+"Fès": [
+34.043,
+-5.003,
+"ground",
+""
+],
+"Fécamp, France": [
+49.76,
+0.38,
+"ground",
+""
+],
+"GAMF pálya, Kecskemét": [
+null,
+null,
+"not found",
+""
+],
+"GIO Stadium Canberra, Canberra": [
+-35.25,
+149.103,
+"ground",
+"Canberra Stadium"
+],
+"Gaborone RC, Gaborone": [
+-24.658,
+25.912,
+"town",
+""
+],
+"Gaborone Rugby Club, Gaborone": [
+-24.658,
+25.912,
+"town",
+""
+],
+"Gala": [
+null,
+null,
+"not found",
+""
+],
+"Gala RFC, Galashiels": [
+55.607,
+-2.783,
+"manual",
+"Netherdale"
+],
+"Galway": [
+53.272,
+-9.049,
+"ground",
+""
+],
+"Gare de La Croix du Prince, Pau": [
+43.286,
+-0.379,
+"ground",
+""
+],
+"Gdańsk": [
+null,
+null,
+"not found",
+""
+],
+"Gdynia": [
+null,
+null,
+"not found",
+""
+],
+"Gelendschik": [
+null,
+null,
+"not found",
+""
+],
+"Gemeentelijk Sportpark, Alkmaar": [
+52.633,
+4.75,
+"town",
+""
+],
+"Gemeentelijk Sportpark, Bussum": [
+52.283,
+5.167,
+"town",
+""
+],
+"Gemeentelijk Sportpark, Hilversum": [
+52.233,
+5.167,
+"town",
+""
+],
+"Geneva, Switzerland": [
+46.833,
+8.333,
+"town",
+""
+],
+"Genf": [
+46.202,
+6.147,
+"ground",
+""
+],
+"Geodis Park, Nashville": [
+36.13,
+-86.766,
+"ground",
+"Geodis Park"
+],
+"George Allen Field, Long Beach, California": [
+33.786,
+-118.111,
+"ground",
+"George Allen Field"
+],
+"Georgetown": [
+null,
+null,
+"not found",
+""
+],
+"Georgetown, Guyana": [
+null,
+null,
+"not found",
+""
+],
+"Gera": [
+50.881,
+12.083,
+"ground",
+""
+],
+"Ghencea Sports Complex, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Ghencea Sports Complex, Bucharest, Romania": [
+44.432,
+26.104,
+"town",
+""
+],
+"Ghent, Belgium": [
+51.054,
+3.725,
+"ground",
+""
+],
+"Gimnasia y Esgrima, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"Girona, Barcelona": [
+41.984,
+2.821,
+"manual",
+""
+],
+"Girona, Spain": [
+41.984,
+2.821,
+"ground",
+""
+],
+"Glamorgan Wanderers": [
+null,
+null,
+"not found",
+""
+],
+"Glamorgan Wanderers RFC, Cardiff": [
+51.482,
+-3.179,
+"town",
+""
+],
+"Glamorgan Wanderers, Cardiff": [
+51.482,
+-3.179,
+"town",
+""
+],
+"Glamorgan Wanderers, Wales": [
+null,
+null,
+"not found",
+""
+],
+"Glasgow": [
+55.861,
+-4.25,
+"ground",
+""
+],
+"Glauchau": [
+null,
+null,
+"not found",
+""
+],
+"Glover Field, Anaheim, California": [
+33.848,
+-117.921,
+"search",
+"Glover Stadium/Dee Fee Field"
+],
+"Go Media Stadium Mt Smart, Auckland": [
+-36.918,
+174.812,
+"search",
+"Mount Smart Stadium"
+],
+"Goldington Road, Bedford": [
+52.14,
+-0.458,
+"ground",
+"Goldington Road"
+],
+"Gothenburg": [
+57.708,
+11.967,
+"ground",
+""
+],
+"Government Stadium, Hong Kong": [
+22.274,
+114.189,
+"ground",
+"Hong Kong Stadium"
+],
+"Gradski sportski centar, Makarska": [
+43.3,
+17.033,
+"town",
+""
+],
+"Gradski stadion, Makarska": [
+43.3,
+17.033,
+"town",
+""
+],
+"Gradski stadion, Pančevo": [
+null,
+null,
+"not found",
+""
+],
+"Grand Cayman, Cayman Islands": [
+19.33,
+-81.24,
+"ground",
+""
+],
+"Grand Stade Lille Métropole, Villeneuve d'Ascq": [
+50.612,
+3.13,
+"ground",
+"Stade Pierre-Mauroy"
+],
+"Greenyards, Melrose": [
+55.6,
+-2.723,
+"ground",
+"Greenyards"
+],
+"Growthpoint Kings Park, Durban": [
+-29.825,
+31.03,
+"search",
+"Kings Park Stadium"
+],
+"Guangzhou": [
+null,
+null,
+"not found",
+""
+],
+"Görlitz": [
+null,
+null,
+"not found",
+""
+],
+"Göteborg": [
+57.708,
+11.967,
+"ground",
+""
+],
+"HBS-Stadion, Den Haag": [
+52.08,
+4.31,
+"town",
+""
+],
+"HFC Bank Stadium, Suva": [
+-18.15,
+178.449,
+"ground",
+"HFC Bank Stadium"
+],
+"HKFC Ground, Happy Valley": [
+22.274,
+114.182,
+"ground",
+"Hong Kong Football Club Stadium"
+],
+"Haarlem": [
+52.381,
+4.636,
+"ground",
+""
+],
+"Hage Geingob Rugby Stadium, Windhoek": [
+-22.608,
+17.091,
+"ground",
+"Hage Geingob Rugby Stadium"
+],
+"Hage-Geingob-Stadion, Windhoek": [
+-22.57,
+17.084,
+"town",
+""
+],
+"Haguenau": [
+48.82,
+7.79,
+"ground",
+""
+],
+"Hakunila Sports Park, Vantaa, Finland": [
+null,
+null,
+"not found",
+""
+],
+"Hamburg": [
+53.55,
+10,
+"ground",
+""
+],
+"Hamburg, Germany": [
+53.55,
+10,
+"ground",
+""
+],
+"Hamilton Crescent, Glasgow": [
+55.873,
+-4.309,
+"ground",
+"Hamilton Crescent"
+],
+"Hampden Park, Glasgow": [
+55.826,
+-4.252,
+"ground",
+"Hampden Park"
+],
+"Hanazono Rugby Stadium, Higashiosaka, Japan": [
+34.669,
+135.626,
+"ground",
+"Hanazono Rugby Stadium"
+],
+"Hanazono Rugby Stadium, Higashiosaka, Osaka Prefecture": [
+34.669,
+135.626,
+"ground",
+"Hanazono Rugby Stadium"
+],
+"Hanazono Rugby Stadium, Higashiōsaka": [
+34.669,
+135.626,
+"ground",
+"Hanazono Rugby Stadium"
+],
+"Hanazono Rugby Stadium, Higashiōsaka, Japan": [
+34.669,
+135.626,
+"ground",
+"Hanazono Rugby Stadium"
+],
+"Hanazono Rugby Stadium, Higashiōsaka, Osaka": [
+34.669,
+135.626,
+"ground",
+"Hanazono Rugby Stadium"
+],
+"Hanazono Rugby Stadium, Osaka": [
+34.669,
+135.626,
+"ground",
+"Hanazono Rugby Stadium"
+],
+"Hanazono Rugby Stadium, Osaka, Japan": [
+34.669,
+135.626,
+"ground",
+"Hanazono Rugby Stadium"
+],
+"Hanazono-Rugbystadion, Higashiōsaka": [
+34.679,
+135.601,
+"town",
+""
+],
+"Hannover": [
+52.367,
+9.717,
+"ground",
+""
+],
+"Hanover": [
+52.367,
+9.717,
+"ground",
+""
+],
+"Harare": [
+-17.829,
+31.052,
+"ground",
+""
+],
+"Harare Sports Club, Harare": [
+-17.814,
+31.051,
+"ground",
+"Harare Sports Club"
+],
+"Harder Stadium, Santa Barbara, California": [
+34.42,
+-119.854,
+"ground",
+"Harder Stadium"
+],
+"Hartsfield Rugby Grounds, Bulawayo": [
+-20.17,
+28.58,
+"town",
+""
+],
+"Hartsfield, Bulawayo": [
+-20.17,
+28.58,
+"town",
+""
+],
+"Hasely Cranford Stadium, Port of Spain": [
+null,
+null,
+"not found",
+""
+],
+"Hasely Crawford Stadium, Port of Spain": [
+null,
+null,
+"not found",
+""
+],
+"Havelocks Park, Colombo": [
+null,
+null,
+"not found",
+""
+],
+"Havířov, Czech Republic": [
+null,
+null,
+"not found",
+""
+],
+"Hawthornden, Lasswade, Midlothian": [
+55.883,
+-3.117,
+"town",
+""
+],
+"Headingley, Leeds": [
+53.821,
+-1.578,
+"ground",
+""
+],
+"Heart Health Park, Sacramento": [
+38.591,
+-121.438,
+"ground",
+"Heart Health Park"
+],
+"Heart Health Park, Sacramento, United States": [
+38.591,
+-121.438,
+"ground",
+"Heart Health Park"
+],
+"Heidelberg": [
+49.417,
+8.717,
+"ground",
+""
+],
+"Helsingborg": [
+56.05,
+12.717,
+"ground",
+""
+],
+"Helsinki, Finland": [
+null,
+null,
+"not found",
+""
+],
+"Hennigsdorf": [
+null,
+null,
+"not found",
+""
+],
+"Heusenstamm": [
+50.05,
+8.8,
+"ground",
+""
+],
+"Heysel-Stadion (Annex), Brüssel": [
+50.847,
+4.353,
+"town",
+""
+],
+"Heysel-Stadion, Brüssel": [
+50.847,
+4.353,
+"town",
+""
+],
+"Heyselstadion, Brüssel": [
+50.847,
+4.353,
+"town",
+""
+],
+"Hibernians Football Ground, Paola": [
+null,
+null,
+"not found",
+""
+],
+"Hibernians Football Stadium, Paola, Malta": [
+null,
+null,
+"not found",
+""
+],
+"Hibernians Ground, Paola": [
+null,
+null,
+"not found",
+"Tony Bezzina Stadium"
+],
+"Hibernians Ground, Paola, Malta": [
+null,
+null,
+"not found",
+"Tony Bezzina Stadium"
+],
+"Hibernians Stadium, Kordin, Malta": [
+null,
+null,
+"not found",
+"Tony Bezzina Stadium"
+],
+"Hill Dickinson Stadium, Liverpool (England)": [
+53.425,
+-3.003,
+"ground",
+"Hill Dickinson Stadium"
+],
+"Hilversum": [
+52.233,
+5.167,
+"ground",
+""
+],
+"Hive Stadium, Edinburgh": [
+55.953,
+-3.189,
+"town",
+""
+],
+"Hohe Warte Stadium, Vienna, Austria": [
+null,
+null,
+"not found",
+""
+],
+"Hohe Warte, Vienna": [
+null,
+null,
+"not found",
+""
+],
+"Hong Kong": [
+22.3,
+114.2,
+"ground",
+""
+],
+"Hong Kong Football Club Stadium": [
+22.274,
+114.182,
+"ground",
+"Hong Kong Football Club Stadium"
+],
+"Hong Kong Football Club Stadium, Happy Valley": [
+22.274,
+114.182,
+"ground",
+"Hong Kong Football Club Stadium"
+],
+"Hong Kong Football Club Stadium, Hong Kong": [
+22.274,
+114.182,
+"ground",
+"Hong Kong Football Club Stadium"
+],
+"Hong Kong Football Club Stadium, Hongkong": [
+22.274,
+114.182,
+"ground",
+"Hong Kong Football Club Stadium"
+],
+"Hong Kong Jockey Club": [
+22.273,
+114.182,
+"ground",
+""
+],
+"Hong Kong Stadium": [
+22.274,
+114.189,
+"ground",
+"Hong Kong Stadium"
+],
+"Hong Kong Stadium, Causeway Bay": [
+22.274,
+114.189,
+"ground",
+"Hong Kong Stadium"
+],
+"Hong Kong Stadium, Hongkong": [
+22.274,
+114.189,
+"ground",
+"Hong Kong Stadium"
+],
+"Hong Kong Stadium, Victoria Park (Hong Kong)": [
+22.274,
+114.189,
+"manual",
+"Hong Kong Stadium"
+],
+"Hongkong": [
+22.3,
+114.2,
+"ground",
+""
+],
+"Hongkong Stadium, Hongkong": [
+null,
+null,
+"not found",
+""
+],
+"Honjo Stadium, Fukuoka": [
+33.59,
+130.402,
+"town",
+""
+],
+"Honjō-Leichtathletikstadion, Fukuoka": [
+33.59,
+130.402,
+"town",
+""
+],
+"Howthornden, Lasswade, Midlothian": [
+55.883,
+-3.117,
+"town",
+""
+],
+"Hubertussportplatz, Berlin": [
+52.52,
+13.405,
+"town",
+""
+],
+"Hungary": [
+null,
+null,
+"not found",
+""
+],
+"Huy": [
+50.517,
+5.233,
+"ground",
+""
+],
+"Häljarp": [
+55.85,
+12.917,
+"ground",
+""
+],
+"Hürth": [
+50.877,
+6.876,
+"ground",
+""
+],
+"IC Lille, France": [
+null,
+null,
+"not found",
+""
+],
+"INEF Bastiagueiro": [
+null,
+null,
+"not found",
+""
+],
+"INEF Bastiaqueiro, Spain": [
+null,
+null,
+"not found",
+""
+],
+"IPN Zacatenco, Mexiko-Stadt": [
+null,
+null,
+"not found",
+""
+],
+"Ibiza": [
+null,
+null,
+"not found",
+""
+],
+"Illichivets Stadium, Mariupol, Ukraine": [
+47.096,
+37.549,
+"town",
+"Volodymyr Boyko Stadium"
+],
+"Illkirch-Graffenstaden, France": [
+48.53,
+7.72,
+"ground",
+""
+],
+"Imber Court, London": [
+51.389,
+-0.331,
+"ground",
+""
+],
+"Impala Ground, Nairobi": [
+null,
+null,
+"not found",
+""
+],
+"Inca, Mallorca": [
+39.617,
+2.983,
+"town",
+""
+],
+"Incheon Namdong Asiad Rugby Field, Incheon": [
+37.438,
+126.734,
+"ground",
+"Incheon Namdong Asiad Rugby Field"
+],
+"Incheon-Munhak-Stadion, Incheon": [
+37.483,
+126.633,
+"town",
+""
+],
+"Infinity Park, Glendale": [
+39.699,
+-104.935,
+"ground",
+"Infinity Park"
+],
+"Infinity Park, Glendale, Colorado": [
+39,
+-105.5,
+"town",
+""
+],
+"Infinity Park, Glendale, Colorado, United States": [
+39,
+-105.5,
+"town",
+""
+],
+"Instalaciones deportivas La Cartuja, Seville": [
+37.389,
+-5.995,
+"town",
+""
+],
+"Institut national polytechnique, Yamoussoukro": [
+null,
+null,
+"not found",
+""
+],
+"International Stadium Yokohama": [
+35.51,
+139.606,
+"ground",
+"Nissan Stadium (Yokohama)"
+],
+"International Stadium Yokohama, Yokohama": [
+35.51,
+139.606,
+"ground",
+"Nissan Stadium (Yokohama)"
+],
+"International Stadium Yokohama, Yokohama (Japan)": [
+35.51,
+139.606,
+"ground",
+"Nissan Stadium (Yokohama)"
+],
+"International Stadium Yokohama, Yokohama, Japan": [
+35.51,
+139.606,
+"ground",
+"Nissan Stadium (Yokohama)"
+],
+"Inverleith Sports Ground, Edinburgh": [
+55.97,
+-3.22,
+"ground",
+"Inverleith Sports Ground"
+],
+"Inverleith, Edinburgh": [
+55.967,
+-3.214,
+"manual",
+"Inverleith"
+],
+"Ipoh Padang, Ipoh": [
+null,
+null,
+"not found",
+""
+],
+"JIMI RC Vyškov, Vyškov, Czech Republic": [
+null,
+null,
+"not found",
+""
+],
+"Jalan Besar Stadium, Singapore": [
+null,
+null,
+"not found",
+""
+],
+"Jalan Besar Stadium, Singapur": [
+null,
+null,
+"not found",
+""
+],
+"Japan Base, Fukuoka": [
+33.59,
+130.402,
+"town",
+""
+],
+"Japan National Stadium, Tokyo": [
+35.678,
+139.715,
+"ground",
+"Japan National Stadium"
+],
+"Japan National Stadium, Tokyo, Japan": [
+35.678,
+139.715,
+"ground",
+"Japan National Stadium"
+],
+"Jerry Collins Stadium, Porirua": [
+-41.145,
+174.857,
+"ground",
+"Jerry Collins Stadium"
+],
+"Jiujiang Stadium": [
+null,
+null,
+"not found",
+""
+],
+"Johann van Riebeeck Stadium, Witbank": [
+-25.884,
+29.214,
+"ground",
+"Witbank Stadium"
+],
+"Jomo Kenyatta Stadium, Kisumu": [
+null,
+null,
+"not found",
+""
+],
+"Jonava": [
+null,
+null,
+"not found",
+""
+],
+"Josy-Barthel-Stadion, Luxemburg": [
+49.817,
+6.133,
+"town",
+""
+],
+"José Amalfitani Stadium, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+"José Amalfitani Stadium"
+],
+"José Amalfitani Stadium, Buenos Aires, Argentina": [
+-34.604,
+-58.381,
+"town",
+"José Amalfitani Stadium"
+],
+"Junost-Stadion, Krasnodar": [
+45.033,
+38.967,
+"town",
+""
+],
+"Jurbarkas": [
+null,
+null,
+"not found",
+""
+],
+"Jurong West Stadium, Singapur": [
+null,
+null,
+"not found",
+""
+],
+"Juventus Stadium , Turin": [
+45.109,
+7.641,
+"ground",
+"Juventus Stadium"
+],
+"Juventus Stadium, Turin": [
+45.109,
+7.641,
+"ground",
+"Juventus Stadium"
+],
+"Jyväskylä, Finland": [
+null,
+null,
+"not found",
+""
+],
+"KVW-Zaventem Stadium, Brussels": [
+50.847,
+4.353,
+"town",
+""
+],
+"Kai Tak Youth Sports Ground, Hong Kong": [
+22.323,
+114.197,
+"search",
+"Kai Tak Sports Park"
+],
+"Kai Tak Youth Sportsground, Kowloon": [
+22.317,
+114.183,
+"town",
+""
+],
+"Kaldejevo": [
+null,
+null,
+"not found",
+""
+],
+"Kaliningrad Stadium, Kaliningrad": [
+54.698,
+20.534,
+"ground",
+"Kaliningrad Stadium"
+],
+"Kaliningrad-Stadion, Kaliningrad": [
+54.7,
+20.453,
+"town",
+""
+],
+"Kamaishi Recovery Memorial Stadium, Kamaishi": [
+39.328,
+141.892,
+"ground",
+"Kamaishi Recovery Memorial Stadium"
+],
+"Kamaishi Recovery Memorial Stadium, Kamaishi, Iwate": [
+39.328,
+141.892,
+"ground",
+"Kamaishi Recovery Memorial Stadium"
+],
+"Kamaishi Recovery Memorial Stadium, Kamaishi, Japan": [
+39.328,
+141.892,
+"ground",
+"Kamaishi Recovery Memorial Stadium"
+],
+"Kampala": [
+null,
+null,
+"not found",
+""
+],
+"Kampala RC, Kampala": [
+null,
+null,
+"not found",
+""
+],
+"Kapiolani Park, Honolulu, Hawaii": [
+21.267,
+-157.819,
+"ground",
+""
+],
+"Karlskrona": [
+56.161,
+15.586,
+"ground",
+""
+],
+"Karlstad": [
+59.378,
+13.504,
+"ground",
+""
+],
+"Kasuga Field, Fukuoka": [
+33.59,
+130.402,
+"town",
+""
+],
+"Kasuga-Park-Stadion, Fukuoka": [
+33.59,
+130.402,
+"town",
+""
+],
+"Kasugakōen-Stadion, Fukuoka": [
+33.59,
+130.402,
+"town",
+""
+],
+"Kaunas, Lithuania": [
+null,
+null,
+"not found",
+""
+],
+"Kennington Oval, England": [
+51.484,
+-0.115,
+"ground",
+"The Oval"
+],
+"Kennington Oval, London": [
+51.484,
+-0.115,
+"ground",
+"The Oval"
+],
+"Kezar Stadium, San Francisco, California": [
+37.767,
+-122.456,
+"ground",
+"Kezar Stadium"
+],
+"Kharkiv": [
+49.992,
+36.231,
+"ground",
+""
+],
+"Kharkov": [
+null,
+null,
+"not found",
+""
+],
+"Kiew": [
+null,
+null,
+"not found",
+""
+],
+"King Baudouin Stadium (Annex 2), Brussels": [
+50.896,
+4.334,
+"ground",
+"King Baudouin Stadium"
+],
+"King Baudouin Stadium - Annex 2, Brussels": [
+50.847,
+4.353,
+"town",
+""
+],
+"King Baudouin Stadium, Brussels": [
+50.896,
+4.334,
+"ground",
+"King Baudouin Stadium"
+],
+"King Baudouin Stadium, Brussels, Belgium": [
+50.896,
+4.334,
+"ground",
+"King Baudouin Stadium"
+],
+"King's Park Sports Ground, Hong Kong": [
+22.309,
+114.178,
+"ground",
+"King's Park Sports Ground"
+],
+"King's Park, Hong Kong": [
+22.309,
+114.178,
+"search",
+"King's Park Sports Ground"
+],
+"Kings Park Arena, Kampala": [
+null,
+null,
+"not found",
+""
+],
+"Kings Park Sports Ground, Hong Kong": [
+22.3,
+114.2,
+"town",
+""
+],
+"Kings Park Stadium , Durban": [
+-29.825,
+31.03,
+"ground",
+"Kings Park Stadium"
+],
+"Kings Park Stadium, Durban": [
+-29.825,
+31.03,
+"ground",
+"Kings Park Stadium"
+],
+"Kings Park Stadium, Durban (South Africa)": [
+-29.825,
+31.03,
+"ground",
+"Kings Park Stadium"
+],
+"Kings Park Stadium, Durban, South Africa": [
+-29.825,
+31.03,
+"ground",
+"Kings Park Stadium"
+],
+"Kingsholm Stadium, England": [
+51.872,
+-2.243,
+"ground",
+"Kingsholm Stadium"
+],
+"Kingsholm Stadium, Gloucester": [
+51.872,
+-2.243,
+"ground",
+"Kingsholm Stadium"
+],
+"Kingsholm Stadium, Gloucester, England": [
+51.872,
+-2.243,
+"ground",
+"Kingsholm Stadium"
+],
+"Kingsholm Stadium, Kingsholm, Gloucester": [
+51.872,
+-2.243,
+"ground",
+"Kingsholm Stadium"
+],
+"Kingsholm, Gloucester": [
+51.87,
+-2.24,
+"ground",
+""
+],
+"Kingsland Rugby Park, Calgary": [
+51.047,
+-114.062,
+"town",
+""
+],
+"Kingsland Rugby Park, Calgary, Alberta": [
+51.047,
+-114.062,
+"town",
+""
+],
+"Kingsland Rugby Park, Kingsland, Calgary": [
+51.047,
+-114.062,
+"town",
+""
+],
+"Kingsland, Calgary": [
+50.99,
+-114.078,
+"ground",
+""
+],
+"Kingsmead Cricket Ground, Durban": [
+-29.85,
+31.028,
+"ground",
+"Kingsmead Cricket Ground"
+],
+"Kingsmead, Durban": [
+-29.85,
+31.028,
+"ground",
+"Kingsmead Cricket Ground"
+],
+"Kingspan Stadium, Belfast": [
+54.576,
+-5.904,
+"ground",
+"Ravenhill Stadium"
+],
+"Kingston": [
+null,
+null,
+"not found",
+""
+],
+"Kingston Park, Newcastle": [
+55.012,
+-1.666,
+"ground",
+""
+],
+"Kingston, Jamaica": [
+null,
+null,
+"not found",
+""
+],
+"King’s Park Sports Ground, Hongkong": [
+null,
+null,
+"not found",
+""
+],
+"King’s Park Sports Ground, Kowloon": [
+22.317,
+114.183,
+"town",
+""
+],
+"Kintetsu Hanazono Rugby Stadium, Osaka": [
+34.669,
+135.626,
+"ground",
+"Hanazono Rugby Stadium"
+],
+"Kirkcaldy": [
+56.111,
+-3.167,
+"ground",
+""
+],
+"Kirklees Stadium, Huddersfield": [
+53.654,
+-1.768,
+"ground",
+"Kirklees Stadium"
+],
+"Kituro (Brussels), Belgium": [
+50.861,
+4.397,
+"ground",
+""
+],
+"Klaipėda": [
+55.712,
+21.135,
+"ground",
+""
+],
+"Kobe Misaki Stadium, Kobe": [
+34.69,
+135.196,
+"town",
+""
+],
+"Kobe Misaki Stadium, Kobe, Japan": [
+34.69,
+135.196,
+"town",
+""
+],
+"Konylisy, Hanover": [
+52.367,
+9.717,
+"town",
+""
+],
+"Konylisy, Poznań": [
+null,
+null,
+"not found",
+""
+],
+"Kopenhagen": [
+55.676,
+12.568,
+"ground",
+""
+],
+"Kostinbrod": [
+null,
+null,
+"not found",
+""
+],
+"Koszalin": [
+null,
+null,
+"not found",
+""
+],
+"Kraków": [
+null,
+null,
+"not found",
+""
+],
+"Kraljevski Beogradski Ragbi Klub, Belgrad": [
+null,
+null,
+"not found",
+""
+],
+"Krasnodar": [
+45.033,
+38.967,
+"ground",
+""
+],
+"Krasnojarsk": [
+56.009,
+92.872,
+"ground",
+""
+],
+"Krasnoyarsk": [
+56.009,
+92.872,
+"ground",
+""
+],
+"Kristinebergs IP, Stockholm": [
+59.329,
+18.069,
+"town",
+""
+],
+"Kristinebergs idrottsplats, Stockholm": [
+59.329,
+18.069,
+"town",
+""
+],
+"Kuban Stadium, Krasnodar": [
+45.025,
+38.999,
+"ground",
+"Kuban Stadium"
+],
+"Kuban-Stadion, Krasnodar": [
+45.033,
+38.967,
+"town",
+""
+],
+"Kultur- und Sportzentrum Martinsee, Heusenstamm": [
+50.05,
+8.8,
+"town",
+""
+],
+"Kumagaya Rugby Ground": [
+36.164,
+139.411,
+"manual",
+"Kumagaya Rugby Ground"
+],
+"Kumagaya Rugby Ground, Kumagaya": [
+36.164,
+139.411,
+"manual",
+"Kumagaya Rugby Ground"
+],
+"Kumagaya Rugby Ground, Kumagaya, Japan": [
+36.164,
+139.411,
+"manual",
+"Kumagaya Rugby Ground"
+],
+"Kumagaya Rugby Stadium, Kumagaya": [
+36.164,
+139.411,
+"manual",
+"Kumagaya Rugby Ground"
+],
+"Kumagaya Rugby Stadium, Kumagaya, Japan": [
+36.164,
+139.411,
+"manual",
+"Kumagaya Rugby Ground"
+],
+"Kumagaya Rugby Stadium, Saitama": [
+36.164,
+139.411,
+"manual",
+"Kumagaya Rugby Ground"
+],
+"Kumamoto Stadium, Kumamoto": [
+32.837,
+130.8,
+"ground",
+"Egao Kenko Stadium"
+],
+"Kunming": [
+null,
+null,
+"not found",
+""
+],
+"Kunming Tuodong Sports Center, Kunming": [
+null,
+null,
+"not found",
+""
+],
+"Kunming, China": [
+null,
+null,
+"not found",
+""
+],
+"Kunshan, China": [
+null,
+null,
+"not found",
+""
+],
+"Kutaisi": [
+42.25,
+42.7,
+"ground",
+""
+],
+"Kutaisi, Georgia": [
+42.25,
+42.7,
+"ground",
+""
+],
+"Kutaissi": [
+42.25,
+42.7,
+"ground",
+""
+],
+"Kyadondo RFC, Kampala": [
+null,
+null,
+"not found",
+""
+],
+"Kyadondo Rugby Club, Kampala": [
+null,
+null,
+"not found",
+""
+],
+"Kyadondo Rugby Football Club, Kampala": [
+null,
+null,
+"not found",
+""
+],
+"Kyiv": [
+null,
+null,
+"not found",
+""
+],
+"Köln": [
+50.936,
+6.953,
+"ground",
+""
+],
+"König-Baudouin-Stadion (Annex), Brüssel": [
+50.847,
+4.353,
+"town",
+""
+],
+"König-Baudouin-Stadion, Brüssel": [
+50.847,
+4.353,
+"town",
+""
+],
+"Körsangens IP, Enköping": [
+59.636,
+17.076,
+"town",
+""
+],
+"Køge": [
+55.456,
+12.18,
+"ground",
+""
+],
+"L'Aquila": [
+42.35,
+13.4,
+"ground",
+""
+],
+"La Albericia, Santander": [
+null,
+null,
+"not found",
+""
+],
+"La Catedral, Buenos Aires": [
+-34.604,
+-58.381,
+"town",
+""
+],
+"La Chaux-de-Fonds": [
+47.103,
+6.83,
+"ground",
+""
+],
+"La Ciudad Universitaria, Madrid": [
+40.417,
+-3.703,
+"town",
+""
+],
+"La Foixarda, Barcelona": [
+41.353,
+2.147,
+"search",
+"Camp Municipal de Rugby La Foixarda"
+],
+"La Olla, Asunción": [
+null,
+null,
+"not found",
+""
+],
+"La Romareda, Zaragoza": [
+41.637,
+-0.902,
+"ground",
+"La Romareda"
+],
+"La Spezia, Liguria": [
+44.45,
+8.767,
+"town",
+""
+],
+"La Teste-de-Buch": [
+44.62,
+-1.146,
+"ground",
+""
+],
+"Laakdal": [
+51.083,
+5.067,
+"ground",
+""
+],
+"Lakeland, Florida": [
+28.056,
+-81.954,
+"ground",
+""
+],
+"Lalande Aucamville, Toulouse": [
+43.605,
+1.444,
+"town",
+""
+],
+"Lalin, Santiago de Compostela": [
+42.878,
+-8.544,
+"town",
+""
+],
+"Lancaster Park, Christchurch": [
+-43.542,
+172.654,
+"manual",
+"Lancaster Park"
+],
+"Lancaster Park, Christchurch (New Zealand)": [
+-43.542,
+172.654,
+"manual",
+"Lancaster Park"
+],
+"Lancaster Park, Singapore": [
+null,
+null,
+"not found",
+""
+],
+"Landsdowne Road, Dublin": [
+53.335,
+-6.229,
+"ground",
+"Lansdowne Road"
+],
+"Landwirtschaftliche Universität, Peking": [
+null,
+null,
+"not found",
+""
+],
+"Lang Park, Brisbane": [
+-27.465,
+153.009,
+"ground",
+"Lang Park"
+],
+"Lang Park, Brisbane (Australia)": [
+-27.465,
+153.009,
+"ground",
+"Lang Park"
+],
+"Langley Events Centre, Langley": [
+49.146,
+-122.666,
+"ground",
+"Langley Events Centre"
+],
+"Lansdowne Road, Dublin": [
+53.335,
+-6.229,
+"ground",
+"Lansdowne Road"
+],
+"Lansdowne Road, Dublin (Ireland)": [
+53.335,
+-6.229,
+"ground",
+"Lansdowne Road"
+],
+"Lansdowne Road, Dublin, Ireland": [
+53.335,
+-6.229,
+"ground",
+"Lansdowne Road"
+],
+"Lansdowne Road, Ireland": [
+53.335,
+-6.229,
+"ground",
+"Lansdowne Road"
+],
+"Larry Gomes Stadium, Arima": [
+null,
+null,
+"not found",
+""
+],
+"Larry Gomes Stadium, Malabar, Arima": [
+null,
+null,
+"not found",
+""
+],
+"Las Mestas, Gijón": [
+43.533,
+-5.7,
+"town",
+""
+],
+"Lasswade": [
+55.883,
+-3.117,
+"ground",
+""
+],
+"Lasur-Stadion, Burgas": [
+null,
+null,
+"not found",
+""
+],
+"Latvijas Universitātes stadions, Riga": [
+56.961,
+24.144,
+"ground",
+"Latvijas Universitātes stadions"
+],
+"Lausanne, Switzerland": [
+46.833,
+8.333,
+"town",
+""
+],
+"Lawaqa Park, Sigatoka": [
+-18.142,
+177.502,
+"ground",
+"Lawaqa Park"
+],
+"Lazarevac": [
+null,
+null,
+"not found",
+""
+],
+"Leeds": [
+53.797,
+-1.544,
+"ground",
+""
+],
+"Legends Rugby Club, Kampala": [
+null,
+null,
+"not found",
+""
+],
+"Legends Rugby Grounds, Kampala": [
+null,
+null,
+"not found",
+""
+],
+"Leicester": [
+52.636,
+-1.133,
+"ground",
+""
+],
+"Leicester City Stadium, Leicester": [
+52.62,
+-1.142,
+"ground",
+"King Power Stadium"
+],
+"Leicester City Stadium, Leicester, England": [
+52.62,
+-1.142,
+"ground",
+"King Power Stadium"
+],
+"Leiden": [
+52.16,
+4.49,
+"ground",
+""
+],
+"Leiden, Netherlands": [
+52.16,
+4.49,
+"ground",
+""
+],
+"Lenin-Dinamo-Stadion, Tiflis": [
+null,
+null,
+"not found",
+""
+],
+"Leopards Hill Polocrosse Club, Lusaka": [
+null,
+null,
+"not found",
+""
+],
+"Leuven": [
+50.883,
+4.7,
+"ground",
+""
+],
+"Level-5 Stadium, Fukuoka": [
+33.586,
+130.461,
+"ground",
+"Best Denki Stadium"
+],
+"Level5 Stadium, Fukuoka": [
+33.586,
+130.461,
+"ground",
+"Best Denki Stadium"
+],
+"Level5 Stadium, Japan": [
+33.586,
+130.461,
+"ground",
+"Best Denki Stadium"
+],
+"Liege": [
+50.64,
+5.571,
+"ground",
+""
+],
+"Life College, Marietta, Georgia": [
+33.932,
+-84.514,
+"ground",
+""
+],
+"Lille": [
+50.628,
+3.058,
+"ground",
+""
+],
+"Lille, France": [
+50.628,
+3.058,
+"ground",
+""
+],
+"Limerick": [
+52.665,
+-8.624,
+"ground",
+""
+],
+"Limerick Lawn Tennis Club, Limerick": [
+52.665,
+-8.624,
+"town",
+""
+],
+"Limerick, Ireland": [
+52.665,
+-8.624,
+"ground",
+""
+],
+"Lindängens idrottsplats, Malmö": [
+55.605,
+13.005,
+"town",
+""
+],
+"Lindängens, Malmö": [
+55.605,
+13.005,
+"town",
+""
+],
+"Linköping": [
+58.416,
+15.625,
+"ground",
+""
+],
+"Linz": [
+null,
+null,
+"not found",
+""
+],
+"Lisbon": [
+38.725,
+-9.15,
+"ground",
+""
+],
+"Lisbon University Stadium, Lisbon": [
+38.752,
+-9.162,
+"ground",
+"Lisbon University Stadium"
+],
+"Lisbon University Stadium, Lisbon, Portugal": [
+38.752,
+-9.162,
+"ground",
+"Lisbon University Stadium"
+],
+"Liège": [
+50.64,
+5.571,
+"ground",
+""
+],
+"Liège, Belgium": [
+50.64,
+5.571,
+"ground",
+""
+],
+"Ljubliana": [
+46.051,
+14.506,
+"ground",
+""
+],
+"Ljubljana, Slovenia": [
+46.051,
+14.506,
+"ground",
+""
+],
+"Llanharan": [
+51.54,
+-3.44,
+"ground",
+""
+],
+"Llanharan RFC, Llanharan": [
+51.54,
+-3.44,
+"town",
+""
+],
+"Llanrumney, Wales": [
+51.523,
+-3.126,
+"ground",
+""
+],
+"Lloyd Robson Oval, Port Moresby": [
+null,
+null,
+"not found",
+""
+],
+"Lloyd Robson Oval, Port Moresby, Papua New Guinea": [
+null,
+null,
+"not found",
+""
+],
+"Loches": [
+47.129,
+0.996,
+"ground",
+""
+],
+"Lockhart Stadium, Fort Lauderdale, Florida": [
+26.193,
+-80.161,
+"ground",
+"Lockhart Stadium"
+],
+"Loftus Road, London": [
+51.509,
+-0.232,
+"ground",
+"Loftus Road"
+],
+"Loftus Versfeld Stadium, Pretoria": [
+-25.753,
+28.223,
+"ground",
+"Loftus Versfeld Stadium"
+],
+"Loftus Versfeld, Pretoria": [
+-25.753,
+28.223,
+"ground",
+"Loftus Versfeld Stadium"
+],
+"Loftus Versfeld, Pretoria (South Africa)": [
+-25.753,
+28.223,
+"ground",
+"Loftus Versfeld Stadium"
+],
+"Loftus Versfeld, Pretoria, South Africa": [
+-25.753,
+28.223,
+"ground",
+"Loftus Versfeld Stadium"
+],
+"Lokomotiv Stadium, Krasnoyarsk": [
+56.009,
+92.872,
+"town",
+""
+],
+"London Irish, London": [
+51.507,
+-0.128,
+"town",
+""
+],
+"London Welsh, London": [
+51.507,
+-0.128,
+"town",
+""
+],
+"Longden Park, Colombo": [
+null,
+null,
+"not found",
+""
+],
+"Longden Place, Colombo": [
+null,
+null,
+"not found",
+""
+],
+"Longdon Place, Colombo": [
+null,
+null,
+"not found",
+""
+],
+"Luanshya": [
+null,
+null,
+"not found",
+""
+],
+"Lubliana": [
+46.051,
+14.506,
+"ground",
+""
+],
+"Lublin": [
+null,
+null,
+"not found",
+""
+],
+"Lund": [
+55.704,
+13.195,
+"ground",
+""
+],
+"Lusaka": [
+null,
+null,
+"not found",
+""
+],
+"Luxembourg": [
+49.817,
+6.133,
+"ground",
+""
+],
+"Luxembourg City": [
+49.611,
+6.13,
+"ground",
+""
+],
+"Luxembourg, Luxembourg": [
+49.611,
+6.13,
+"ground",
+""
+],
+"Lviv": [
+null,
+null,
+"not found",
+""
+],
+"M&T Bank Stadium, Baltimore (United States)": [
+39.278,
+-76.623,
+"ground",
+"M&T Bank Stadium"
+],
+"MOSiR-Stadion, Danzig": [
+null,
+null,
+"not found",
+""
+],
+"Maastricht": [
+50.85,
+5.683,
+"ground",
+""
+],
+"Maastricht, Netherlands": [
+50.85,
+5.683,
+"ground",
+""
+],
+"MacDonald Park, Victoria": [
+48.417,
+-123.381,
+"search",
+"MacDonald Park (British Columbia)"
+],
+"Madrid": [
+40.417,
+-3.703,
+"ground",
+""
+],
+"Madrid, Spain": [
+40.417,
+-3.703,
+"ground",
+""
+],
+"Mahuida Parque Reina, Santiago": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Mahuida Parque Reina, Santiago de Chile": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Majadahonda, Madrid": [
+40.417,
+-3.703,
+"town",
+""
+],
+"Makarska": [
+43.3,
+17.033,
+"ground",
+""
+],
+"Makarska, Croatia": [
+45.167,
+15.5,
+"town",
+""
+],
+"Mallorca": [
+39.617,
+2.983,
+"ground",
+""
+],
+"Malmö": [
+55.605,
+13.005,
+"ground",
+""
+],
+"Malmö Stadion, Malmö": [
+55.586,
+12.989,
+"ground",
+"Malmö Stadion"
+],
+"Malmö, Sweden": [
+55.605,
+13.005,
+"ground",
+""
+],
+"Mamboleo Showground, Kisumu": [
+null,
+null,
+"not found",
+""
+],
+"Mandela National Stadium, Kira Town": [
+null,
+null,
+"not found",
+""
+],
+"Manila, Philippines": [
+null,
+null,
+"not found",
+""
+],
+"Maple Grove Park, Winnipeg, Manitoba": [
+49.792,
+-97.127,
+"ground",
+""
+],
+"Mardyke, Cork": [
+51.895,
+-8.501,
+"manual",
+"Mardyke (UCC)"
+],
+"Marista Rugby Club, Mendoza": [
+null,
+null,
+"not found",
+""
+],
+"Markham, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Markéta Stadium, Prague": [
+null,
+null,
+"not found",
+""
+],
+"Markéta-Stadion, Prag": [
+null,
+null,
+"not found",
+""
+],
+"Markötter Stadium, Stellenbosch": [
+-33.937,
+18.861,
+"town",
+""
+],
+"Markötter Stadium, Stellenbosch, South Africa": [
+-33.937,
+18.861,
+"town",
+""
+],
+"Marquette-lez-Lille, France": [
+50.676,
+3.067,
+"ground",
+""
+],
+"Marsa": [
+null,
+null,
+"not found",
+""
+],
+"Marsa Sports Complex, Marsa": [
+null,
+null,
+"not found",
+""
+],
+"Massey Park, Auckland": [
+-36.849,
+174.765,
+"town",
+""
+],
+"Massey Park, Papakura": [
+-37.062,
+174.942,
+"town",
+""
+],
+"Massy, Paris, France": [
+48.731,
+2.271,
+"ground",
+""
+],
+"Matmut Atlantique, Bordeaux (France)": [
+44.897,
+-0.562,
+"ground",
+"Stade Atlantique"
+],
+"Mattioli Woods Welford Road, Leicester": [
+52.624,
+-1.133,
+"search",
+"Welford Road Stadium"
+],
+"Mayfield Playing Fields, Dundee": [
+56.47,
+-2.938,
+"ground",
+""
+],
+"Mbombela Stadium, Mbombela": [
+-25.461,
+30.929,
+"ground",
+"Mbombela Stadium"
+],
+"Mbombela Stadium, Nelspruit": [
+-25.461,
+30.929,
+"ground",
+"Mbombela Stadium"
+],
+"McAlpine Stadium, Huddersfield": [
+53.654,
+-1.768,
+"ground",
+"Kirklees Stadium"
+],
+"McAlpine Stadium, Huddersfield (England)": [
+53.654,
+-1.768,
+"ground",
+"Kirklees Stadium"
+],
+"McDiarmid Park, Perth": [
+56.41,
+-3.477,
+"ground",
+"McDiarmid Park"
+],
+"McLean Park, Napier": [
+-39.502,
+176.913,
+"ground",
+"McLean Park"
+],
+"McLean Park, Napier, New Zealand": [
+-39.502,
+176.913,
+"ground",
+"McLean Park"
+],
+"McMahon Stadium, Calgary": [
+51.07,
+-114.121,
+"ground",
+"McMahon Stadium"
+],
+"Meadowbank Stadium, Edinburgh": [
+55.957,
+-3.159,
+"ground",
+"Meadowbank Stadium"
+],
+"Meanwood Road, Leeds": [
+53.797,
+-1.544,
+"town",
+""
+],
+"Medellín": [
+null,
+null,
+"not found",
+""
+],
+"Medellín, Colombia": [
+null,
+null,
+"not found",
+""
+],
+"Meggetland Sports Complex, Edinburgh": [
+55.928,
+-3.234,
+"ground",
+"Meggetland Sports Complex"
+],
+"Meggetland Stadium, Edinburgh": [
+55.928,
+-3.234,
+"ground",
+"Meggetland Sports Complex"
+],
+"Meggetland, Craiglockhart, Edinburgh": [
+55.928,
+-3.234,
+"ground",
+"Meggetland Sports Complex"
+],
+"Meggetland, Edinburgh": [
+55.928,
+-3.234,
+"ground",
+"Meggetland Sports Complex"
+],
+"Meiji Jingu Stadium, Tokyo, Japan": [
+35.675,
+139.717,
+"ground",
+"Meiji Jingu Stadium"
+],
+"Melbourne Cricket Ground, Melbourne": [
+-37.82,
+144.983,
+"ground",
+"Melbourne Cricket Ground"
+],
+"Melbourne Rectangular Stadium, Melbourne": [
+-37.825,
+144.984,
+"ground",
+"Melbourne Rectangular Stadium"
+],
+"Melrose": [
+null,
+null,
+"not found",
+""
+],
+"Melrose RFC, Melrose": [
+null,
+null,
+"not found",
+""
+],
+"Melun, France": [
+48.541,
+2.66,
+"ground",
+""
+],
+"Memorial Ground, Cardiff": [
+51.482,
+-3.179,
+"town",
+""
+],
+"Menzah Rugby Stadium, Tunis": [
+36.806,
+10.182,
+"town",
+""
+],
+"Menzel": [
+null,
+null,
+"not found",
+""
+],
+"Menzel Bourguiba": [
+37.15,
+9.783,
+"ground",
+""
+],
+"Meskhi Stadium, Tbilisi": [
+41.71,
+44.746,
+"search",
+"Mikheil Meskhi Stadium"
+],
+"Metalist-Stadion, Charkiw": [
+null,
+null,
+"not found",
+""
+],
+"Meteor Dnipropetrovsk, Dnipro": [
+null,
+null,
+"not found",
+""
+],
+"Metz": [
+49.12,
+6.178,
+"ground",
+""
+],
+"Micheil-Meschi-Stadion, Tiflis": [
+41.722,
+44.792,
+"town",
+""
+],
+"Michelstadt": [
+49.679,
+9.004,
+"ground",
+""
+],
+"Middelburg": [
+null,
+null,
+"not found",
+""
+],
+"Mikheil Meskhi Stadium, Georgia": [
+41.71,
+44.746,
+"ground",
+"Mikheil Meskhi Stadium"
+],
+"Mikheil Meskhi Stadium, Tbilisi": [
+41.71,
+44.746,
+"ground",
+"Mikheil Meskhi Stadium"
+],
+"Mikheil Meskhi Stadium, Tbilisi, Georgia": [
+41.71,
+44.746,
+"ground",
+"Mikheil Meskhi Stadium"
+],
+"Mikuni World Stadium Kitakyushu, Fukuoka": [
+33.59,
+130.402,
+"town",
+""
+],
+"Mikuni World Stadium, Kitakyushu": [
+33.891,
+130.889,
+"search",
+"Mikuni World Stadium Kitakyushu"
+],
+"Mikuni World Stadium, Kitakyushu, Japan": [
+33.891,
+130.889,
+"search",
+"Mikuni World Stadium Kitakyushu"
+],
+"Milicionar Stadium, Belgrade, Serbia": [
+null,
+null,
+"not found",
+""
+],
+"Millennium Stadium": [
+51.478,
+-3.183,
+"ground",
+"Millennium Stadium"
+],
+"Millennium Stadium, Cardiff": [
+51.478,
+-3.183,
+"ground",
+"Millennium Stadium"
+],
+"Millennium Stadium, Cardiff (Wales)": [
+51.478,
+-3.183,
+"ground",
+"Millennium Stadium"
+],
+"Millennium Stadium, Cardiff, Wales": [
+51.478,
+-3.183,
+"ground",
+"Millennium Stadium"
+],
+"Millennium, Cardiff": [
+51.478,
+-3.183,
+"search",
+"Millennium Stadium"
+],
+"Milltown House, Ashbourne, County Meath": [
+53.667,
+-6.667,
+"town",
+""
+],
+"Milltown House, Ashbourne, County Meath, Leinster": [
+53.667,
+-6.667,
+"town",
+""
+],
+"Mira": [
+null,
+null,
+"not found",
+""
+],
+"Miskolc": [
+null,
+null,
+"not found",
+""
+],
+"Mitsuzawa Stadium, Japan": [
+35.469,
+139.604,
+"ground",
+"NHK Spring Mitsuzawa Football Stadium"
+],
+"Mizuho Rugby Stadium, Nagoya": [
+35.183,
+136.9,
+"town",
+"Paloma Mizuho Rugby Stadium"
+],
+"Mizuho Rugby Stadium, Nagoya, Japan": [
+35.183,
+136.9,
+"town",
+"Paloma Mizuho Rugby Stadium"
+],
+"Mizuho Stadium, Nagoya": [
+35.183,
+136.9,
+"town",
+""
+],
+"Mohawk Sports Park, Hamilton": [
+43.209,
+-79.82,
+"ground",
+""
+],
+"Mohawk Sports Park, Hamilton, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Moi International Sports Centre, Nairobi": [
+null,
+null,
+"not found",
+""
+],
+"Moi International Sports Complex, Nairobi": [
+null,
+null,
+"not found",
+""
+],
+"Molesey Road, Esher": [
+51.381,
+-0.39,
+"ground",
+"Molesey Road"
+],
+"Molesey Road, Esher, England": [
+51.381,
+-0.39,
+"ground",
+"Molesey Road"
+],
+"Molesey Road, Esher, Surrey": [
+51.381,
+-0.39,
+"ground",
+"Molesey Road"
+],
+"Molesey Road, Hersham, Surrey": [
+51.381,
+-0.39,
+"ground",
+"Molesey Road"
+],
+"Mona Bowl, Kingston": [
+null,
+null,
+"not found",
+""
+],
+"Monaco": [
+43.731,
+7.42,
+"ground",
+""
+],
+"Monastir": [
+null,
+null,
+"not found",
+""
+],
+"Mong Kok Stadium, Mongkok": [
+22.326,
+114.173,
+"ground",
+"Mong Kok Stadium"
+],
+"Monigo, Treviso": [
+45.682,
+12.208,
+"ground",
+""
+],
+"Montauban, Toulouse": [
+43.605,
+1.444,
+"town",
+""
+],
+"Montego Bay": [
+null,
+null,
+"not found",
+""
+],
+"Montevideo": [
+-34.906,
+-56.184,
+"ground",
+""
+],
+"Montevideo Cricket Club, Montevideo": [
+-34.906,
+-56.184,
+"town",
+""
+],
+"Monthey, Switzerland": [
+46.833,
+8.333,
+"town",
+""
+],
+"Montpellier": [
+43.612,
+3.877,
+"ground",
+""
+],
+"Moons": [
+null,
+null,
+"not found",
+""
+],
+"Moscow": [
+55.756,
+37.618,
+"ground",
+""
+],
+"Moseley": [
+52.447,
+-1.888,
+"ground",
+""
+],
+"Moseley RFC, Birmingham": [
+52.48,
+-1.903,
+"town",
+""
+],
+"Moskau": [
+null,
+null,
+"not found",
+""
+],
+"Mount Smart Stadium, Auckland": [
+-36.918,
+174.812,
+"ground",
+"Mount Smart Stadium"
+],
+"Mr Price Kings Park, Durban": [
+-29.825,
+31.03,
+"search",
+"Kings Park Stadium"
+],
+"Mufulira": [
+null,
+null,
+"not found",
+""
+],
+"Munhak Stadium, Incheon": [
+37.435,
+126.691,
+"ground",
+"Incheon Munhak Stadium"
+],
+"Municipal Stadium, Coimbra": [
+40.203,
+-8.414,
+"town",
+""
+],
+"Municipal Stadium, Nowy Sącz": [
+null,
+null,
+"not found",
+""
+],
+"Murcia": [
+37.983,
+-1.13,
+"ground",
+""
+],
+"Murdock Stadium, Torrance, California": [
+33.884,
+-118.332,
+"ground",
+"Featherstone Field"
+],
+"Murray Rugby Field, Salt Lake City, Utah": [
+40.761,
+-111.891,
+"town",
+""
+],
+"Murrayfield Stadium, Edinburgh": [
+55.942,
+-3.241,
+"manual",
+"Murrayfield Stadium"
+],
+"Murrayfield Stadium, Edinburgh (Scotland)": [
+55.942,
+-3.241,
+"manual",
+"Murrayfield Stadium"
+],
+"Murrayfield Stadium, Edinburgh, Scotland": [
+55.942,
+-3.241,
+"manual",
+"Murrayfield Stadium"
+],
+"Murrayfield, Edinburgh": [
+55.942,
+-3.241,
+"manual",
+"Murrayfield Stadium"
+],
+"Murrayfield, Edinburgh, Scotland": [
+55.942,
+-3.241,
+"manual",
+"Murrayfield Stadium"
+],
+"Musgrave Park, Cork": [
+51.881,
+-8.472,
+"ground",
+"Musgrave Park, Cork"
+],
+"Muteesa II Wankulukuku Stadium": [
+null,
+null,
+"not found",
+""
+],
+"Myllypuro Sports Park, Helsinki, Finland": [
+null,
+null,
+"not found",
+""
+],
+"Myllypuro Urheilupuisto, Helsinki, Finland": [
+null,
+null,
+"not found",
+""
+],
+"Myllypuro-Sportpark, Helsinki": [
+null,
+null,
+"not found",
+""
+],
+"Myllypuron Nurmikenttä, Helsinki, Finland": [
+null,
+null,
+"not found",
+""
+],
+"Myreside, Edinburgh": [
+55.928,
+-3.224,
+"ground",
+"Myreside Stadium"
+],
+"Městský Stadion, Ostrava": [
+null,
+null,
+"not found",
+""
+],
+"NAC Grounds, Nairobi": [
+null,
+null,
+"not found",
+""
+],
+"NHK Spring Mitsuzawa Football Stadium, Yokohama": [
+35.469,
+139.604,
+"ground",
+"NHK Spring Mitsuzawa Football Stadium"
+],
+"NRCA Stadium, Amsterdam": [
+52.379,
+4.786,
+"ground",
+"NRCA Stadium"
+],
+"NRCA Stadium, Amsterdam, Netherlands": [
+52.379,
+4.786,
+"ground",
+"NRCA Stadium"
+],
+"NRCA, Amsterdam": [
+52.379,
+4.786,
+"search",
+"NRCA Stadium"
+],
+"Naarden": [
+52.295,
+5.162,
+"ground",
+""
+],
+"Nadi": [
+-17.8,
+177.417,
+"ground",
+""
+],
+"Nairobi": [
+null,
+null,
+"not found",
+""
+],
+"Namdong Field, South Korea": [
+null,
+null,
+"not found",
+""
+],
+"Namdong-Rugby-Stadion, Incheon": [
+37.483,
+126.633,
+"town",
+""
+],
+"Namur": [
+50.467,
+4.867,
+"ground",
+""
+],
+"Nanterre, France": [
+48.899,
+2.197,
+"ground",
+""
+],
+"Narodowy Stadion Rugby, Gdynia": [
+null,
+null,
+"not found",
+""
+],
+"Nationaal Rugby Centrum, Amsterdam": [
+52.373,
+4.894,
+"town",
+""
+],
+"National Olympic Stadium, Shinjuku, Tokyo": [
+35.701,
+139.71,
+"town",
+""
+],
+"National Olympic Stadium, Tokyo": [
+35.678,
+139.715,
+"manual",
+"Japan National Stadium"
+],
+"National Olympic Stadium, Tokyo (Japan)": [
+35.69,
+139.692,
+"town",
+""
+],
+"National Rugby Center, Amsterdam": [
+52.373,
+4.894,
+"town",
+""
+],
+"National Rugby Centre Amsterdam, Amsterdam": [
+52.373,
+4.894,
+"town",
+""
+],
+"National Rugby Centre Pitch 1, Marcoussis": [
+48.642,
+2.231,
+"town",
+""
+],
+"National Rugby Centre Pitch 2, Marcoussis": [
+48.642,
+2.231,
+"town",
+""
+],
+"National Rugby Centre, Amsterdam, Netherlands": [
+52.373,
+4.894,
+"town",
+""
+],
+"National Sports Center, Blaine, Minnesota": [
+45.157,
+-93.226,
+"ground",
+"National Sports Center"
+],
+"National Sports Stadium, Harare": [
+-17.829,
+31.052,
+"town",
+""
+],
+"National Stadium, Cardiff": [
+51.482,
+-3.179,
+"town",
+"National Stadium, Cardiff"
+],
+"National Stadium, George Town": [
+null,
+null,
+"not found",
+""
+],
+"National Stadium, Japan": [
+null,
+null,
+"not found",
+""
+],
+"National Stadium, Kallang, Singapore": [
+null,
+null,
+"not found",
+""
+],
+"National Stadium, Suva": [
+-18.15,
+178.449,
+"ground",
+"HFC Bank Stadium"
+],
+"National Stadium, Suva, Fiji": [
+-18.15,
+178.449,
+"ground",
+"HFC Bank Stadium"
+],
+"National Stadium, Tbilisi": [
+41.722,
+44.792,
+"town",
+""
+],
+"National Stadium, Tokyo": [
+35.69,
+139.692,
+"town",
+""
+],
+"National Tax University of Ukraine, Irpin": [
+null,
+null,
+"not found",
+""
+],
+"National University Stadium, Almaty": [
+43.233,
+76.95,
+"town",
+""
+],
+"Nationale Sportakademie „Wassil Lewski“, Sofia": [
+null,
+null,
+"not found",
+""
+],
+"Nationales Universitätsstadion, Almaty": [
+43.233,
+76.95,
+"town",
+""
+],
+"Nationalstadion Bukit Jalil, Kuala Lumpur": [
+null,
+null,
+"not found",
+""
+],
+"Nationalstadion, Bangkok": [
+null,
+null,
+"not found",
+""
+],
+"Nationalstadion, Chișinău": [
+null,
+null,
+"not found",
+""
+],
+"Nationalstadion, Kaohsiung": [
+null,
+null,
+"not found",
+""
+],
+"Nauka, Moskau": [
+null,
+null,
+"not found",
+""
+],
+"Navan": [
+53.653,
+-6.681,
+"ground",
+""
+],
+"Navigation Homes Stadium, Pukekohe": [
+-37.198,
+174.908,
+"ground",
+"Growers Stadium"
+],
+"Neath RFC, Neath": [
+51.66,
+-3.81,
+"town",
+""
+],
+"Nebug": [
+null,
+null,
+"not found",
+""
+],
+"Nelson Mandela Bay Stadium, Gqeberha": [
+-33.938,
+25.599,
+"ground",
+"Nelson Mandela Bay Stadium"
+],
+"Nelson Mandela Bay Stadium, Port Elizabeth": [
+-33.938,
+25.599,
+"ground",
+"Nelson Mandela Bay Stadium"
+],
+"Nelson Mandela Bay Stadium, Port Elizabeth*": [
+-33.938,
+25.599,
+"ground",
+"Nelson Mandela Bay Stadium"
+],
+"Nelson Mandela Stadium, Brussels": [
+50.847,
+4.353,
+"town",
+""
+],
+"Nepean": [
+null,
+null,
+"not found",
+""
+],
+"Netanya": [
+null,
+null,
+"not found",
+""
+],
+"Netanya, Israel": [
+null,
+null,
+"not found",
+""
+],
+"Netherdale, Gala RFC": [
+55.607,
+-2.783,
+"ground",
+"Netherdale"
+],
+"Netherdale, Galashiels": [
+55.607,
+-2.783,
+"ground",
+"Netherdale"
+],
+"Netherlands National Stadium, Amsterdam, Netherlands": [
+52.373,
+4.894,
+"town",
+""
+],
+"Neuchâtel": [
+47,
+6.933,
+"ground",
+""
+],
+"New Anniesland, Glasgow": [
+55.889,
+-4.331,
+"ground",
+"New Anniesland"
+],
+"New Hawthornden Stadium, Bonnyrigg, Midlothian": [
+55.875,
+-3.103,
+"town",
+""
+],
+"New Hawthornden Stadium, Lasswade": [
+55.883,
+-3.117,
+"town",
+""
+],
+"New Trier High School, Chicago, Illinois": [
+41.882,
+-87.628,
+"town",
+""
+],
+"New York City": [
+40.713,
+-74.006,
+"ground",
+""
+],
+"Newbury": [
+null,
+null,
+"not found",
+""
+],
+"Newbury, England": [
+null,
+null,
+"not found",
+""
+],
+"Newcastle Int. Sports Centre, Newcastle (Australia)": [
+null,
+null,
+"not found",
+""
+],
+"Newcastle International Sports Centre, Newcastle": [
+-32.919,
+151.727,
+"ground",
+"Newcastle International Sports Centre"
+],
+"Newcastle Stadium, Newcastle": [
+54.978,
+-1.565,
+"ground",
+"Newcastle Stadium"
+],
+"Newcastle Stadium, Newcastle, Australia": [
+54.978,
+-1.565,
+"ground",
+"Newcastle Stadium"
+],
+"Newcastle, New South Wales": [
+-32.931,
+151.754,
+"ground",
+""
+],
+"Newlands Stadium, Cape Town": [
+-33.971,
+18.468,
+"ground",
+"Newlands Stadium"
+],
+"Newlands, Cape Town (South Africa)": [
+-33.979,
+18.45,
+"ground",
+""
+],
+"Newlands, Cape Town, South Africa": [
+-33.979,
+18.45,
+"ground",
+""
+],
+"Newport": [
+null,
+null,
+"not found",
+""
+],
+"Newport RFC, Newport": [
+null,
+null,
+"not found",
+""
+],
+"Nice": [
+43.703,
+7.266,
+"ground",
+""
+],
+"Nice, France": [
+43.703,
+7.266,
+"ground",
+""
+],
+"Nijmegen, Netherlands": [
+51.847,
+5.862,
+"ground",
+""
+],
+"Ningineer Stadium, Ehime": [
+33.768,
+132.798,
+"ground",
+"Ningineer Stadium"
+],
+"Nissan Stadium, Yokohama": [
+35.51,
+139.606,
+"search",
+"Nissan Stadium (Yokohama)"
+],
+"Nissan Stadium, Yokohama (Japan)": [
+35.444,
+139.638,
+"town",
+""
+],
+"Nissawala Grounds, Kandy": [
+null,
+null,
+"not found",
+""
+],
+"Noevir Stadium Kobe, Japan": [
+34.657,
+135.169,
+"ground",
+"Noevir Stadium Kobe"
+],
+"Noevir Stadium, Kobe, Japan": [
+34.657,
+135.169,
+"search",
+"Noevir Stadium Kobe"
+],
+"Nomads Sports Club, Manila": [
+null,
+null,
+"not found",
+""
+],
+"Nong Prue Stadium, Pattaya": [
+null,
+null,
+"not found",
+""
+],
+"Norrköping": [
+58.6,
+16.2,
+"ground",
+""
+],
+"Norrköping, Sweden": [
+58.6,
+16.2,
+"ground",
+""
+],
+"North Country Community College, Saranac Lake, New York": [
+44.319,
+-74.12,
+"ground",
+""
+],
+"North Harbour Stadium, Albany": [
+-36.727,
+174.702,
+"ground",
+"North Harbour Stadium"
+],
+"North Harbour Stadium, Albany, North Shore City": [
+-36.727,
+174.702,
+"ground",
+"North Harbour Stadium"
+],
+"North Harbour Stadium, Auckland": [
+-36.727,
+174.702,
+"ground",
+"North Harbour Stadium"
+],
+"North Harbour Stadium, Auckland (New Zealand)": [
+-36.727,
+174.702,
+"ground",
+"North Harbour Stadium"
+],
+"North Harbour Stadium, North Shore": [
+-36.727,
+174.702,
+"ground",
+"North Harbour Stadium"
+],
+"North Harbour Stadium, North Shore City": [
+-36.727,
+174.702,
+"ground",
+"North Harbour Stadium"
+],
+"North Queensland Stadium, Townsville": [
+-19.266,
+146.817,
+"ground",
+"North Queensland Stadium"
+],
+"North Queensland Stadium, Townsville (Australia)": [
+-19.266,
+146.817,
+"ground",
+"North Queensland Stadium"
+],
+"North Queensland Stadium, Townsville, Australia": [
+-19.266,
+146.817,
+"ground",
+"North Queensland Stadium"
+],
+"North Sydney Oval, Sydney": [
+-33.832,
+151.209,
+"ground",
+"North Sydney Oval"
+],
+"Northampton": [
+52.23,
+-0.894,
+"ground",
+""
+],
+"Northampton RFC": [
+null,
+null,
+"not found",
+""
+],
+"Northampton, England": [
+52.23,
+-0.894,
+"ground",
+""
+],
+"Northland Events Centre, Whangārei": [
+-35.734,
+174.329,
+"ground",
+"Okara Park"
+],
+"Northland Events Centre, Whangārei, New Zealand": [
+-35.734,
+174.329,
+"ground",
+"Okara Park"
+],
+"Norway": [
+null,
+null,
+"not found",
+""
+],
+"Nouveau Stade de Bordeaux, Bordeaux": [
+44.897,
+-0.562,
+"ground",
+"Stade Atlantique"
+],
+"Nowy Dwór": [
+null,
+null,
+"not found",
+""
+],
+"Nowy Sacz": [
+null,
+null,
+"not found",
+""
+],
+"Nuovi Impianti Sportivi Comunali, Badia Polesine, Rovigo": [
+45.1,
+11.5,
+"manual",
+""
+],
+"Nyayo National Stadium, Nairobi": [
+null,
+null,
+"not found",
+""
+],
+"Nyon, Switzerland": [
+46.833,
+8.333,
+"town",
+""
+],
+"Näfels": [
+47.1,
+9.067,
+"ground",
+""
+],
+"Nässjö": [
+57.65,
+14.683,
+"ground",
+""
+],
+"Oakville, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Observatory Park, Denver, Colorado": [
+39.74,
+-104.99,
+"town",
+""
+],
+"Odense": [
+null,
+null,
+"not found",
+""
+],
+"Odense Atletikstadion, Denmark": [
+null,
+null,
+"not found",
+""
+],
+"Odense Atletikstadion, Odense": [
+null,
+null,
+"not found",
+""
+],
+"Odense Atletikstadion, Odense, Denmark": [
+null,
+null,
+"not found",
+""
+],
+"Odense, Denmark": [
+null,
+null,
+"not found",
+""
+],
+"Odesa": [
+46.484,
+30.733,
+"ground",
+""
+],
+"Ogre City Stadium, Latvia": [
+null,
+null,
+"not found",
+""
+],
+"Oita Bank Dome, Oita": [
+33.201,
+131.657,
+"ground",
+"Crasus Dome Oita"
+],
+"Oita Stadium, Japan": [
+33.201,
+131.657,
+"ground",
+"Crasus Dome Oita"
+],
+"Old Albanians, St Albans": [
+51.755,
+-0.336,
+"town",
+""
+],
+"Old Belvedere R.F.C., Dublin": [
+53.35,
+-6.26,
+"town",
+""
+],
+"Old Belvedere, Dublin": [
+53.35,
+-6.26,
+"town",
+""
+],
+"Old Christians Club, Montevideo": [
+-34.906,
+-56.184,
+"town",
+""
+],
+"Old Crescent RFC, Rosbrien": [
+null,
+null,
+"not found",
+""
+],
+"Old Deer Park": [
+51.469,
+-0.311,
+"ground",
+""
+],
+"Old Deer Park, Richmond upon Thames, London": [
+51.469,
+-0.311,
+"ground",
+""
+],
+"Old Georgians Stadium, Harare": [
+-17.829,
+31.052,
+"town",
+""
+],
+"Old Grangonian Club, Santiago": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Old Grangonians Club, Santiago de Chile": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Old Hampden Park, Glasgow": [
+55.83,
+-4.253,
+"manual",
+"Cathkin Park"
+],
+"Old John’s, Concepción": [
+null,
+null,
+"not found",
+""
+],
+"Old Trafford, Manchester": [
+53.463,
+-2.291,
+"ground",
+"Old Trafford"
+],
+"Olympia Park, Rustenburg": [
+-25.663,
+27.222,
+"ground",
+"Olympia Park"
+],
+"Olympiastadion Sotschi, Sotschi": [
+null,
+null,
+"not found",
+""
+],
+"Olympiastadion, Antwerpen": [
+51.218,
+4.4,
+"town",
+""
+],
+"Olympic Park Stadium, Melbourne": [
+-37.825,
+144.981,
+"search",
+"Olympic Park Stadium (Melbourne)"
+],
+"Olympic Stadium, Barcelona": [
+41.383,
+2.177,
+"town",
+""
+],
+"Olympic Stadium, London": [
+51.539,
+-0.016,
+"ground",
+"London Stadium"
+],
+"Olympic Stadium, London (England)": [
+51.539,
+-0.016,
+"ground",
+"London Stadium"
+],
+"Olympic Stadium, London, England": [
+51.539,
+-0.017,
+"manual",
+"London Stadium"
+],
+"Olympic Stadium, Rome": [
+41.934,
+12.455,
+"ground",
+"Stadio Olimpico"
+],
+"Olympic Stadium, Tokyo": [
+35.678,
+139.715,
+"ground",
+"Japan National Stadium"
+],
+"Olympisch Stadion, Antwerpen": [
+51.218,
+4.4,
+"town",
+""
+],
+"One New Zealand Stadium, Christchurch": [
+-43.534,
+172.644,
+"ground",
+"Te Kaha (stadium)"
+],
+"Oostende": [
+null,
+null,
+"not found",
+""
+],
+"Optus Stadium, Perth": [
+-31.951,
+115.889,
+"ground",
+"Perth Stadium"
+],
+"Orangetheory Stadium, Christchurch": [
+-43.544,
+172.604,
+"ground",
+"Rugby League Park"
+],
+"Orense, Santiago de Compostela": [
+42.878,
+-8.544,
+"town",
+""
+],
+"Ormeau Cricket Ground, Belfast": [
+54.587,
+-5.922,
+"ground",
+"Ormeau Cricket Ground"
+],
+"Oslo": [
+null,
+null,
+"not found",
+""
+],
+"Oslo, Norway": [
+null,
+null,
+"not found",
+""
+],
+"Ostrava": [
+null,
+null,
+"not found",
+""
+],
+"Ostrołęka": [
+null,
+null,
+"not found",
+""
+],
+"Otago Stadium, Dunedin": [
+-45.869,
+170.524,
+"ground",
+"Forsyth Barr Stadium"
+],
+"Otago Stadium, Dunedin (New Zealand)": [
+-45.869,
+170.524,
+"ground",
+"Forsyth Barr Stadium"
+],
+"Ottawa": [
+45.425,
+-75.695,
+"ground",
+""
+],
+"Oval Stadion, Ljubljana": [
+46.051,
+14.506,
+"town",
+""
+],
+"Oval Stadium, Ljubljana, Slovenia": [
+46.051,
+14.506,
+"town",
+""
+],
+"Owl Creek Polo Field, Glenville, New York": [
+null,
+null,
+"not found",
+""
+],
+"Oxnard College": [
+34.164,
+-119.157,
+"ground",
+""
+],
+"PAM Brink Stadium, Springs": [
+-26.252,
+28.428,
+"ground",
+"PAM Brink Stadium"
+],
+"PSV-Stadion Lerchenfeld, Leoben": [
+null,
+null,
+"not found",
+""
+],
+"Pacaembu Stadium, São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"Pacaembu Stadium, São Paulo, Brazil": [
+null,
+null,
+"not found",
+""
+],
+"Padang Astaka, Petaling Jaya": [
+null,
+null,
+"not found",
+""
+],
+"Padang, Singapore": [
+null,
+null,
+"not found",
+""
+],
+"Pagani Stadium, Rovato, near Brescia": [
+45.567,
+9.983,
+"town",
+""
+],
+"Palanka": [
+null,
+null,
+"not found",
+""
+],
+"Palmerston North, NZ": [
+-40.355,
+175.612,
+"ground",
+""
+],
+"Palmerston North, New Zealand": [
+-40.355,
+175.612,
+"ground",
+""
+],
+"Palmy Arena, Palmerston North": [
+-40.355,
+175.612,
+"town",
+""
+],
+"Paloma Mizuho Rugby Stadium, Nagoya, Japan": [
+35.183,
+136.9,
+"town",
+"Paloma Mizuho Rugby Stadium"
+],
+"Pandy Park, Crosskeys": [
+51.617,
+-3.121,
+"town",
+""
+],
+"Pandy Park, Crosskeys, Caerphilly": [
+51.617,
+-3.121,
+"town",
+""
+],
+"Paola": [
+null,
+null,
+"not found",
+""
+],
+"Paola, Malta": [
+null,
+null,
+"not found",
+""
+],
+"Papa Murphy's Park, Sacramento, California, United States": [
+38.591,
+-121.438,
+"ground",
+"Heart Health Park"
+],
+"Pappelstadion, Mattersburg": [
+null,
+null,
+"not found",
+""
+],
+"Parc Eirias, Colwyn Bay": [
+53.291,
+-3.713,
+"search",
+"Eirias Stadium"
+],
+"Parc Lescure, Bordeaux": [
+44.829,
+-0.598,
+"ground",
+"Stade Chaban-Delmas"
+],
+"Parc Lescure, Bordeaux, France": [
+44.829,
+-0.598,
+"ground",
+"Stade Chaban-Delmas"
+],
+"Parc Municipal des Sports, Brive": [
+45.162,
+1.549,
+"ground",
+"Stade Amédée-Domenech"
+],
+"Parc Municipal, Brive-la-Gaillarde": [
+45.158,
+1.532,
+"town",
+""
+],
+"Parc Olympique Lyonnais, Décines-Charpieu": [
+45.765,
+4.982,
+"ground",
+"Parc Olympique Lyonnais"
+],
+"Parc Olympique Lyonnais, Lyon": [
+45.765,
+4.982,
+"ground",
+"Parc Olympique Lyonnais"
+],
+"Parc Sauclères, Beziers": [
+43.348,
+3.219,
+"town",
+""
+],
+"Parc des Princes, Paris": [
+48.857,
+2.352,
+"town",
+"Parc des Princes"
+],
+"Parc des Princes, Paris (France)": [
+48.857,
+2.352,
+"town",
+"Parc des Princes"
+],
+"Parc des Sports et de l'Amitié, Narbonne, France": [
+43.181,
+3.019,
+"ground",
+"Parc des Sports et de l'Amitié"
+],
+"Parc y Scarlets, Llanelli": [
+51.679,
+-4.129,
+"ground",
+"Parc y Scarlets"
+],
+"Paris La Défense Arena, France": [
+48.896,
+2.23,
+"ground",
+"Plenitude Arena"
+],
+"Paris, France": [
+48.857,
+2.352,
+"ground",
+""
+],
+"Parque Olimpico, Asunción": [
+null,
+null,
+"not found",
+""
+],
+"Parramatta Stadium, Sydney": [
+-33.808,
+151.0,
+"ground",
+"Parramatta Stadium"
+],
+"Paul-Greifzu-Stadion, Dessau": [
+51.824,
+12.252,
+"search",
+"Paul Greifzu Stadium (Dessau-Roßlau)"
+],
+"Payanini Center, Verona": [
+45.439,
+10.993,
+"town",
+""
+],
+"Payanini Center, Verona, Italy": [
+45.439,
+10.993,
+"town",
+""
+],
+"Pennypit Park, Prestonpans": [
+55.96,
+-2.961,
+"town",
+"Pennypit Park"
+],
+"Pernik, Bulgaria": [
+null,
+null,
+"not found",
+""
+],
+"Perpignan, France": [
+42.699,
+2.896,
+"ground",
+""
+],
+"Perth Rectangular Stadium": [
+-31.946,
+115.87,
+"ground",
+"Perth Rectangular Stadium"
+],
+"Perth Rectangular Stadium, Perth": [
+-31.946,
+115.87,
+"ground",
+"Perth Rectangular Stadium"
+],
+"Perth Stadium, Perth": [
+-31.951,
+115.889,
+"ground",
+"Perth Stadium"
+],
+"Petaling Jaya Stadium, Petaling Jaya": [
+null,
+null,
+"not found",
+""
+],
+"Petit Heysel, Brussels": [
+50.847,
+4.353,
+"town",
+""
+],
+"Petit Heysel, Brüssel": [
+50.847,
+4.353,
+"town",
+""
+],
+"Pforzheim": [
+48.895,
+8.705,
+"ground",
+""
+],
+"Philips Sportpark, Eindhoven": [
+51.442,
+5.468,
+"search",
+"Philips Stadion"
+],
+"Pichterichstadion, Neckarsulm": [
+49.192,
+9.225,
+"town",
+""
+],
+"Pierre-Delort Stadium, Marseille, France": [
+43.269,
+5.399,
+"ground",
+"Stade Delort"
+],
+"Pilevallen, Trelleborg": [
+55.367,
+13.167,
+"town",
+""
+],
+"Pillar Data Arena, Esher, Surrey": [
+51.369,
+-0.365,
+"town",
+""
+],
+"Pinares de Venecia, Zaragoza": [
+41.65,
+-0.883,
+"town",
+""
+],
+"Pins Vens, Sitges": [
+41.237,
+1.823,
+"town",
+""
+],
+"Piotrków": [
+null,
+null,
+"not found",
+""
+],
+"Pirna": [
+null,
+null,
+"not found",
+""
+],
+"Pista Atlética San Carlos de Apoquindo, Santiago, Chile": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Pittodrie Stadium, Aberdeen": [
+57.159,
+-2.089,
+"ground",
+"Pittodrie Stadium"
+],
+"Pittodrie Stadium, Aberdeen, Scotland": [
+57.159,
+-2.089,
+"ground",
+"Pittodrie Stadium"
+],
+"Pittodrie, Aberdeen": [
+57.159,
+-2.089,
+"ground",
+"Pittodrie Stadium"
+],
+"Plaine des Jeux, Longwy": [
+49.52,
+5.761,
+"town",
+""
+],
+"Playa Ancha, Valparaíso": [
+-33.046,
+-71.62,
+"town",
+""
+],
+"Podilla, Khmelnytskyi": [
+null,
+null,
+"not found",
+""
+],
+"Police Ground, Harare": [
+-17.81,
+31.062,
+"search",
+"Police Grounds, Harare"
+],
+"Police Ground, Salisbury": [
+51.07,
+-1.795,
+"town",
+""
+],
+"Police Grounds, Harare": [
+-17.81,
+31.062,
+"ground",
+"Police Grounds, Harare"
+],
+"Police Sport & Recreation Centre, Belgrade Serbia": [
+null,
+null,
+"not found",
+""
+],
+"Polideportivo El Saler, Valencia": [
+39.47,
+-0.376,
+"town",
+""
+],
+"Polideportivo La Puntilla, El Puerto de Santa María": [
+36.601,
+-6.238,
+"town",
+""
+],
+"Polideportivo Municipal de Orcasitas, Madrid": [
+40.417,
+-3.703,
+"town",
+""
+],
+"Polideportivo San Pablo, Sevilla": [
+37.389,
+-5.995,
+"town",
+""
+],
+"Poliesportiu de Pins Vens, Sitges, Spain": [
+41.237,
+1.823,
+"town",
+""
+],
+"Polonia-Warschau-Stadion, Warschau": [
+null,
+null,
+"not found",
+""
+],
+"Polonian Stadium, Warsaw": [
+null,
+null,
+"not found",
+""
+],
+"Pontarlier, France": [
+46.907,
+6.356,
+"ground",
+""
+],
+"Pontypool": [
+51.703,
+-3.041,
+"ground",
+""
+],
+"Pontypool Park, Pontypool": [
+51.703,
+-3.039,
+"ground",
+""
+],
+"Porirua Park, Wellington": [
+-41.145,
+174.857,
+"ground",
+"Jerry Collins Stadium"
+],
+"Port Elizabeth, South Africa": [
+-33.958,
+25.6,
+"ground",
+""
+],
+"Port of Spain": [
+null,
+null,
+"not found",
+""
+],
+"Porto": [
+41.15,
+-8.611,
+"ground",
+""
+],
+"Powderhall Stadium, Edinburgh": [
+55.967,
+-3.194,
+"ground",
+"Powderhall Stadium"
+],
+"Powderhall, Edinburgh": [
+55.967,
+-3.194,
+"manual",
+"Powderhall Stadium"
+],
+"Poznań": [
+null,
+null,
+"not found",
+""
+],
+"Prag": [
+null,
+null,
+"not found",
+""
+],
+"Praga": [
+52.252,
+21.051,
+"ground",
+""
+],
+"Prague": [
+50.087,
+14.421,
+"ground",
+""
+],
+"Prague, Czech Republic": [
+null,
+null,
+"not found",
+""
+],
+"Prato": [
+43.88,
+11.098,
+"ground",
+""
+],
+"Prince Charles Park, Nadi": [
+-17.802,
+177.421,
+"ground",
+"King Charles Park"
+],
+"Prince Chichibu Memorial Ground, Tokyo, Japan": [
+35.69,
+139.692,
+"town",
+""
+],
+"Prince Chichibu Memorial Stadium, Minato, Tokyo": [
+35.69,
+139.692,
+"town",
+"Chichibunomiya Rugby Stadium"
+],
+"Prince Chichibu Memorial Stadium, Tokyo": [
+35.69,
+139.692,
+"town",
+"Chichibunomiya Rugby Stadium"
+],
+"Prince Chichibu Memorial Stadium, Tokyo, Japan": [
+35.69,
+139.692,
+"town",
+"Chichibunomiya Rugby Stadium"
+],
+"Prince Edward School, Harare": [
+-17.82,
+31.035,
+"ground",
+""
+],
+"Prince of Wales Country Club, Santiago": [
+-33.436,
+-70.573,
+"ground",
+""
+],
+"Prince of Wales Country Club, Santiago de Chile": [
+-33.436,
+-70.573,
+"ground",
+""
+],
+"Prince of Wales Country Club, Santiago, Chile": [
+-33.436,
+-70.573,
+"ground",
+""
+],
+"Princess Auto Stadium, Winnipeg": [
+49.808,
+-97.143,
+"ground",
+"Princess Auto Stadium"
+],
+"Princess Auto Stadium, Winnipeg (Canada)": [
+49.808,
+-97.143,
+"ground",
+"Princess Auto Stadium"
+],
+"Principality Stadium, Cardiff": [
+51.478,
+-3.183,
+"ground",
+"Millennium Stadium"
+],
+"Principality Stadium, Cardiff, Wales": [
+51.478,
+-3.183,
+"ground",
+"Millennium Stadium"
+],
+"Prinz-Chichibu-Rugbystadion, Tokio": [
+null,
+null,
+"not found",
+""
+],
+"Prinz-Chichibu-Stadion, Tokio": [
+null,
+null,
+"not found",
+""
+],
+"Province Naimette Arena, Lüttich": [
+50.64,
+5.571,
+"town",
+""
+],
+"QBE Stadium, North Shore": [
+-36.727,
+174.702,
+"ground",
+"North Harbour Stadium"
+],
+"Queen's University Belfast, Belfast": [
+54.584,
+-5.935,
+"ground",
+""
+],
+"Queen's University Belfast, Northern Ireland": [
+54.584,
+-5.935,
+"ground",
+""
+],
+"Queensland Country Bank Stadium, Townsville": [
+-19.266,
+146.817,
+"ground",
+"North Queensland Stadium"
+],
+"Queenstown Stadium, Queenstown": [
+null,
+null,
+"not found",
+""
+],
+"Quint-Fonsegrives": [
+43.586,
+1.527,
+"ground",
+""
+],
+"RAF Halton, England": [
+51.792,
+-0.736,
+"ground",
+""
+],
+"RC Sparta Prague, Prague, Czech Republic": [
+null,
+null,
+"not found",
+""
+],
+"RC Tatra Smíchov, Prag": [
+null,
+null,
+"not found",
+""
+],
+"RCH Stadion, Esztergom, Hungary": [
+null,
+null,
+"not found",
+""
+],
+"RDS Arena, Dublin": [
+53.326,
+-6.229,
+"ground",
+"RDS Arena"
+],
+"RFUEA Ground, Nairobi": [
+null,
+null,
+"not found",
+""
+],
+"Rabat": [
+34.021,
+-6.841,
+"ground",
+""
+],
+"Racecourse Ground": [
+53.052,
+-3.004,
+"ground",
+"Racecourse Ground"
+],
+"Racecourse Ground, Wrexham": [
+53.052,
+-3.004,
+"ground",
+"Racecourse Ground"
+],
+"Radviliškio miesto centrinis stadionas, Šiauliai, Lithuania": [
+55.933,
+23.317,
+"town",
+""
+],
+"Raeburn Place, Edinburgh": [
+55.961,
+-3.213,
+"manual",
+"Raeburn Place"
+],
+"Rakiura Resort, Luque": [
+null,
+null,
+"not found",
+""
+],
+"Rathmines, Dublin": [
+53.322,
+-6.266,
+"ground",
+""
+],
+"Ratu Cakobau Park, Nausori": [
+-18.024,
+178.545,
+"town",
+""
+],
+"Ravenhill Stadium, Belfast": [
+54.576,
+-5.904,
+"ground",
+"Ravenhill Stadium"
+],
+"Ravenhill, Belfast": [
+54.594,
+-5.898,
+"ground",
+""
+],
+"Rectory Field, Blackheath": [
+51.478,
+0.028,
+"ground",
+"Rectory Field"
+],
+"Rectory Field, Blackheath, London": [
+51.478,
+0.028,
+"ground",
+"Rectory Field"
+],
+"Red Bull Arena, Harrison": [
+null,
+null,
+"not found",
+""
+],
+"Red Bull Arena, Harrison, New Jersey": [
+40,
+-74.5,
+"town",
+""
+],
+"Red Deer, Alberta": [
+54.5,
+-115,
+"town",
+""
+],
+"Regbio stadionas, Šiauliai": [
+55.933,
+23.317,
+"town",
+""
+],
+"Reggio Calabria": [
+38.111,
+15.662,
+"ground",
+""
+],
+"Regional Athletic Complex, Salt Lake City, Utah": [
+40.761,
+-111.891,
+"town",
+""
+],
+"Regional Athletic Complex, Utah": [
+40.761,
+-111.891,
+"manual",
+""
+],
+"Regional Stadium, Wellington, New Zealand": [
+-41.273,
+174.786,
+"ground",
+"Wellington Regional Stadium"
+],
+"Rentschler Field, East Hartford, Connecticut": [
+41.76,
+-72.619,
+"search",
+"Pratt & Whitney Stadium at Rentschler Field"
+],
+"Republic Polytechnic, Singapore": [
+null,
+null,
+"not found",
+""
+],
+"Resonac Dome Oita, Ōita": [
+33.201,
+131.657,
+"ground",
+"Crasus Dome Oita"
+],
+"Rheinstadion, Düsseldorf": [
+51.26,
+6.734,
+"ground",
+"Rheinstadion"
+],
+"Rho": [
+null,
+null,
+"not found",
+""
+],
+"Ricany Stadium, Prague": [
+null,
+null,
+"not found",
+""
+],
+"Richardson Memorial Stadium, Kingston, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Richardson Stadium, Kingston": [
+null,
+null,
+"not found",
+""
+],
+"Richardson Stadium, Kingston, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Richardson's Field, Blackheath": [
+51.478,
+0.028,
+"ground",
+"Rectory Field"
+],
+"Richmond": [
+null,
+null,
+"not found",
+""
+],
+"Richmond Athletic Park": [
+51.467,
+-0.303,
+"manual",
+"Athletic Ground, Richmond"
+],
+"Richmond RFC, London": [
+51.507,
+-0.128,
+"town",
+""
+],
+"Richmond, London": [
+51.456,
+-0.301,
+"ground",
+""
+],
+"Ricoh Arena, Coventry": [
+52.448,
+-1.496,
+"ground",
+"Coventry Building Society Arena"
+],
+"Riga": [
+56.949,
+24.106,
+"ground",
+""
+],
+"Riga Technical College Rugby Field, Riga": [
+56.949,
+24.106,
+"town",
+""
+],
+"Riga, Latvia": [
+56.949,
+24.106,
+"ground",
+""
+],
+"Rijswijk": [
+52.033,
+4.317,
+"ground",
+""
+],
+"Rino Venegoni Stadium, Milan": [
+45.467,
+9.19,
+"town",
+""
+],
+"Rio Tinto Stadium, Sandy, Utah": [
+40.583,
+-111.893,
+"ground",
+"America First Field"
+],
+"Rizal Memorial Stadium, Manila": [
+null,
+null,
+"not found",
+""
+],
+"Robert F. Kennedy Memorial Stadium, Washington, D.C., United States": [
+38.89,
+-76.972,
+"ground",
+"Robert F. Kennedy Memorial Stadium"
+],
+"Robertson Stadium, Houston, Texas": [
+29.722,
+-95.349,
+"ground",
+"Robertson Stadium"
+],
+"Robina Stadium, Gold Coast": [
+-28.067,
+153.379,
+"ground",
+"Robina Stadium"
+],
+"Robina Stadium, Gold Coast (Australia)": [
+-28.067,
+153.379,
+"ground",
+"Robina Stadium"
+],
+"Rockne Stadium, Chicago, Illinois": [
+41.867,
+-87.763,
+"ground",
+"Rockne Stadium"
+],
+"Rockne Stadium, Chicago, United States": [
+41.867,
+-87.763,
+"ground",
+"Rockne Stadium"
+],
+"Rodney Parade, Newport": [
+51.588,
+-2.988,
+"ground",
+"Rodney Parade"
+],
+"Rome": [
+41.893,
+12.483,
+"ground",
+""
+],
+"Roquetas de Mar": [
+36.764,
+-2.615,
+"ground",
+""
+],
+"Roquetas, Spain": [
+36.764,
+-2.615,
+"ground",
+""
+],
+"Rosslyn Park, London": [
+51.507,
+-0.128,
+"town",
+""
+],
+"Rotorua": [
+-38.138,
+176.251,
+"ground",
+""
+],
+"Rotorua Int. Stadium, Rotorua (New Zealand)": [
+-38.138,
+176.251,
+"town",
+""
+],
+"Rotorua International Stadium, Rotorua": [
+-38.156,
+176.224,
+"ground",
+"Rotorua International Stadium"
+],
+"Rotorua International Stadium, Rotorua (New Zealand)": [
+-38.156,
+176.224,
+"ground",
+"Rotorua International Stadium"
+],
+"Rotorua International Stadium, Rotorua, New Zealand": [
+-38.156,
+176.224,
+"ground",
+"Rotorua International Stadium"
+],
+"Roubaix": [
+50.69,
+3.182,
+"ground",
+""
+],
+"Roubaix, France": [
+50.69,
+3.182,
+"ground",
+""
+],
+"Rovereto": [
+45.89,
+11.04,
+"manual",
+""
+],
+"Rovereto, Italy": [
+45.89,
+11.04,
+"manual",
+""
+],
+"Rovigo, Italy": [
+null,
+null,
+"not found",
+""
+],
+"Royal Athletic Park, Victoria": [
+48.431,
+-123.354,
+"ground",
+"Royal Athletic Park"
+],
+"Royal Athletic Park, Victoria, British Columbia": [
+48.431,
+-123.354,
+"ground",
+"Royal Athletic Park"
+],
+"Royal Bafokeng Stadium, Rustenburg": [
+-25.579,
+27.161,
+"ground",
+"Royal Bafokeng Stadium"
+],
+"Royal Selangor Club, Kuala Lumpur": [
+null,
+null,
+"not found",
+""
+],
+"Royal Thai Army Stadium, Bangkok": [
+null,
+null,
+"not found",
+""
+],
+"Rubislaw Playing Fields, Aberdeen": [
+57.139,
+-2.136,
+"ground",
+""
+],
+"Ruda Śląska": [
+null,
+null,
+"not found",
+""
+],
+"Rudolf-Kalweit Stadion, Hannover": [
+52.362,
+9.781,
+"search",
+"Rudolf-Kalweit-Stadion"
+],
+"Rudolf-Kalweit-Stadion, Hannover": [
+52.362,
+9.781,
+"ground",
+"Rudolf-Kalweit-Stadion"
+],
+"Rudolf-Kalweit-Stadion, Hanover": [
+52.362,
+9.781,
+"ground",
+"Rudolf-Kalweit-Stadion"
+],
+"Rugby Academy, Šiauliai": [
+55.933,
+23.317,
+"town",
+""
+],
+"Rugby Center, Hürth": [
+50.877,
+6.876,
+"town",
+""
+],
+"Rugby League Park, Christchurch": [
+-43.544,
+172.604,
+"ground",
+"Rugby League Park"
+],
+"Rugby Park Stadium, Invercargill": [
+-46.417,
+168.363,
+"ground",
+"Rugby Park Stadium"
+],
+"Rugby Park Stadium, Invercargill, New Zealand": [
+-46.417,
+168.363,
+"ground",
+"Rugby Park Stadium"
+],
+"Rugby Park, Christchurch": [
+55.604,
+-4.508,
+"ground",
+"Rugby Park"
+],
+"Rugby Park, Hamilton": [
+55.604,
+-4.508,
+"ground",
+"Rugby Park"
+],
+"Rugby Park, Kilmarnock": [
+55.604,
+-4.508,
+"ground",
+"Rugby Park"
+],
+"Rugbyklubben Speed, Kopenhagen": [
+55.676,
+12.568,
+"town",
+""
+],
+"Rustavi Rugby Stadium, Rustavi": [
+41.544,
+45.012,
+"town",
+""
+],
+"Rustavi Stadium, Rustavi, Georgia": [
+41.544,
+45.012,
+"town",
+""
+],
+"Rustawi": [
+null,
+null,
+"not found",
+""
+],
+"Ruutisavu Areena, Vantaa, Finland": [
+null,
+null,
+"not found",
+""
+],
+"Rzeszów": [
+null,
+null,
+"not found",
+""
+],
+"Rüsselsheim": [
+50,
+8.433,
+"ground",
+""
+],
+"SC Siemensstadt, Berlin": [
+52.52,
+13.405,
+"town",
+""
+],
+"SCG, Sydney": [
+-33.868,
+151.21,
+"town",
+""
+],
+"SESI Guarulhos, São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"Safi": [
+null,
+null,
+"not found",
+""
+],
+"Saidina Hamzah Stadium, Kuala Lumpur": [
+null,
+null,
+"not found",
+""
+],
+"Saint Andrew's School, Singapore": [
+null,
+null,
+"not found",
+""
+],
+"Saint Jean De Luz, Biarritz": [
+43.48,
+-1.56,
+"town",
+""
+],
+"Saint John": [
+null,
+null,
+"not found",
+""
+],
+"Saint Mary’s College, Port of Spain": [
+null,
+null,
+"not found",
+""
+],
+"Saint-Pierre-des-Corps": [
+47.391,
+0.729,
+"ground",
+""
+],
+"Sale RFC, Sale": [
+53.416,
+-2.321,
+"manual",
+"Heywood Road"
+],
+"Salford Community Stadium, Manchester": [
+53.469,
+-2.375,
+"ground",
+"CorpAcq Stadium"
+],
+"Salisbury": [
+51.07,
+-1.795,
+"ground",
+""
+],
+"San Boï de Llobregat, Barcelona": [
+41.383,
+2.177,
+"town",
+""
+],
+"San Cristobal, Venezuela": [
+null,
+null,
+"not found",
+""
+],
+"San Donà": [
+null,
+null,
+"not found",
+""
+],
+"San Donà di Piave, Italy": [
+45.633,
+12.567,
+"ground",
+""
+],
+"San Sebastián": [
+43.321,
+-1.986,
+"ground",
+""
+],
+"San Siro Stadium, Milan": [
+45.478,
+9.124,
+"ground",
+"San Siro"
+],
+"San Siro, Milan": [
+45.474,
+9.14,
+"ground",
+""
+],
+"Sandy Park, Exeter": [
+50.709,
+-3.467,
+"ground",
+"Sandy Park"
+],
+"Sant Boi de Llobregat, Barcelona": [
+41.336,
+2.043,
+"ground",
+""
+],
+"Santiago": [
+-33.438,
+-70.65,
+"ground",
+""
+],
+"Sapporo Dome, Japan": [
+43.015,
+141.41,
+"ground",
+"Sapporo Dome"
+],
+"Sapporo Dome, Sapporo": [
+43.015,
+141.41,
+"ground",
+"Sapporo Dome"
+],
+"Sapporo Dome, Sapporo (Japan)": [
+43.015,
+141.41,
+"ground",
+"Sapporo Dome"
+],
+"Sarajevo": [
+43.856,
+18.413,
+"ground",
+""
+],
+"Saranac Lake": [
+null,
+null,
+"not found",
+""
+],
+"Saranac Lake, New York": [
+44.326,
+-74.131,
+"ground",
+""
+],
+"Sardis Road, Pontypridd": [
+51.601,
+-3.348,
+"ground",
+"Sardis Road"
+],
+"Savigny sur Orge, Paris": [
+48.857,
+2.352,
+"town",
+""
+],
+"Savigny-en-Barley": [
+null,
+null,
+"not found",
+""
+],
+"Savivaldybė Stadium, Šiauliai, Lithuania": [
+55.937,
+23.296,
+"ground",
+"Savivaldybė Stadium"
+],
+"Scheich-Khalifa-International-Stadion, al-Ain": [
+null,
+null,
+"not found",
+""
+],
+"Scheich-Khalifa-International-Stadion, al-ʿAin": [
+null,
+null,
+"not found",
+""
+],
+"Scotstoun Stadium, Glasgow": [
+55.881,
+-4.342,
+"ground",
+"Scotstoun Stadium"
+],
+"Scotstoun Stadium, Scotland": [
+55.881,
+-4.342,
+"ground",
+"Scotstoun Stadium"
+],
+"SeatGeek Stadium, Bridgeview": [
+41.765,
+-87.806,
+"ground",
+"SeatGeek Stadium"
+],
+"SeatGeek Stadium, Bridgeview, Illinois": [
+41.765,
+-87.806,
+"ground",
+"SeatGeek Stadium"
+],
+"Semenoff Stadium, Whangārei": [
+-35.734,
+174.329,
+"ground",
+"Okara Park"
+],
+"Sendai Stadium, Miyagi": [
+null,
+null,
+"not found",
+""
+],
+"Seongnam Sports Complex, Seoul": [
+37.433,
+127.138,
+"ground",
+"Seongnam Sports Complex"
+],
+"Seongnam-Stadion, Seongnam": [
+37.433,
+127.15,
+"town",
+""
+],
+"Sepp-Doll-Stadion, Krems an der Donau": [
+null,
+null,
+"not found",
+""
+],
+"Serbia": [
+null,
+null,
+"not found",
+""
+],
+"Sergio Conceição, Coimbra": [
+40.203,
+-8.414,
+"town",
+""
+],
+"Sfax": [
+null,
+null,
+"not found",
+""
+],
+"Shanghai": [
+null,
+null,
+"not found",
+""
+],
+"Shanghai Football Club, Shanghai": [
+null,
+null,
+"not found",
+""
+],
+"Shawnigan Lake": [
+null,
+null,
+"not found",
+""
+],
+"Shawnigan Lake School": [
+null,
+null,
+"not found",
+""
+],
+"Shawnigan Lake School, British Columbia": [
+null,
+null,
+"not found",
+""
+],
+"Shiroyama": [
+null,
+null,
+"not found",
+""
+],
+"Shizuoka Stadium ECOPA, Fukuroi": [
+34.743,
+137.971,
+"ground",
+"Shizuoka Stadium"
+],
+"Shizuoka Stadium Ecopa, Fukuroi": [
+34.743,
+137.971,
+"search",
+"Shizuoka Stadium"
+],
+"Shizuoka Stadium, Fukuroi": [
+34.743,
+137.971,
+"ground",
+"Shizuoka Stadium"
+],
+"Shizuoka Stadium, Fukuroi (Japan)": [
+34.743,
+137.971,
+"ground",
+"Shizuoka Stadium"
+],
+"Shizuoka Stadium, Shizuoka": [
+34.743,
+137.971,
+"ground",
+"Shizuoka Stadium"
+],
+"Showgrounds Oval, Palmerston North": [
+-40.355,
+175.612,
+"town",
+""
+],
+"Showgrounds, Lusaka": [
+null,
+null,
+"not found",
+""
+],
+"Siedlce": [
+null,
+null,
+"not found",
+""
+],
+"Siketek Sportklubja, Budapest": [
+null,
+null,
+"not found",
+""
+],
+"Singapore": [
+null,
+null,
+"not found",
+""
+],
+"Singapur": [
+null,
+null,
+"not found",
+""
+],
+"Singer Family Park, Manchester, New Hampshire": [
+43.5,
+-71.5,
+"town",
+""
+],
+"Sinj": [
+43.703,
+16.638,
+"ground",
+""
+],
+"Sixways Stadium, Worcester": [
+52.216,
+-2.163,
+"ground",
+"Sixways Stadium"
+],
+"Sixways Stadium, Worcester, England": [
+52.216,
+-2.163,
+"ground",
+"Sixways Stadium"
+],
+"Sky Stadium, Wellington": [
+-41.273,
+174.786,
+"ground",
+"Wellington Regional Stadium"
+],
+"Slava Metreveli Central Stadium, Sochi": [
+43.565,
+39.753,
+"ground",
+"Slava Metreveli Central Stadium"
+],
+"Slava Stadium, Moscow": [
+55.756,
+37.618,
+"town",
+""
+],
+"Slawa-Metreweli-Zentralstadion, Sotschi": [
+null,
+null,
+"not found",
+""
+],
+"Slawa-Stadion, Moskau": [
+null,
+null,
+"not found",
+""
+],
+"Smallbone Park, Rotorua": [
+-38.154,
+176.232,
+"ground",
+"Smallbone Park"
+],
+"Snapdragon Stadium, San Diego": [
+32.784,
+-117.123,
+"ground",
+"Snapdragon Stadium"
+],
+"So Kan Poh Stadium, Hong Kong": [
+22.3,
+114.2,
+"town",
+""
+],
+"So Kon Po Stadium, Causeway Bay": [
+22.281,
+114.181,
+"town",
+""
+],
+"Sochaczew": [
+null,
+null,
+"not found",
+""
+],
+"Sochi": [
+43.585,
+39.72,
+"ground",
+""
+],
+"Sochi Central Stadium, Sochi": [
+43.565,
+39.753,
+"ground",
+"Slava Metreveli Central Stadium"
+],
+"Sochzachew": [
+null,
+null,
+"not found",
+""
+],
+"Sofia": [
+null,
+null,
+"not found",
+""
+],
+"Sofia, Bulgaria": [
+null,
+null,
+"not found",
+""
+],
+"Sokil Stadium, Lviv": [
+null,
+null,
+"not found",
+""
+],
+"Soldier Field, Chicago": [
+41.862,
+-87.617,
+"ground",
+"Soldier Field"
+],
+"Soldier Field, Chicago (United States)": [
+41.862,
+-87.617,
+"ground",
+"Soldier Field"
+],
+"Soldier Field, Chicago, Illinois": [
+41.862,
+-87.617,
+"ground",
+"Soldier Field"
+],
+"Sollentuna": [
+null,
+null,
+"not found",
+""
+],
+"Sopot": [
+null,
+null,
+"not found",
+""
+],
+"Sopot, Poland": [
+null,
+null,
+"not found",
+""
+],
+"Sousse": [
+null,
+null,
+"not found",
+""
+],
+"South West Stadium, Windhoek": [
+-22.57,
+17.084,
+"town",
+""
+],
+"South West Stadium, Windhoek, Windhoek": [
+-22.57,
+17.084,
+"town",
+""
+],
+"Southern Plains Sports Field, Calamba": [
+null,
+null,
+"not found",
+""
+],
+"Sparda Bank Hessen Stadium, Offenbach": [
+50.094,
+8.799,
+"ground",
+"Stadion am Bieberer Berg (2012)"
+],
+"Sparda-Bank-Hessen-Stadion, Offenbach": [
+50.094,
+8.799,
+"ground",
+"Stadion am Bieberer Berg (2012)"
+],
+"Sparta Stadium, Moscow, USSR": [
+null,
+null,
+"not found",
+""
+],
+"Spartak Stadion, Odesa": [
+null,
+null,
+"not found",
+""
+],
+"Spartak Stadium, Alushta": [
+null,
+null,
+"not found",
+""
+],
+"Spartak Stadium, Kyiv": [
+null,
+null,
+"not found",
+""
+],
+"Spartak Stadium, Kyiv, Ukraine": [
+null,
+null,
+"not found",
+""
+],
+"Spartak-Stadion, Kiew": [
+null,
+null,
+"not found",
+""
+],
+"Spartak-Stadion, Odessa": [
+null,
+null,
+"not found",
+""
+],
+"Split": [
+null,
+null,
+"not found",
+""
+],
+"Split, Croatia": [
+45.167,
+15.5,
+"town",
+""
+],
+"Sport Centrum Siemensstadt, Berlin": [
+52.52,
+13.405,
+"town",
+""
+],
+"Sportanlage Schönenbüel, Unterägeri": [
+47.133,
+8.583,
+"town",
+""
+],
+"Sportanlage St. Jakob, Basel": [
+47.558,
+7.588,
+"town",
+""
+],
+"Sportanlage an der Feldgerichtstraße, Frankfurt am Main": [
+50.111,
+8.682,
+"town",
+"Sportanlage an der Feldgerichtstrasse"
+],
+"Sportcomplex Sint-Gillis, Dendermonde": [
+51.033,
+4.1,
+"town",
+""
+],
+"Sporto centras, Jurbarkas": [
+null,
+null,
+"not found",
+""
+],
+"Sportpark Craeyenhout, Den Haag": [
+52.08,
+4.31,
+"town",
+""
+],
+"Sportpark Höhenberg, Cologne": [
+50.945,
+7.03,
+"ground",
+"Sportpark Höhenberg"
+],
+"Sportpark Höhenberg, Köln": [
+50.945,
+7.03,
+"ground",
+"Sportpark Höhenberg"
+],
+"Sportpark Martinsee, Heusenstamm": [
+50.05,
+8.8,
+"town",
+""
+],
+"Sportpark Rijnvliet, Utrecht": [
+52.091,
+5.122,
+"town",
+""
+],
+"Sportpark Strijland, Utrecht": [
+52.091,
+5.122,
+"town",
+""
+],
+"Sportpark Wouterland, Castricum": [
+52.55,
+4.667,
+"town",
+""
+],
+"Sportplatz Grunewald, Berlin": [
+null,
+null,
+"not found",
+""
+],
+"Sports Complex, Burnaby": [
+49.267,
+-122.967,
+"town",
+""
+],
+"Sports Complex, Burnaby Lake": [
+49.242,
+-122.948,
+"town",
+""
+],
+"Sports Illustrated Stadium, Harrison, New Jersey": [
+40,
+-74.5,
+"town",
+""
+],
+"Sportscentrum Nelson Mandela, Brussels, Belgium": [
+50.847,
+4.353,
+"town",
+""
+],
+"Sportsclub Siemensstadt, Berlin": [
+52.52,
+13.405,
+"town",
+""
+],
+"Sportsground 2, Newcastle": [
+null,
+null,
+"not found",
+""
+],
+"Sportspark, Hilversum": [
+52.233,
+5.167,
+"town",
+""
+],
+"Sportzentrum Martinsee, Heusenstamm": [
+50.05,
+8.8,
+"town",
+""
+],
+"Springbok Park, Bloemfontein": [
+-29.117,
+26.205,
+"ground",
+"Mangaung Oval"
+],
+"Spèarta Stadium., Moscow": [
+55.756,
+37.618,
+"town",
+""
+],
+"St Gaudens, France": [
+null,
+null,
+"not found",
+""
+],
+"St Gratien, France": [
+null,
+null,
+"not found",
+""
+],
+"St Helen's Ground, Swansea": [
+51.612,
+-3.966,
+"search",
+"St Helen's Rugby and Cricket Ground"
+],
+"St Helen's, Swansea": [
+51.612,
+-3.966,
+"ground",
+"St Helen's Rugby and Cricket Ground"
+],
+"St James' Park, Newcastle upon Tyne": [
+54.976,
+-1.622,
+"ground",
+"St James' Park"
+],
+"St James' Park, Newcastle, England": [
+54.976,
+-1.622,
+"ground",
+"St James' Park"
+],
+"St Mary's College RFC": [
+null,
+null,
+"not found",
+""
+],
+"St Mary's College, Dublin": [
+53.327,
+-6.267,
+"ground",
+""
+],
+"St Mary's RFC, Dublin": [
+53.35,
+-6.26,
+"town",
+""
+],
+"St. Albert": [
+null,
+null,
+"not found",
+""
+],
+"St. Albert Rugby Park, St. Albert": [
+53.637,
+-113.62,
+"manual",
+""
+],
+"St. Battaglini, Rovigo": [
+null,
+null,
+"not found",
+""
+],
+"St. Dinamo, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"St. Geoffroy-Guichard, Saint-Étienne": [
+45.461,
+4.39,
+"search",
+"Stade Geoffroy-Guichard"
+],
+"St. Helen's Rugby and Cricket Ground, Swansea": [
+51.612,
+-3.966,
+"ground",
+"St Helen's Rugby and Cricket Ground"
+],
+"St. Helen's Rugby and Cricket Ground, Swansea, West Glamorgan": [
+51.612,
+-3.966,
+"ground",
+"St Helen's Rugby and Cricket Ground"
+],
+"St. Helen's Swansea": [
+51.613,
+-3.966,
+"manual",
+"St Helen's Rugby and Cricket Ground"
+],
+"St. Helen's, Swansea": [
+51.612,
+-3.966,
+"search",
+"St Helen's Rugby and Cricket Ground"
+],
+"St. James' Park, Newcastle": [
+54.976,
+-1.622,
+"ground",
+"St James' Park"
+],
+"Stade 1 Mai, Constanta": [
+44.167,
+28.633,
+"town",
+""
+],
+"Stade 1 Mai, Constanța": [
+44.167,
+28.633,
+"town",
+""
+],
+"Stade 1. May, Constanța": [
+44.167,
+28.633,
+"town",
+""
+],
+"Stade Ahmadou Ahidjo, Yaoundé": [
+null,
+null,
+"not found",
+""
+],
+"Stade Aimé Giral, Perpignan": [
+42.715,
+2.891,
+"ground",
+"Stade Aimé Giral"
+],
+"Stade Aimé-Giral, Perpignan": [
+42.715,
+2.891,
+"ground",
+"Stade Aimé Giral"
+],
+"Stade Alain Coulon, Toulouse": [
+43.605,
+1.444,
+"town",
+""
+],
+"Stade Alassane Ouattara, Anyama": [
+null,
+null,
+"not found",
+""
+],
+"Stade Albert-Domec, Carcassonne": [
+43.218,
+2.364,
+"ground",
+"Stade Albert Domec"
+],
+"Stade Albert-Domecq, Carcassonne": [
+43.213,
+2.351,
+"town",
+""
+],
+"Stade Amédée-Domenech, Brive-la-Gaillarde": [
+45.162,
+1.549,
+"ground",
+"Stade Amédée-Domenech"
+],
+"Stade André et Guy Boniface, Mont-de-Marsan": [
+43.896,
+-0.483,
+"ground",
+"Stade André et Guy Boniface"
+],
+"Stade Antoine-Béguère, Lourdes": [
+43.094,
+-0.047,
+"town",
+""
+],
+"Stade Antoine-Béguère, Lourdes (France)": [
+43.094,
+-0.047,
+"town",
+""
+],
+"Stade Armandie, Agen": [
+44.193,
+0.621,
+"ground",
+"Stade Armandie"
+],
+"Stade Armandie, Agen, France": [
+44.193,
+0.621,
+"ground",
+"Stade Armandie"
+],
+"Stade Atlantique, Bordeaux": [
+44.897,
+-0.562,
+"ground",
+"Stade Atlantique"
+],
+"Stade Auguste-Denis, San-Pédro": [
+null,
+null,
+"not found",
+""
+],
+"Stade Beaublanc, Limoges": [
+45.848,
+1.241,
+"search",
+"Beaublanc Stadium"
+],
+"Stade Bollaert-Delelis, Lens, Pas-de-Calais": [
+50.95,
+1.85,
+"town",
+""
+],
+"Stade Boujemaa-Kmiti, Béja": [
+36.733,
+9.183,
+"town",
+""
+],
+"Stade Bourillot, Dijon, Côte-d'Or": [
+47.317,
+5.017,
+"town",
+""
+],
+"Stade Chaban-Delmas, Bordeaux": [
+44.829,
+-0.598,
+"ground",
+"Stade Chaban-Delmas"
+],
+"Stade Chaban-Delmas, Bordeaux, France": [
+44.829,
+-0.598,
+"ground",
+"Stade Chaban-Delmas"
+],
+"Stade Charles Tondreau, Mons": [
+50.462,
+3.964,
+"ground",
+"Stade Charles Tondreau"
+],
+"Stade Charléty, France": [
+48.819,
+2.347,
+"ground",
+"Stade Sébastien Charléty"
+],
+"Stade Charléty, Paris": [
+48.819,
+2.347,
+"ground",
+"Stade Sébastien Charléty"
+],
+"Stade Commandant Bougouin, Rennes, Ille-et-Vilaine": [
+48.115,
+-1.679,
+"town",
+""
+],
+"Stade Dominique Grimaldi, Arras, Pas-de-Calais": [
+50.292,
+2.78,
+"town",
+""
+],
+"Stade El Menzah, Tunis": [
+36.84,
+10.185,
+"ground",
+"El Menzah Stadium"
+],
+"Stade Emile Pons, Riom": [
+45.894,
+3.113,
+"town",
+""
+],
+"Stade Eric Durand, Viry-Châtillon, Essonne": [
+48.671,
+2.375,
+"town",
+""
+],
+"Stade Ernest Wallon, Toulouse": [
+43.622,
+1.416,
+"ground",
+"Stade Ernest-Wallon"
+],
+"Stade Ernest-Argelès, Blagnac, Haute-Garonne": [
+43.637,
+1.402,
+"ground",
+"Stade Ernest-Argelès"
+],
+"Stade Ernest-Wallon, Toulouse": [
+43.622,
+1.416,
+"ground",
+"Stade Ernest-Wallon"
+],
+"Stade Ernest-Wallon, Toulouse, France": [
+43.622,
+1.416,
+"ground",
+"Stade Ernest-Wallon"
+],
+"Stade Fallon, Woluwe-Saint-Lambert": [
+50.847,
+4.432,
+"town",
+""
+],
+"Stade Francais, Santiago": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Stade Francis Turcan, Martigues": [
+43.407,
+5.049,
+"ground",
+"Stade Francis-Turcan"
+],
+"Stade Français, Santiago de Chile": [
+-33.438,
+-70.65,
+"town",
+""
+],
+"Stade Furiani, Furiani": [
+42.651,
+9.443,
+"ground",
+"Stade Armand-Cesari"
+],
+"Stade Félix Bollaert, Lens": [
+50.433,
+2.815,
+"ground",
+"Stade Bollaert-Delelis"
+],
+"Stade Félix Bollaert, Lens (France)": [
+50.433,
+2.815,
+"ground",
+"Stade Bollaert-Delelis"
+],
+"Stade Félix-Bollaert, Lens": [
+50.433,
+2.815,
+"ground",
+"Stade Bollaert-Delelis"
+],
+"Stade Geoffroy-Guichard, Saint-Etienne": [
+45.461,
+4.39,
+"ground",
+"Stade Geoffroy-Guichard"
+],
+"Stade Geoffroy-Guichard, Saint-Étienne": [
+45.461,
+4.39,
+"ground",
+"Stade Geoffroy-Guichard"
+],
+"Stade Geoffroy-Guichard, Saint-Étienne (France)": [
+45.461,
+4.39,
+"ground",
+"Stade Geoffroy-Guichard"
+],
+"Stade Geoffroy-Guichard, Saint-Étienne, France": [
+45.461,
+4.39,
+"ground",
+"Stade Geoffroy-Guichard"
+],
+"Stade Guy Moquet a Drancy, Paris": [
+48.857,
+2.352,
+"town",
+""
+],
+"Stade Henri Desgrange, La Roche-sur-Yon, Vendée": [
+46.671,
+-1.441,
+"ground",
+"Stade Henri-Desgrange"
+],
+"Stade Iba-Mar-Diop, Dakar": [
+null,
+null,
+"not found",
+""
+],
+"Stade Jacques-Fouroux, Auch": [
+43.634,
+0.586,
+"ground",
+"Stade Jacques-Fouroux"
+],
+"Stade Jean Dauger, Bayonne": [
+43.486,
+-1.479,
+"ground",
+"Stade Jean-Dauger"
+],
+"Stade Jean-Bouin, Paris": [
+48.843,
+2.253,
+"search",
+"Stade Jean-Bouin (Paris)"
+],
+"Stade Jean-Bouin, Paris, France": [
+48.843,
+2.253,
+"search",
+"Stade Jean-Bouin (Paris)"
+],
+"Stade Jean-Dauger, Bayonne, France": [
+43.486,
+-1.479,
+"ground",
+"Stade Jean-Dauger"
+],
+"Stade Josy Barthel, Luxembourg, Luxembourg": [
+49.616,
+6.11,
+"ground",
+"Stade Josy Barthel"
+],
+"Stade Juan-Antonio-Samaranch, Lausanne": [
+46.52,
+6.633,
+"town",
+""
+],
+"Stade Jules Deschaseaux, Le Havre": [
+49.502,
+0.171,
+"ground",
+"Stade Jules Deschaseaux"
+],
+"Stade Leburton, Tubize": [
+50.684,
+4.201,
+"ground",
+"Stade Leburton"
+],
+"Stade Lesdiguières, Grenoble": [
+45.166,
+5.709,
+"ground",
+"Stade Lesdiguières"
+],
+"Stade Léo Lagrange, Besançon, France": [
+47.244,
+6.003,
+"ground",
+"Stade Léo Lagrange"
+],
+"Stade Léopold Sédar Senghor, Dakar": [
+null,
+null,
+"not found",
+""
+],
+"Stade M.Saupin, Nantes": [
+47.218,
+-1.553,
+"town",
+""
+],
+"Stade Makis, Antananarivo": [
+null,
+null,
+"not found",
+""
+],
+"Stade Marcel Garcin, Orléans": [
+47.903,
+1.909,
+"town",
+""
+],
+"Stade Marcel Saupin, Nantes": [
+47.212,
+-1.538,
+"ground",
+"Stade Marcel-Saupin"
+],
+"Stade Marcel Saupin, Nantes, France": [
+47.212,
+-1.538,
+"ground",
+"Stade Marcel-Saupin"
+],
+"Stade Marcel-Deflandre, La Rochelle": [
+46.158,
+-1.178,
+"ground",
+"Stade Marcel-Deflandre"
+],
+"Stade Marcel-Michelin, Clermont Ferrand": [
+45.789,
+3.106,
+"ground",
+"Stade Marcel-Michelin"
+],
+"Stade Marcel-Michelin, Clermont-Ferrand": [
+45.789,
+3.106,
+"ground",
+"Stade Marcel-Michelin"
+],
+"Stade Marcel-Verchère, Bourg-en-Bresse": [
+46.21,
+5.237,
+"ground",
+"Stade Marcel-Verchère"
+],
+"Stade Marcel-Verchère, Bourg-en-Bresse (France)": [
+46.21,
+5.237,
+"ground",
+"Stade Marcel-Verchère"
+],
+"Stade Marie-Marvingt, Le Mans": [
+47.959,
+0.223,
+"ground",
+"Stade Marie-Marvingt"
+],
+"Stade Marius-Berthet, Chens-sur-Léman": [
+46.329,
+6.269,
+"town",
+""
+],
+"Stade Maurice David, Aix-en-Provence": [
+43.528,
+5.423,
+"ground",
+"Stade Maurice David"
+],
+"Stade Maurice Trélut, Tarbes": [
+43.22,
+0.076,
+"ground",
+"Stade Maurice Trélut"
+],
+"Stade Maurice-David, Aix-en-Provence": [
+43.526,
+5.445,
+"town",
+""
+],
+"Stade Maurice-Trélut, Tarbes": [
+43.22,
+0.076,
+"ground",
+"Stade Maurice Trélut"
+],
+"Stade Mayol, Toulon": [
+43.119,
+5.937,
+"ground",
+"Stade Mayol"
+],
+"Stade Municipal de Mahamasina, Antananarivo": [
+null,
+null,
+"not found",
+""
+],
+"Stade Municipal, Chambéry": [
+45.57,
+5.912,
+"town",
+""
+],
+"Stade Municipal, Jemmal": [
+null,
+null,
+"not found",
+""
+],
+"Stade Municipal, Nabeul": [
+null,
+null,
+"not found",
+""
+],
+"Stade Municipal, Yverdon-les-Bains": [
+46.779,
+6.641,
+"town",
+""
+],
+"Stade National de la Côte d’Ivoire, Abidjan": [
+null,
+null,
+"not found",
+""
+],
+"Stade Nelson Mandela, Brüssel": [
+50.847,
+4.353,
+"town",
+""
+],
+"Stade Nord Lille, Villeneuve-d'Ascq": [
+50.631,
+3.138,
+"search",
+"Stadium Lille Métropole"
+],
+"Stade Océane, Le Havre": [
+49.499,
+0.17,
+"ground",
+"Stade Océane"
+],
+"Stade Olympique Yves-du-Manoir, Colombes": [
+48.929,
+2.248,
+"ground",
+"Stade Yves-du-Manoir"
+],
+"Stade Olympique de Colombes, Paris": [
+48.929,
+2.248,
+"ground",
+"Stade Yves-du-Manoir"
+],
+"Stade Olympique, Colombes": [
+48.929,
+2.248,
+"manual",
+"Stade Yves-du-Manoir"
+],
+"Stade Olympique, Colombes, France": [
+48.924,
+2.252,
+"town",
+""
+],
+"Stade Paul-Bergere, Lavelanet": [
+42.934,
+1.849,
+"town",
+""
+],
+"Stade Pershing, Vincennes": [
+48.83,
+2.456,
+"ground",
+"Stade Pershing"
+],
+"Stade Philippe-Pottier, Monthey": [
+46.25,
+6.95,
+"town",
+""
+],
+"Stade Pierre Rajon, Bourgoin-Jallieu": [
+45.589,
+5.289,
+"ground",
+"Stade Pierre Rajon"
+],
+"Stade Pierre-Antoine, Castres, France": [
+43.611,
+2.253,
+"ground",
+"Stade Pierre-Fabre"
+],
+"Stade Pierre-Delort, Marseille": [
+43.269,
+5.399,
+"ground",
+"Stade Delort"
+],
+"Stade Pierre-Fabre, Castres": [
+43.611,
+2.253,
+"ground",
+"Stade Pierre-Fabre"
+],
+"Stade Pierre-Mauroy, Villeneuve-d'Ascq": [
+50.612,
+3.13,
+"ground",
+"Stade Pierre-Mauroy"
+],
+"Stade Pierre-de-Coubertin, Châteaurenard": [
+43.883,
+4.855,
+"town",
+""
+],
+"Stade Robert Champroux, Abidjan": [
+null,
+null,
+"not found",
+""
+],
+"Stade Roi Baudouin, Brussels": [
+50.896,
+4.334,
+"ground",
+"King Baudouin Stadium"
+],
+"Stade Saint-Symphorien, Metz": [
+49.11,
+6.16,
+"ground",
+"Stade Saint-Symphorien"
+],
+"Stade Sainte-Germaine, Le Bouscat": [
+44.865,
+-0.6,
+"town",
+""
+],
+"Stade Sapiac, Montauban": [
+44.018,
+1.356,
+"town",
+""
+],
+"Stade Sapiac, Montauban, Tarn-et-Garonne": [
+44.018,
+1.356,
+"town",
+""
+],
+"Stade Vélodrome, Marseille": [
+43.27,
+5.396,
+"ground",
+"Stade Vélodrome"
+],
+"Stade Vélodrome, Marseille (France)": [
+43.27,
+5.396,
+"ground",
+"Stade Vélodrome"
+],
+"Stade Yves-du-Manoir, Colombes": [
+48.929,
+2.248,
+"ground",
+"Stade Yves-du-Manoir"
+],
+"Stade Yves-du-Manoir, Montpellier, Hérault": [
+43.612,
+3.877,
+"town",
+""
+],
+"Stade de C.O.C., Casablanca": [
+33.533,
+-7.583,
+"town",
+""
+],
+"Stade de Colombes, Colombes": [
+48.929,
+2.248,
+"ground",
+"Stade Yves-du-Manoir"
+],
+"Stade de Colovray, Nyon, Switzerland": [
+46.383,
+6.233,
+"town",
+""
+],
+"Stade de France, Paris, France": [
+48.924,
+2.36,
+"ground",
+"Stade de France"
+],
+"Stade de France, Saint-Denis": [
+48.924,
+2.36,
+"ground",
+"Stade de France"
+],
+"Stade de France, Saint-Denis (France)": [
+48.924,
+2.36,
+"ground",
+"Stade de France"
+],
+"Stade de France, Saint-Denis, France": [
+48.924,
+2.36,
+"ground",
+"Stade de France"
+],
+"Stade de France, Saint-Dennis": [
+48.924,
+2.36,
+"ground",
+"Stade de France"
+],
+"Stade de Gerland, Lyon": [
+45.724,
+4.832,
+"ground",
+"Stade de Gerland"
+],
+"Stade de Luxembourg, Luxemburg": [
+49.577,
+6.115,
+"ground",
+"Stade de Luxembourg"
+],
+"Stade de Marseille, Marseille": [
+43.296,
+5.37,
+"town",
+""
+],
+"Stade de Sapiac, Montauban": [
+44.018,
+1.356,
+"town",
+""
+],
+"Stade de Toulouse, Toulouse": [
+43.583,
+1.434,
+"ground",
+"Stadium de Toulouse"
+],
+"Stade de Vidy, Lausanne": [
+46.52,
+6.633,
+"town",
+""
+],
+"Stade de l'Abbé-Deschamps, Auxerre": [
+47.787,
+3.589,
+"ground",
+"Stade de l'Abbé-Deschamps"
+],
+"Stade de l'Egassiaral, Narbonne": [
+43.184,
+3.004,
+"town",
+""
+],
+"Stade de la Beaujoire, Nantes": [
+47.218,
+-1.553,
+"town",
+"Stade de la Beaujoire"
+],
+"Stade de la Beaujoire, Nantes (France)": [
+47.218,
+-1.553,
+"town",
+"Stade de la Beaujoire"
+],
+"Stade de la Beaujoire, Nantes, France": [
+47.218,
+-1.553,
+"town",
+"Stade de la Beaujoire"
+],
+"Stade de la Grange aux Bois, Metz": [
+49.12,
+6.178,
+"town",
+""
+],
+"Stade de la Meinau, Strasbourg": [
+48.56,
+7.755,
+"ground",
+"Stade de la Meinau"
+],
+"Stade de la Mosson, Montpellier": [
+43.622,
+3.812,
+"ground",
+"Stade de la Mosson"
+],
+"Stade de la Mosson, Montpellier (France)": [
+43.622,
+3.812,
+"ground",
+"Stade de la Mosson"
+],
+"Stade de la Mosson, Montpellier, France": [
+43.622,
+3.812,
+"ground",
+"Stade de la Mosson"
+],
+"Stade de la Méditerranée, Béziers": [
+43.335,
+3.266,
+"ground",
+"Stade Raoul-Barrière"
+],
+"Stade de la Méditerranée, Béziers, France": [
+43.335,
+3.266,
+"ground",
+"Stade Raoul-Barrière"
+],
+"Stade de la Rabine, Vannes": [
+47.652,
+-2.761,
+"ground",
+"Stade de la Rabine"
+],
+"Stade de la Rabine, Vannes, France": [
+47.652,
+-2.761,
+"ground",
+"Stade de la Rabine"
+],
+"Stade des Allées, Blois, Loir-et-Cher": [
+47.594,
+1.328,
+"town",
+""
+],
+"Stade des Alpes, Grenoble": [
+45.187,
+5.74,
+"ground",
+"Stade des Alpes"
+],
+"Stade des Alpes, Grenoble, France": [
+45.187,
+5.74,
+"ground",
+"Stade des Alpes"
+],
+"Stade des Alpes, Grenoble, Isère": [
+45.187,
+5.74,
+"ground",
+"Stade des Alpes"
+],
+"Stade des Arboras, Nice": [
+43.703,
+7.266,
+"town",
+""
+],
+"Stade des Ponts Jumeaux, Toulouse": [
+43.613,
+1.417,
+"ground",
+"Stade des Ponts Jumeaux"
+],
+"Stade des Trois Tilleuls, Watermael-Boitsfort": [
+50.8,
+4.417,
+"town",
+""
+],
+"Stade du C.O.C., Casablanca": [
+33.533,
+-7.583,
+"town",
+""
+],
+"Stade du COC, Casablanca": [
+33.533,
+-7.583,
+"town",
+""
+],
+"Stade du Hameau, Pau": [
+43.309,
+-0.317,
+"ground",
+"Stade du Hameau"
+],
+"Stade du Hameau, Pau, Pyrénées-Atlantiques": [
+43.25,
+0.833,
+"town",
+""
+],
+"Stade du Heysel, Brussels": [
+50.847,
+4.353,
+"town",
+""
+],
+"Stade du Moulias, Auch": [
+43.634,
+0.586,
+"ground",
+"Stade Jacques-Fouroux"
+],
+"Stade du Pachy, Waterloo": [
+null,
+null,
+"not found",
+""
+],
+"Stade du Parc Lescure, Bordeaux": [
+44.829,
+-0.598,
+"ground",
+"Stade Chaban-Delmas"
+],
+"Stade du Parc de Londres, Verdun": [
+49.162,
+5.388,
+"town",
+""
+],
+"Stade du TOEC, Toulouse": [
+43.605,
+1.444,
+"town",
+""
+],
+"Stade du Tilhos, Argelès-Gazost": [
+43,
+-0.1,
+"town",
+""
+],
+"Stade d’Athenaz, Avusy": [
+46.15,
+5.983,
+"town",
+""
+],
+"Stade d’Athénaz, Avusy": [
+46.15,
+5.983,
+"town",
+""
+],
+"Stade d’Honneur, Oujda": [
+34.687,
+-1.911,
+"town",
+""
+],
+"Stade le Bout du Clos, Paris": [
+48.857,
+2.352,
+"town",
+""
+],
+"Stade Évelyne-Jean-Baylet, Valence-d’Agen": [
+null,
+null,
+"not found",
+""
+],
+"Stadi 1 Mai, Constanta": [
+44.167,
+28.633,
+"town",
+""
+],
+"Stadio Alberto Braglia, Modena": [
+44.654,
+10.923,
+"ground",
+"Stadio Alberto Braglia"
+],
+"Stadio Aldo Invernici, Brescia": [
+45.542,
+10.217,
+"town",
+""
+],
+"Stadio Angelo Massimino, Catania": [
+37.516,
+15.071,
+"ground",
+"Stadio Angelo Massimino"
+],
+"Stadio Arcoveggio, Bologna": [
+44.494,
+11.343,
+"town",
+""
+],
+"Stadio Artemio Franchi, Florence": [
+43.781,
+11.282,
+"ground",
+"Stadio Artemio Franchi"
+],
+"Stadio Arturo Collana, Naples": [
+40.846,
+14.224,
+"ground",
+"Stadio Arturo Collana"
+],
+"Stadio Arturo Collana, Neapel": [
+40.846,
+14.224,
+"ground",
+"Stadio Arturo Collana"
+],
+"Stadio Battaglini, Rovigo": [
+45.08,
+11.797,
+"search",
+"Stadio Mario Battaglini"
+],
+"Stadio Brianteo, Monza": [
+45.583,
+9.308,
+"ground",
+"Stadio Brianteo"
+],
+"Stadio Carlo Montano, Livorno": [
+43.552,
+10.308,
+"town",
+""
+],
+"Stadio Cino e Lillo Del Duca, Ascoli Piceno": [
+42.861,
+13.594,
+"ground",
+"Stadio Cino e Lillo Del Duca"
+],
+"Stadio Ciro Vigorito, Benevento": [
+41.116,
+14.781,
+"ground",
+"Stadio Ciro Vigorito"
+],
+"Stadio Comunale Beltrametti, Piacenza": [
+45.048,
+9.701,
+"town",
+""
+],
+"Stadio Comunale Mario Battaglini, Rovigo": [
+45.08,
+11.797,
+"ground",
+"Stadio Mario Battaglini"
+],
+"Stadio Comunale di Monigo, Treviso": [
+45.68,
+12.213,
+"ground",
+"Stadio Comunale di Monigo"
+],
+"Stadio Comunale, Mira, Venice": [
+45.438,
+12.336,
+"town",
+""
+],
+"Stadio Comunale, Mogliano Veneto": [
+null,
+null,
+"not found",
+""
+],
+"Stadio Comunale, Parma": [
+44.801,
+10.328,
+"town",
+""
+],
+"Stadio Comunale, Reggio Calabria": [
+38.111,
+15.662,
+"town",
+""
+],
+"Stadio Comunale, Rho": [
+null,
+null,
+"not found",
+""
+],
+"Stadio Danilo Martelli, Mantova": [
+45.146,
+10.794,
+"ground",
+"Stadio Danilo Martelli"
+],
+"Stadio Dino Manuzzi, Cesena": [
+44.141,
+12.262,
+"ground",
+"Stadio Dino Manuzzi"
+],
+"Stadio Ennio Tardini, Parma": [
+44.795,
+10.338,
+"ground",
+"Stadio Ennio Tardini"
+],
+"Stadio Euganeo, Padova": [
+45.432,
+11.858,
+"ground",
+"Stadio Euganeo"
+],
+"Stadio Euganeo, Padua": [
+45.432,
+11.858,
+"ground",
+"Stadio Euganeo"
+],
+"Stadio Fattori, L'Aquila": [
+42.356,
+13.404,
+"search",
+"Stadio Tommaso Fattori"
+],
+"Stadio Flaminio, Rom": [
+41.927,
+12.472,
+"ground",
+"Stadio Flaminio"
+],
+"Stadio Flaminio, Rome": [
+41.927,
+12.472,
+"ground",
+"Stadio Flaminio"
+],
+"Stadio Francesco Casino, Santa Maria Capua Vetere, Caserta": [
+41.067,
+14.333,
+"town",
+""
+],
+"Stadio Fratelli Cervi, Parma": [
+44.801,
+10.328,
+"town",
+""
+],
+"Stadio Friuli, Udine": [
+46.082,
+13.2,
+"ground",
+"Stadio Friuli"
+],
+"Stadio Gino Pistoni, Ivrea": [
+45.466,
+7.884,
+"ground",
+"Stadio Gino Pistoni"
+],
+"Stadio Giovanni Zini, Cremona": [
+45.14,
+10.035,
+"ground",
+"Stadio Giovanni Zini"
+],
+"Stadio Giulio e Silvio Pagani, Rovato, Brescia": [
+45.567,
+9.983,
+"town",
+""
+],
+"Stadio Italo Nicoletti, Riccione": [
+44,
+12.65,
+"town",
+""
+],
+"Stadio Lamarmora, Biella, Piedmont": [
+45.567,
+8.067,
+"town",
+""
+],
+"Stadio Leonardo Garilli, Piacenza": [
+45.03,
+9.69,
+"ground",
+"Stadio Leonardo Garilli"
+],
+"Stadio Luigi Ferraris, Genoa": [
+44.416,
+8.953,
+"ground",
+"Stadio Luigi Ferraris"
+],
+"Stadio Luigi Ferraris, Genova": [
+44.416,
+8.953,
+"ground",
+"Stadio Luigi Ferraris"
+],
+"Stadio Luigi Ferraris, Genua": [
+44.416,
+8.953,
+"ground",
+"Stadio Luigi Ferraris"
+],
+"Stadio Luigi Zaffanella, Viadana": [
+44.934,
+10.518,
+"ground",
+"Stadio Luigi Zaffanella"
+],
+"Stadio Lungobisenzio, Prato": [
+43.876,
+11.11,
+"ground",
+"Stadio Lungobisenzio"
+],
+"Stadio Marc'Antonio Bentegodi, Verona": [
+45.435,
+10.969,
+"ground",
+"Stadio Marcantonio Bentegodi"
+],
+"Stadio Mario Battaglini, Rovigo": [
+45.08,
+11.797,
+"ground",
+"Stadio Mario Battaglini"
+],
+"Stadio Mario Lodigiani, Firenze": [
+43.771,
+11.254,
+"town",
+""
+],
+"Stadio Mario Rigamonti, Brescia": [
+45.571,
+10.237,
+"ground",
+"Stadio Mario Rigamonti"
+],
+"Stadio Maurizio Natali, Colleferro, Roma": [
+null,
+null,
+"not found",
+""
+],
+"Stadio Maurizio Natali, Colleferro, Rome": [
+41.893,
+12.483,
+"town",
+""
+],
+"Stadio Mirabello, Reggio Emilia": [
+44.7,
+10.633,
+"town",
+""
+],
+"Stadio Mompiano, Brescia": [
+45.542,
+10.217,
+"town",
+""
+],
+"Stadio Nando Capra, Noceto, Parma": [
+44.817,
+10.183,
+"town",
+""
+],
+"Stadio Olimpico Grande Torino, Turin": [
+45.042,
+7.65,
+"ground",
+"Stadio Olimpico Grande Torino"
+],
+"Stadio Olimpico di Torino, Turin": [
+45.042,
+7.65,
+"ground",
+"Stadio Olimpico Grande Torino"
+],
+"Stadio Olimpico, Rome": [
+41.934,
+12.455,
+"ground",
+"Stadio Olimpico"
+],
+"Stadio Omero Tognon, Fontanafredda": [
+45.967,
+12.567,
+"town",
+""
+],
+"Stadio Pacevecchia, Benevento": [
+41.133,
+14.783,
+"town",
+""
+],
+"Stadio Pacifico Carotti, Iesi": [
+43.524,
+13.239,
+"town",
+""
+],
+"Stadio Plebiscito, Padova": [
+45.434,
+11.899,
+"ground",
+"Stadio Plebiscito"
+],
+"Stadio Plebiscito, Padua": [
+45.434,
+11.899,
+"ground",
+"Stadio Plebiscito"
+],
+"Stadio Pordenone, Fontanafredda, Italy": [
+45.967,
+12.567,
+"town",
+""
+],
+"Stadio Primo Nebiolo, Turin": [
+45.079,
+7.676,
+"town",
+""
+],
+"Stadio Renato Dall'Ara, Bologna": [
+44.492,
+11.31,
+"ground",
+"Stadio Renato Dall'Ara"
+],
+"Stadio Riviera delle Palme, San Benedetto del Tronto": [
+42.931,
+13.885,
+"ground",
+"Stadio Riviera delle Palme"
+],
+"Stadio San Michele, Calvisano": [
+45.35,
+10.333,
+"town",
+""
+],
+"Stadio Santa Maria Goretti, Catania": [
+37.475,
+15.068,
+"ground",
+"Stadio Santa Maria Goretti"
+],
+"Stadio Sergio Lanfranchi, Parma": [
+44.825,
+10.333,
+"ground",
+"Stadio Sergio Lanfranchi"
+],
+"Stadio Silvio Appiani, Padova": [
+45.395,
+11.875,
+"ground",
+"Stadio Silvio Appiani"
+],
+"Stadio Sportivo Comunale, Saint Vincent": [
+null,
+null,
+"not found",
+""
+],
+"Stadio Tardini, Parma": [
+44.795,
+10.338,
+"search",
+"Stadio Ennio Tardini"
+],
+"Stadio Tommaso Fattori, L'Aquila": [
+42.356,
+13.404,
+"ground",
+"Stadio Tommaso Fattori"
+],
+"Stadio Tommaso Fattori, L'Aquila, Italy": [
+42.356,
+13.404,
+"ground",
+"Stadio Tommaso Fattori"
+],
+"Stadio Tommaso Fattori, L’Aquila": [
+42.356,
+13.404,
+"ground",
+"Stadio Tommaso Fattori"
+],
+"Stadio Torino, Rom": [
+null,
+null,
+"not found",
+""
+],
+"Stadio Via del mare, Lecce": [
+40.365,
+18.209,
+"ground",
+"Stadio Via del mare"
+],
+"Stadio Walter Beltrametti, Piacenza": [
+45.048,
+9.701,
+"town",
+""
+],
+"Stadio XXV Aprile, Parma": [
+44.825,
+10.333,
+"ground",
+"Stadio Sergio Lanfranchi"
+],
+"Stadio dei Marsi, Avezzano": [
+42.03,
+13.42,
+"ground",
+"Stadio dei Marsi"
+],
+"Stadio del Conero, Ancona": [
+43.564,
+13.526,
+"ground",
+"Stadio del Conero"
+],
+"Stadio di Cocciano, Frascati": [
+41.817,
+12.683,
+"town",
+""
+],
+"Stadion Breite, Schaffhausen": [
+47.704,
+8.626,
+"ground",
+"Stadion Breite"
+],
+"Stadion Donawitz, Leoben": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Eden, Prag": [
+50.068,
+14.472,
+"ground",
+"Fortuna Arena"
+],
+"Stadion Gorniczy, Lublin": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Hohe Warte, Wien": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Josefa Kahouta, Prag": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Josefa Kohouta, Říčany": [
+49.992,
+14.656,
+"town",
+""
+],
+"Stadion Kamberovića polje, Zenica, Bosnia and Herzegovina": [
+44.204,
+17.908,
+"town",
+""
+],
+"Stadion Kralj Petar I, Belgrade, Serbia": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Kranjčevićeva, Zagreb, Croatia": [
+45.805,
+15.961,
+"ground",
+"Stadion Kranjčevićeva"
+],
+"Stadion Lučko, Zagreb, Croatia": [
+45.763,
+15.869,
+"ground",
+"Stadion Lučko"
+],
+"Stadion Markéta, Prag": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Metalac, Gornji Milanovac": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Miejski ŁKS, Łódź": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Miejski, Gdynia": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Miejski, Łódź": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Mustapha Ben Jannet, Monastir": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Nischni Nowgorod, Nischni Nowgorod": [
+null,
+null,
+"not found",
+""
+],
+"Stadion NŠC Stjepan Spajić, Zagreb": [
+45.771,
+15.972,
+"ground",
+"Stadion NŠC Stjepan Spajić"
+],
+"Stadion Olimpijski, Gdynia": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Oval Gunclje, Ljubljana": [
+46.051,
+14.506,
+"town",
+""
+],
+"Stadion Oval, Ljubljana": [
+46.051,
+14.506,
+"town",
+""
+],
+"Stadion Park Mladeži, Split": [
+43.519,
+16.444,
+"ground",
+"Stadion Park Mladeži"
+],
+"Stadion Poljud, Split": [
+43.519,
+16.432,
+"ground",
+"Stadion Poljud"
+],
+"Stadion Poljud, Zagreb": [
+45.813,
+15.977,
+"town",
+""
+],
+"Stadion Polonii, Warsaw": [
+null,
+null,
+"not found",
+""
+],
+"Stadion RC Tatra Smíchov, Prague": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Stari Plac, Split, Croatia": [
+45.167,
+15.5,
+"town",
+""
+],
+"Stadion Stari plac, Split": [
+43.512,
+16.435,
+"ground",
+"Stadion Stari plac"
+],
+"Stadion Strahov, Prag": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Suche Stawy": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Suche Stawy, Krakau": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Tosk, Tešanj, Bosnia and Herzegovina": [
+44.614,
+17.989,
+"town",
+""
+],
+"Stadion Ukrajina, Lwiw": [
+null,
+null,
+"not found",
+""
+],
+"Stadion Utogrund, Zürich, Switzerland": [
+47.374,
+8.541,
+"town",
+""
+],
+"Stadion Widzewa, Łódź": [
+null,
+null,
+"not found",
+""
+],
+"Stadion am Bieberer Berg, Offenbach am Main": [
+50.094,
+8.799,
+"ground",
+"Stadion am Bieberer Berg (2012)"
+],
+"Stadion am Bischofsholer Damm, Hannover": [
+52.367,
+9.717,
+"town",
+""
+],
+"Stadion ragby Císařka": [
+null,
+null,
+"not found",
+""
+],
+"Stadion ragby Císařka, Prag": [
+null,
+null,
+"not found",
+""
+],
+"Stadion ragby Císařka, Prague, Czech Republic": [
+null,
+null,
+"not found",
+""
+],
+"Stadionul 23 August, Bukarest": [
+44.437,
+26.152,
+"ground",
+"Stadionul Național (1953)"
+],
+"Stadionul ANEF, Bukarest": [
+44.428,
+26.082,
+"ground",
+"Stadionul Republicii"
+],
+"Stadionul Arcul de Triumf Bucharest": [
+null,
+null,
+"not found",
+""
+],
+"Stadionul Arcul de Triumf, Bucharest": [
+44.469,
+26.075,
+"ground",
+"Arcul de Triumf Stadium (2021)"
+],
+"Stadionul Arcul de Triumf, Bucharest, Romania": [
+44.469,
+26.075,
+"ground",
+"Arcul de Triumf Stadium (2021)"
+],
+"Stadionul Arcul de Triumf, Bukarest": [
+44.469,
+26.075,
+"ground",
+"Arcul de Triumf Stadium (2021)"
+],
+"Stadionul Dinamo II, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Stadionul Dinamo, Bucharest": [
+44.455,
+26.105,
+"manual",
+"Dinamo Stadium (1951)"
+],
+"Stadionul Dinamo, Bukarest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Stadionul Emil Alexandrescu, Iași": [
+47.185,
+27.561,
+"ground",
+"Emil Alexandrescu Stadium"
+],
+"Stadionul Ghencea II, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Stadionul Ghencea, Bucharest, Romania": [
+44.432,
+26.104,
+"town",
+""
+],
+"Stadionul Giulesti, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Stadionul Gloria, Buzau": [
+45.153,
+26.821,
+"town",
+""
+],
+"Stadionul Gloria, Buzău": [
+45.153,
+26.821,
+"town",
+""
+],
+"Stadionul Moldova, Anenii Noi": [
+null,
+null,
+"not found",
+""
+],
+"Stadionul Municipal, Botoșani": [
+47.749,
+26.669,
+"town",
+""
+],
+"Stadionul Municipal, Brasov": [
+45.667,
+25.617,
+"town",
+""
+],
+"Stadionul Municipal, Brașov": [
+45.667,
+25.617,
+"town",
+""
+],
+"Stadionul Municipal, Buzău": [
+45.153,
+26.821,
+"town",
+""
+],
+"Stadionul Municipal, Bârlad": [
+46.217,
+27.667,
+"town",
+""
+],
+"Stadionul National Arcul de Triumf, Bucharest": [
+44.469,
+26.075,
+"search",
+"Arcul de Triumf Stadium (2021)"
+],
+"Stadionul Naţional de Rugby, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Stadionul Orășenesc, Criuleni": [
+null,
+null,
+"not found",
+""
+],
+"Stadionul Parcul Copilului, Bucharest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Stadionul Parcul Copilului, Bukarest": [
+44.432,
+26.104,
+"town",
+""
+],
+"Stadionul Rulmentul, Bârlad": [
+46.217,
+27.667,
+"town",
+""
+],
+"Stadium Australia, Australia": [
+-33.847,
+151.063,
+"ground",
+"Stadium Australia"
+],
+"Stadium Australia, Sydney": [
+-33.847,
+151.063,
+"ground",
+"Stadium Australia"
+],
+"Stadium Australia, Sydney (Australia)": [
+-33.847,
+151.063,
+"ground",
+"Stadium Australia"
+],
+"Stadium Australia, Sydney, Australia": [
+-33.847,
+151.063,
+"ground",
+"Stadium Australia"
+],
+"Stadium Etcheverri, Buenos Aires": [
+null,
+null,
+"not found",
+""
+],
+"Stadium Janost, Krasnodar": [
+45.033,
+38.967,
+"town",
+""
+],
+"Stadium Junost, Krasnodar": [
+45.033,
+38.967,
+"town",
+""
+],
+"Stadium Lille Métropole": [
+50.631,
+3.138,
+"ground",
+"Stadium Lille Métropole"
+],
+"Stadium Lille Métropole, Villeneuve-d'Ascq": [
+50.631,
+3.138,
+"ground",
+"Stadium Lille Métropole"
+],
+"Stadium Lille Métropole, Villeneuve-d'Ascq, France": [
+50.631,
+3.138,
+"ground",
+"Stadium Lille Métropole"
+],
+"Stadium Lille-Metropole, Lille": [
+50.631,
+3.138,
+"ground",
+"Stadium Lille Métropole"
+],
+"Stadium Marcel Levindrey, Laon, Aisne": [
+49.564,
+3.621,
+"town",
+""
+],
+"Stadium Merdeka, Kuala Lumpur": [
+null,
+null,
+"not found",
+""
+],
+"Stadium Municipal, Toulouse": [
+43.583,
+1.434,
+"ground",
+"Stadium de Toulouse"
+],
+"Stadium N.S.A., Sofia, Bulgaria": [
+null,
+null,
+"not found",
+""
+],
+"Stadium Nord Lille Métropole, Lille": [
+50.631,
+3.138,
+"ground",
+"Stadium Lille Métropole"
+],
+"Stadium Taranaki, New Plymouth": [
+-39.07,
+174.065,
+"ground",
+"Stadium Taranaki"
+],
+"Stadium Taranaki, New Plymouth, New Zealand": [
+-39.07,
+174.065,
+"ground",
+"Stadium Taranaki"
+],
+"Stadium de Toulouse": [
+43.583,
+1.434,
+"ground",
+"Stadium de Toulouse"
+],
+"Stadium de Toulouse, Toulouse": [
+43.583,
+1.434,
+"ground",
+"Stadium de Toulouse"
+],
+"Stadium mk, Milton Keynes": [
+52.009,
+-0.733,
+"ground",
+"Stadium MK"
+],
+"Stadium mk, Milton Keynes, England": [
+52.009,
+-0.733,
+"ground",
+"Stadium MK"
+],
+"Stadium of Light, Sunderland": [
+54.914,
+-1.388,
+"ground",
+"Stadium of Light"
+],
+"Stadiwm CSM, Colwyn Bay": [
+53.29,
+-3.7,
+"town",
+""
+],
+"Staines": [
+51.434,
+-0.511,
+"ground",
+""
+],
+"Stanežiče, Slovenia": [
+46.112,
+14.434,
+"ground",
+""
+],
+"Starfire Sports Stadium, Tukwila, Washington, United States": [
+47.47,
+-122.248,
+"ground",
+"Starfire Sports"
+],
+"Starfire Sports, Tukwila, Washington": [
+47.47,
+-122.248,
+"ground",
+"Starfire Sports"
+],
+"Starlight Stadium, Langford": [
+48.443,
+-123.524,
+"ground",
+"Starlight Stadium"
+],
+"Stavanger": [
+null,
+null,
+"not found",
+""
+],
+"Steuber Rugby Stadium, Palo Alto, California": [
+37.444,
+-122.16,
+"town",
+""
+],
+"Stewarts Melville, Edinburgh": [
+55.954,
+-3.227,
+"ground",
+""
+],
+"Stirling County": [
+null,
+null,
+"not found",
+""
+],
+"Stockholm": [
+59.329,
+18.069,
+"ground",
+""
+],
+"Stockholm, Sweden": [
+59.329,
+18.069,
+"ground",
+""
+],
+"Stradey Park": [
+51.687,
+-4.175,
+"ground",
+"Stradey Park"
+],
+"Stradey Park, Llanelli": [
+51.687,
+-4.175,
+"ground",
+"Stradey Park"
+],
+"Stradey Park, Llanelli (Wales)": [
+51.687,
+-4.175,
+"ground",
+"Stradey Park"
+],
+"StubHub Center Campus, Carson, California": [
+null,
+null,
+"not found",
+""
+],
+"StubHub Center, Carson, California": [
+33.864,
+-118.261,
+"ground",
+"Dignity Health Sports Park"
+],
+"Stuttgart": [
+48.778,
+9.18,
+"ground",
+""
+],
+"Subiaco Oval, Perth": [
+-31.944,
+115.83,
+"ground",
+"Subiaco Oval"
+],
+"Subiaco Oval, Perth (Australia)": [
+-31.944,
+115.83,
+"ground",
+"Subiaco Oval"
+],
+"Sugathadasa Stadium, Colombo": [
+null,
+null,
+"not found",
+""
+],
+"Sugathadasa-Stadion, Colombo": [
+null,
+null,
+"not found",
+""
+],
+"Sunbury": [
+51.423,
+-0.424,
+"manual",
+""
+],
+"Suncorp Stadium, Brisbane": [
+-27.465,
+153.009,
+"ground",
+"Lang Park"
+],
+"Suncorp Stadium, Milton, Queensland": [
+-27.465,
+153.009,
+"ground",
+"Lang Park"
+],
+"Sunnybank Rugby Club, Brisbane": [
+-27.468,
+153.028,
+"town",
+""
+],
+"Sunshine Coast Stadium, Kawana Waters": [
+-26.734,
+153.126,
+"ground",
+"Sunshine Coast Stadium"
+],
+"Sunshine Coast Stadium, Sunshine Coast": [
+-26.734,
+153.126,
+"ground",
+"Sunshine Coast Stadium"
+],
+"Suphachalasai Stadium, Bangkok": [
+null,
+null,
+"not found",
+""
+],
+"Surrey Sports Park, Guildford": [
+51.243,
+-0.589,
+"ground",
+""
+],
+"Surrey Sports Park, Guildford, England": [
+51.243,
+-0.589,
+"ground",
+""
+],
+"Surrey Sports Park, Guildford, South East England": [
+51.243,
+-0.589,
+"ground",
+""
+],
+"Suva": [
+-18.142,
+178.442,
+"ground",
+""
+],
+"Swangard Stadium, Burnaby": [
+49.231,
+-123.021,
+"ground",
+"Swangard Stadium"
+],
+"Swangard Stadium, Burnaby (Canada)": [
+49.231,
+-123.021,
+"ground",
+"Swangard Stadium"
+],
+"Swangard Stadium, Burnaby, British Columbia": [
+49.231,
+-123.021,
+"ground",
+"Swangard Stadium"
+],
+"Swansea": [
+51.617,
+-3.95,
+"ground",
+""
+],
+"Swansea, Wales": [
+51.617,
+-3.95,
+"ground",
+""
+],
+"Swiler's Rugby Club, St. John’s, Newfoundland and Labrador": [
+53.23,
+-59.999,
+"town",
+""
+],
+"Swilers Rugby Park, St. John's, Newfoundland and Labrador": [
+53.23,
+-59.999,
+"town",
+""
+],
+"Switzerland": [
+46.833,
+8.333,
+"ground",
+""
+],
+"Sydney Cricket Ground, Moore Park": [
+-33.892,
+151.225,
+"ground",
+"Sydney Cricket Ground"
+],
+"Sydney Cricket Ground, Moore Park, New South Wales": [
+-33.892,
+151.225,
+"ground",
+"Sydney Cricket Ground"
+],
+"Sydney Cricket Ground, Sydney": [
+-33.892,
+151.225,
+"ground",
+"Sydney Cricket Ground"
+],
+"Sydney Football Stadium (2022)": [
+null,
+null,
+"not found",
+""
+],
+"Sydney Football Stadium, Stadium": [
+-33.889,
+151.225,
+"manual",
+"Sydney Football Stadium (1988)"
+],
+"Sydney Football Stadium, Sydney": [
+-33.889,
+151.225,
+"manual",
+"Sydney Football Stadium (1988)"
+],
+"Sydney Sports Ground, Sydney": [
+-33.888,
+151.223,
+"ground",
+"Sydney Sports Ground"
+],
+"Százhalombatta": [
+null,
+null,
+"not found",
+""
+],
+"Székesfehérvár": [
+null,
+null,
+"not found",
+""
+],
+"Széktói Stadion, Kecskemét": [
+null,
+null,
+"not found",
+""
+],
+"Széktói Stadion, Kecskemét, Hungary": [
+null,
+null,
+"not found",
+""
+],
+"São Paulo A.C., São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"São Paulo Athletic Club": [
+null,
+null,
+"not found",
+""
+],
+"São Paulo Athletic Club, São Paulo": [
+null,
+null,
+"not found",
+""
+],
+"Sélestat": [
+48.259,
+7.454,
+"ground",
+""
+],
+"T.G.Milner, Eastwood, Sydney": [
+-33.868,
+151.21,
+"town",
+""
+],
+"TBC": [
+null,
+null,
+"not found",
+""
+],
+"TBD": [
+null,
+null,
+"not found",
+""
+],
+"TD Place Stadium, Ottawa": [
+45.398,
+-75.684,
+"ground",
+"TD Place Stadium"
+],
+"Taffs Well RFC, Taff's Well": [
+51.543,
+-3.269,
+"town",
+""
+],
+"Tahuna Park, Dunedin": [
+-45.902,
+170.523,
+"ground",
+""
+],
+"Tainan Rugby Park, Tainan": [
+null,
+null,
+"not found",
+""
+],
+"Tainan Rugby Stadium": [
+null,
+null,
+"not found",
+""
+],
+"Taipei Municipal Stadium": [
+null,
+null,
+"not found",
+""
+],
+"Taipei Municipal Stadium, Taipeh": [
+null,
+null,
+"not found",
+""
+],
+"Talbot Athletic Ground, Port Talbot": [
+51.594,
+-3.776,
+"ground",
+"Talbot Athletic Ground"
+],
+"Talbot Athletic Ground, Port Talbot, West Glamorgan": [
+51.594,
+-3.776,
+"ground",
+"Talbot Athletic Ground"
+],
+"Taldykorgan, Kazakhstan": [
+45.017,
+78.367,
+"ground",
+""
+],
+"Tallaght Stadium, Dublin": [
+53.284,
+-6.374,
+"ground",
+"Tallaght Stadium"
+],
+"Tancheon-Stadion, Seongnam": [
+37.433,
+127.15,
+"town",
+""
+],
+"Tarragona": [
+41.117,
+1.253,
+"ground",
+""
+],
+"Tatra Simchov Rugby Club, Prague": [
+null,
+null,
+"not found",
+""
+],
+"Tatra Smichov Rugby Club, Prague": [
+null,
+null,
+"not found",
+""
+],
+"Tatra Smichov Stadium, Prague": [
+null,
+null,
+"not found",
+""
+],
+"Tatra Smichov, Prague, Czech Republic": [
+null,
+null,
+"not found",
+""
+],
+"Tatra Smíchov Rugby Club, Prag": [
+null,
+null,
+"not found",
+""
+],
+"Tatra Smíchov Stadion, Prague": [
+null,
+null,
+"not found",
+""
+],
+"Tatry Smíchov, Prague": [
+50.087,
+14.421,
+"town",
+""
+],
+"Tauranga Domain, Tauranga": [
+-37.679,
+176.165,
+"ground",
+"Tauranga Domain"
+],
+"Tauranga, New Zealand": [
+-37.683,
+176.167,
+"ground",
+""
+],
+"Ta’ Qali-Stadion, Attard": [
+null,
+null,
+"not found",
+""
+],
+"Tbilisi": [
+41.722,
+44.792,
+"ground",
+""
+],
+"Te Kaha, Christchurch": [
+-43.534,
+172.644,
+"ground",
+"Te Kaha (stadium)"
+],
+"Tel Aviv": [
+null,
+null,
+"not found",
+""
+],
+"Telstra Dome, Melbourne, Australia": [
+-37.816,
+144.947,
+"ground",
+"Docklands Stadium"
+],
+"Templeville Road, Templeogue, Dublin": [
+53.298,
+-6.303,
+"town",
+""
+],
+"Tervuren, Belgium": [
+50.817,
+4.5,
+"ground",
+""
+],
+"Teufaiva Park, Nuku'alofa": [
+-21.133,
+-175.2,
+"town",
+""
+],
+"Teufaiva Park, Nuku’alofa": [
+-21.133,
+-175.2,
+"town",
+""
+],
+"Teufaiva Sport Stadium": [
+-21.141,
+-175.207,
+"ground",
+"Teufaiva Sport Stadium"
+],
+"Teufaiva Sport Stadium, Nukuʻalofa": [
+-21.141,
+-175.207,
+"ground",
+"Teufaiva Sport Stadium"
+],
+"Teufaiva Sport Stadium, Nukuʻalofa (Tonga)": [
+null,
+null,
+"not found",
+""
+],
+"Teufaiva Sport Stadium, Nukuʻalofa, Tonga": [
+-21.141,
+-175.207,
+"ground",
+"Teufaiva Sport Stadium"
+],
+"Teufaiva Stadium, Nuku'alofa, Tonga": [
+-21.141,
+-175.207,
+"ground",
+"Teufaiva Sport Stadium"
+],
+"Teufaiva Stadium, Nukuʻalofa": [
+-21.141,
+-175.207,
+"ground",
+"Teufaiva Sport Stadium"
+],
+"Teufaiva Stadium, Nukuʻalofa, Tonga": [
+-21.141,
+-175.207,
+"ground",
+"Teufaiva Sport Stadium"
+],
+"Teufaiva, Nukuʻalofa": [
+-21.141,
+-175.207,
+"search",
+"Teufaiva Sport Stadium"
+],
+"Texas Health Mansfield Stadium, Mansfield, Texas": [
+32.55,
+-97.08,
+"ground",
+"Texas Health Mansfield Stadium"
+],
+"Tešanj, Bosnia and Herzegovina": [
+44.614,
+17.989,
+"ground",
+""
+],
+"The Brewery Field, Bridgend": [
+51.51,
+-3.582,
+"ground",
+"Brewery Field"
+],
+"The Darlington Arena, Darlington, County Durham": [
+54.508,
+-1.534,
+"ground",
+"The Darlington Arena"
+],
+"The Gillman's Ground, Hartpury, England": [
+51.928,
+-2.297,
+"town",
+""
+],
+"The Gnoll, Neath": [
+51.663,
+-3.797,
+"ground",
+"The Gnoll"
+],
+"The Sevens Stadium, Dubai": [
+null,
+null,
+"not found",
+""
+],
+"The Sevens Stadium, Dubai, United Arab Emirates": [
+null,
+null,
+"not found",
+""
+],
+"The Stoop, Twickenham": [
+51.45,
+-0.344,
+"ground",
+"Twickenham Stoop"
+],
+"The Trusts Arena, West Auckland": [
+-36.86,
+174.636,
+"ground",
+"The Trusts Arena"
+],
+"The Vale Resort, Vale of Glamorgan": [
+51.495,
+-3.377,
+"ground",
+""
+],
+"Thomond Park, Limerick": [
+52.674,
+-8.643,
+"ground",
+"Thomond Park"
+],
+"Thomond Park, Limerick, Ireland": [
+52.674,
+-8.643,
+"ground",
+"Thomond Park"
+],
+"Thomond Park, Munster Rugby": [
+52.674,
+-8.643,
+"ground",
+"Thomond Park"
+],
+"Thormond Park, Limerick": [
+52.665,
+-8.624,
+"town",
+""
+],
+"Thunderbird Stadium, UBC Vancouver, British Columbia": [
+49.261,
+-123.243,
+"search",
+"Thunderbird Sports Centre"
+],
+"Thunderbird Stadium, University Endowment Lands, British Columbia": [
+49.258,
+-123.228,
+"town",
+"Thunderbird Stadium"
+],
+"Thunderbird Stadium, Vancouver": [
+49.255,
+-123.244,
+"manual",
+"Thunderbird Stadium"
+],
+"Thunderbird Stadium, Vancouver, British Columbia": [
+49.261,
+-123.243,
+"search",
+"Thunderbird Sports Centre"
+],
+"Tienen": [
+50.8,
+4.933,
+"ground",
+""
+],
+"Tiflis": [
+41.722,
+44.792,
+"ground",
+""
+],
+"Tilburg": [
+51.557,
+5.091,
+"ground",
+""
+],
+"Tilburg, Netherlands": [
+51.557,
+5.091,
+"ground",
+""
+],
+"Tim Hortons Field, Hamilton, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Timișoara": [
+45.76,
+21.23,
+"ground",
+""
+],
+"Titan Stadium, Fullerton, California": [
+33.887,
+-117.887,
+"search",
+"Titan Stadium (Cal State Fullerton)"
+],
+"Toijala": [
+61.167,
+23.868,
+"ground",
+""
+],
+"Tokyo Stadium, Chōfu": [
+35.664,
+139.527,
+"ground",
+"Ajinomoto Stadium"
+],
+"Tokyo Stadium, Chōfu (Japan)": [
+35.664,
+139.527,
+"ground",
+"Ajinomoto Stadium"
+],
+"Tokyo Stadium, Japan": [
+35.664,
+139.527,
+"ground",
+"Ajinomoto Stadium"
+],
+"Toledo": [
+null,
+null,
+"not found",
+""
+],
+"Torero Stadium, San Diego": [
+32.773,
+-117.184,
+"ground",
+"Torero Stadium"
+],
+"Torero Stadium, San Diego, California, United States": [
+32.773,
+-117.184,
+"ground",
+"Torero Stadium"
+],
+"Toulouse": [
+43.605,
+1.444,
+"ground",
+""
+],
+"Toulouse, France": [
+43.605,
+1.444,
+"ground",
+""
+],
+"Tourcoing, France": [
+50.724,
+3.161,
+"ground",
+""
+],
+"Tournon, Lyon, France": [
+45.767,
+4.835,
+"town",
+""
+],
+"Tours": [
+47.394,
+0.689,
+"ground",
+""
+],
+"Toyota Field, San Antonio, Texas": [
+29.539,
+-98.395,
+"ground",
+"Toyota Field"
+],
+"Toyota Park, Bridgeview, Illinois": [
+41.765,
+-87.806,
+"ground",
+"SeatGeek Stadium"
+],
+"Toyota Park, Chicago, United States": [
+41.765,
+-87.806,
+"ground",
+"SeatGeek Stadium"
+],
+"Toyota Stadium, Bloemfontein": [
+-29.117,
+26.217,
+"town",
+""
+],
+"Toyota Stadium, Toyota": [
+null,
+null,
+"not found",
+""
+],
+"Toyota Stadium, Toyota, Aichi": [
+35.179,
+136.914,
+"town",
+""
+],
+"Trafalgar Park, Nelson": [
+-41.267,
+173.283,
+"ground",
+"Trafalgar Park, Nelson"
+],
+"Trafalgar Park, Nelson, New Zealand": [
+-41.267,
+173.283,
+"ground",
+"Trafalgar Park, Nelson"
+],
+"Trailfinders Sports Ground, Ealing (England)": [
+51.525,
+-0.33,
+"ground",
+"Trailfinders Sports Ground"
+],
+"Trailfinders Sports Ground, London, England": [
+51.525,
+-0.33,
+"ground",
+"Trailfinders Sports Ground"
+],
+"Trauner Stadion, Traun": [
+null,
+null,
+"not found",
+""
+],
+"Travnik": [
+44.226,
+17.66,
+"ground",
+""
+],
+"Tre Fontane, Rome": [
+41.834,
+12.483,
+"ground",
+""
+],
+"Trelleborg": [
+55.367,
+13.167,
+"ground",
+""
+],
+"Trelleborg Rugby Arena, Trelleborg": [
+55.367,
+13.167,
+"town",
+""
+],
+"Trelleborg, Sweden": [
+55.367,
+13.167,
+"ground",
+""
+],
+"Treviso": [
+45.666,
+12.246,
+"ground",
+""
+],
+"Treviso, Italy": [
+45.666,
+12.246,
+"ground",
+""
+],
+"Tribune Sportpark Hilversum": [
+null,
+null,
+"not found",
+""
+],
+"Truman Bodden Stadium, George Town": [
+19.279,
+-81.383,
+"ground",
+"Truman Bodden Sports Complex"
+],
+"Trustco United Rugby Club, Windhoek": [
+-22.57,
+17.084,
+"town",
+""
+],
+"Trévise": [
+45.666,
+12.246,
+"ground",
+""
+],
+"Tsukisamu Dome, Sapporo": [
+43.027,
+141.412,
+"ground",
+"Tsukisamu Dome"
+],
+"Tucarù Social Club, Posadas": [
+null,
+null,
+"not found",
+""
+],
+"Tunis": [
+36.806,
+10.182,
+"ground",
+""
+],
+"Tunisia": [
+null,
+null,
+"not found",
+""
+],
+"Turku, Finland": [
+60.452,
+22.267,
+"ground",
+""
+],
+"Twickenham": [
+51.456,
+-0.341,
+"manual",
+"Twickenham Stadium"
+],
+"Twickenham Stadium, England": [
+51.456,
+-0.341,
+"ground",
+"Twickenham Stadium"
+],
+"Twickenham Stadium, London": [
+51.456,
+-0.341,
+"ground",
+"Twickenham Stadium"
+],
+"Twickenham Stadium, London (England)": [
+51.456,
+-0.341,
+"ground",
+"Twickenham Stadium"
+],
+"Twickenham Stadium, London, England": [
+51.456,
+-0.341,
+"ground",
+"Twickenham Stadium"
+],
+"Twickenham Stadium, Twickenham, England": [
+51.456,
+-0.341,
+"ground",
+"Twickenham Stadium"
+],
+"Twickenham Stadium, Twickenham, London": [
+51.456,
+-0.341,
+"ground",
+"Twickenham Stadium"
+],
+"Twickenham Stoop": [
+51.45,
+-0.344,
+"ground",
+"Twickenham Stoop"
+],
+"Twickenham Stoop, England": [
+51.45,
+-0.344,
+"ground",
+"Twickenham Stoop"
+],
+"Twickenham Stoop, London": [
+51.45,
+-0.344,
+"ground",
+"Twickenham Stoop"
+],
+"Twickenham Stoop, London, England": [
+51.45,
+-0.344,
+"ground",
+"Twickenham Stoop"
+],
+"Twickenham stadium": [
+51.456,
+-0.341,
+"ground",
+"Twickenham Stadium"
+],
+"Twickenham, London": [
+51.456,
+-0.341,
+"manual",
+"Twickenham Stadium"
+],
+"Twickenham, London, England": [
+51.456,
+-0.341,
+"manual",
+"Twickenham Stadium"
+],
+"Twin Elm Rugby Park, Nepean (Ottawa)": [
+45.204,
+-75.795,
+"ground",
+"Twin Elm Rugby Park"
+],
+"Twin Elm Rugby Park, Nepean, Ontario": [
+49.25,
+-84.5,
+"town",
+""
+],
+"Twin Elm Rugby Park, Ottawa": [
+45.204,
+-75.795,
+"ground",
+"Twin Elm Rugby Park"
+],
+"Twin Elm Rugby Park, Ottawa, Ontario": [
+45.204,
+-75.795,
+"ground",
+"Twin Elm Rugby Park"
+],
+"UCD Bowl, Dublin": [
+53.31,
+-6.228,
+"ground",
+"UCD Bowl"
+],
+"UCD Bowl, Dublin, Ireland": [
+53.31,
+-6.228,
+"ground",
+"UCD Bowl"
+],
+"UCD Bowl, Dún Laoghaire–Rathdown": [
+53.31,
+-6.228,
+"ground",
+"UCD Bowl"
+],
+"UM Sportvelden, Maastricht": [
+50.85,
+5.683,
+"town",
+""
+],
+"UPM Stadium, Seri Kembangan": [
+null,
+null,
+"not found",
+""
+],
+"UWIC, Cardiff": [
+51.484,
+-3.165,
+"ground",
+""
+],
+"Ulsan Public Stadium": [
+null,
+null,
+"not found",
+""
+],
+"Ulsan-Gongseol-Stadion, Ulsan": [
+35.55,
+129.317,
+"town",
+""
+],
+"Ulster Cricket Ground, Belfast": [
+54.597,
+-5.93,
+"manual",
+"Ulster Cricket Ground"
+],
+"Umakana Yokana Stadium, Kumamoto": [
+32.837,
+130.8,
+"ground",
+"Egao Kenko Stadium"
+],
+"Unidad Deportiva Castilla, Medellin": [
+null,
+null,
+"not found",
+""
+],
+"Unidad Deportiva Castilla, Medellín": [
+null,
+null,
+"not found",
+""
+],
+"Univ.Complutense Madrid": [
+null,
+null,
+"not found",
+""
+],
+"Universidad Iberoamericana, Mexiko-Stadt": [
+19.37,
+-99.264,
+"ground",
+""
+],
+"Universitario Lisboa": [
+null,
+null,
+"not found",
+""
+],
+"Universitario Lisboa, Lisbon": [
+38.725,
+-9.15,
+"town",
+""
+],
+"University of Accra Stadium, Accra": [
+null,
+null,
+"not found",
+""
+],
+"University of Coruña": [
+43.351,
+-8.416,
+"ground",
+""
+],
+"University of Latvia, Riga, Latvia": [
+56.951,
+24.116,
+"ground",
+""
+],
+"University of Northern Colorado": [
+40.405,
+-104.697,
+"ground",
+""
+],
+"University of Northern Colorado, Greeley": [
+40.405,
+-104.697,
+"ground",
+""
+],
+"University of the Western Cape Stadium, Cape Town": [
+-33.935,
+18.634,
+"ground",
+"University of the Western Cape Stadium"
+],
+"Universitário Lisboa, Lisbon": [
+38.725,
+-9.15,
+"town",
+""
+],
+"Unknown": [
+null,
+null,
+"not found",
+""
+],
+"Unterägeri, Switzerland": [
+47.133,
+8.583,
+"ground",
+""
+],
+"Uppsala": [
+59.858,
+17.645,
+"ground",
+""
+],
+"Utogrund, Zürich": [
+47.379,
+8.497,
+"ground",
+"Utogrund"
+],
+"Utrecht": [
+52.091,
+5.122,
+"ground",
+""
+],
+"Utrecht Voetbal Vereniging, Utrecht": [
+52.091,
+5.122,
+"town",
+""
+],
+"Utrecht, Netherlands": [
+52.091,
+5.122,
+"ground",
+""
+],
+"Vake Stadium, Tbilisi": [
+41.722,
+44.792,
+"town",
+""
+],
+"Valence d'Agen": [
+44.111,
+0.89,
+"ground",
+""
+],
+"Valence, Lyon": [
+45.767,
+4.835,
+"town",
+""
+],
+"Valkenswaard, Netherlands": [
+51.35,
+5.467,
+"ground",
+""
+],
+"Valletta, Malta": [
+null,
+null,
+"not found",
+""
+],
+"Valmiera, Latvia": [
+null,
+null,
+"not found",
+""
+],
+"Vancouver": [
+49.261,
+-123.114,
+"ground",
+""
+],
+"Vanersborg": [
+58.381,
+12.325,
+"ground",
+""
+],
+"Varel": [
+53.397,
+8.136,
+"ground",
+""
+],
+"Varsity Stadium, Toronto": [
+43.667,
+-79.397,
+"ground",
+"Varsity Stadium"
+],
+"Varsity Stadium, Toronto, Ontario": [
+43.667,
+-79.397,
+"ground",
+"Varsity Stadium"
+],
+"Vasas-Stadion, Esztergom": [
+null,
+null,
+"not found",
+""
+],
+"Vasil Levski National Sports Academy, Sofia, Bulgaria": [
+null,
+null,
+"not found",
+""
+],
+"Venedig": [
+45.438,
+12.336,
+"ground",
+""
+],
+"Vera, Spain": [
+null,
+null,
+"not found",
+""
+],
+"Verviers": [
+50.583,
+5.85,
+"ground",
+""
+],
+"VfB-Stadion, Leipzig": [
+51.34,
+12.375,
+"town",
+""
+],
+"Viale Piacenza, Parma": [
+44.801,
+10.328,
+"town",
+""
+],
+"Victoria, British Columbia": [
+48.428,
+-123.365,
+"ground",
+""
+],
+"Vienna": [
+null,
+null,
+"not found",
+""
+],
+"Vienna, Austria": [
+null,
+null,
+"not found",
+""
+],
+"Vienne": [
+null,
+null,
+"not found",
+""
+],
+"Viking Park, Canberra": [
+-35.405,
+149.096,
+"ground",
+"Viking Park"
+],
+"Villa Park, Birmingham": [
+52.509,
+-1.885,
+"ground",
+"Villa Park"
+],
+"Villajoyosa, Spain": [
+38.505,
+-0.233,
+"ground",
+""
+],
+"Villard-Bonnot, France": [
+45.239,
+5.889,
+"ground",
+""
+],
+"Villeneuve D'Ascq": [
+50.623,
+3.145,
+"ground",
+""
+],
+"Villeneuve d' Ascq, France": [
+null,
+null,
+"not found",
+""
+],
+"Villeneuve-d'Ascq, Lille": [
+50.623,
+3.145,
+"ground",
+""
+],
+"Vilnius": [
+null,
+null,
+"not found",
+""
+],
+"Vilnius, Lithuania": [
+null,
+null,
+"not found",
+""
+],
+"Vingis Park Rugby Stadium, Vilnius, Lithuania": [
+null,
+null,
+"not found",
+""
+],
+"Visé": [
+50.733,
+5.7,
+"ground",
+""
+],
+"Visé, Belgium": [
+50.733,
+5.7,
+"ground",
+""
+],
+"Voldsløkka idrettspark, Oslo": [
+null,
+null,
+"not found",
+""
+],
+"Vyškov": [
+null,
+null,
+"not found",
+""
+],
+"Vänersborg": [
+58.381,
+12.325,
+"ground",
+""
+],
+"Vänersborg Rugbyklubb, Vänersborg": [
+58.381,
+12.325,
+"town",
+""
+],
+"Vänersborgs Rugbyklubb, Vänersborg": [
+58.381,
+12.325,
+"town",
+""
+],
+"Västerås": [
+59.616,
+16.553,
+"ground",
+""
+],
+"WIN Stadium, Wollongong, Australia": [
+-34.428,
+150.903,
+"ground",
+"Wollongong Showground"
+],
+"WJ De Wet Stadium, Despatch": [
+null,
+null,
+"not found",
+""
+],
+"Wageningen": [
+51.967,
+5.667,
+"ground",
+""
+],
+"Waikato Stadium, Hamilton": [
+-37.781,
+175.268,
+"ground",
+"Waikato Stadium"
+],
+"Waikato Stadium, Hamilton (New Zealand)": [
+-37.781,
+175.268,
+"ground",
+"Waikato Stadium"
+],
+"Waikato Stadium, Hamilton, New Zealand": [
+-37.781,
+175.268,
+"ground",
+"Waikato Stadium"
+],
+"Waitakere Stadium, Auckland": [
+-36.849,
+174.765,
+"town",
+""
+],
+"Waitemata Park, Auckland": [
+-36.849,
+174.765,
+"town",
+""
+],
+"Waitemata Park, Waitakere City": [
+-36.85,
+174.55,
+"town",
+""
+],
+"WakeMed Soccer Park, Cary, North Carolina": [
+35.786,
+-78.755,
+"ground",
+"WakeMed Soccer Park"
+],
+"Wallis Annenberg Stadium, Los Angeles": [
+34.072,
+-118.445,
+"ground",
+"Wallis Annenberg Stadium"
+],
+"Wanderers Grounds, Halifax": [
+44.644,
+-63.584,
+"ground",
+"Wanderers Grounds"
+],
+"Wanderers Grounds, Halifax, Nova Scotia": [
+44.644,
+-63.584,
+"ground",
+"Wanderers Grounds"
+],
+"Wanderers, Ajax": [
+43.858,
+-79.036,
+"manual",
+""
+],
+"Warsaw": [
+null,
+null,
+"not found",
+""
+],
+"Waterloo": [
+53.495,
+-3.047,
+"manual",
+"Waterloo F.C."
+],
+"Waterloo, England": [
+null,
+null,
+"not found",
+""
+],
+"Welford Road Stadium, Leicester": [
+52.624,
+-1.133,
+"ground",
+"Welford Road Stadium"
+],
+"Welford Road Stadium, Leicester (England)": [
+52.624,
+-1.133,
+"ground",
+"Welford Road Stadium"
+],
+"Welford Road, Leicester": [
+52.624,
+-1.133,
+"ground",
+"Welford Road Stadium"
+],
+"Wellington Regional Stadium, Wellington": [
+-41.273,
+174.786,
+"ground",
+"Wellington Regional Stadium"
+],
+"Wellington Regional Stadium, Wellington (New Zealand)": [
+-41.273,
+174.786,
+"ground",
+"Wellington Regional Stadium"
+],
+"Wellington Regional Stadium, Wellington, New Zealand": [
+-41.273,
+174.786,
+"ground",
+"Wellington Regional Stadium"
+],
+"Wembley Stadium, London": [
+51.556,
+-0.279,
+"ground",
+"Wembley Stadium"
+],
+"Wembley Stadium, London (England)": [
+51.556,
+-0.279,
+"ground",
+"Wembley Stadium"
+],
+"Wembley Stadium, London, England": [
+51.556,
+-0.279,
+"ground",
+"Wembley Stadium"
+],
+"West of Scotland F.C., Glasgow": [
+55.935,
+-4.314,
+"ground",
+""
+],
+"West of Scotland RFC": [
+55.935,
+-4.314,
+"ground",
+""
+],
+"Western Sydney Stadium, Parramatta": [
+-33.808,
+151.0,
+"ground",
+"Western Sydney Stadium"
+],
+"Western Sydney Stadium, Sydney": [
+-33.808,
+151.0,
+"ground",
+"Western Sydney Stadium"
+],
+"Western Sydney Stadium, Sydney (Australia)": [
+-33.808,
+151.0,
+"ground",
+"Western Sydney Stadium"
+],
+"Westhills Stadium, Langford": [
+48.443,
+-123.524,
+"ground",
+"Starlight Stadium"
+],
+"Westhills Stadium, Langford, British Columbia": [
+48.443,
+-123.524,
+"ground",
+"Starlight Stadium"
+],
+"Westpac Stadium, Wellington": [
+-41.273,
+174.786,
+"ground",
+"Wellington Regional Stadium"
+],
+"WestpacTrust Stadium, Wellington": [
+-41.273,
+174.786,
+"ground",
+"Wellington Regional Stadium"
+],
+"Whakatāne, New Zealand": [
+-37.96,
+176.98,
+"ground",
+""
+],
+"Whalley Range, Manchester": [
+53.45,
+-2.253,
+"ground",
+""
+],
+"Wien": [
+null,
+null,
+"not found",
+""
+],
+"Wiener Sport-Club Platz, Wien": [
+null,
+null,
+"not found",
+""
+],
+"Wiener Sportclub, Vienna, Austria": [
+null,
+null,
+"not found",
+""
+],
+"Wilrijch Voetbal Vereniging, Antwerpen": [
+51.218,
+4.4,
+"town",
+""
+],
+"Windhoek": [
+-22.57,
+17.084,
+"ground",
+""
+],
+"Wingate Institute, Netanja": [
+null,
+null,
+"not found",
+""
+],
+"Wingate Institute, Netanya, Israel": [
+null,
+null,
+"not found",
+""
+],
+"Winnipeg": [
+49.896,
+-97.139,
+"ground",
+""
+],
+"Winterthur, Switzerland": [
+46.833,
+8.333,
+"town",
+""
+],
+"Wolfgang-Meyer-Sportanlage, Hamburg": [
+53.55,
+10,
+"town",
+""
+],
+"Wollongong Showground, Wollongong, New South Wales": [
+-34.428,
+150.903,
+"ground",
+"Wollongong Showground"
+],
+"Wolverhampton, England": [
+52.583,
+-2.133,
+"ground",
+""
+],
+"Worcester": [
+52.216,
+-2.163,
+"manual",
+"Sixways Stadium"
+],
+"Worcester, England": [
+null,
+null,
+"not found",
+""
+],
+"Wrexham": [
+53.047,
+-2.994,
+"ground",
+""
+],
+"Yacht y Gold Club, Asunción": [
+null,
+null,
+"not found",
+""
+],
+"Yacht y Golf Club, Asunción": [
+null,
+null,
+"not found",
+""
+],
+"Yanmar Stadium Nagai, Osaka": [
+34.614,
+135.518,
+"ground",
+"Nagai Stadium"
+],
+"Yarrow Stadium, New Plymouth": [
+-39.07,
+174.065,
+"ground",
+"Stadium Taranaki"
+],
+"Yarrow Stadium, New Plymouth, New Zealand": [
+-39.07,
+174.065,
+"ground",
+"Stadium Taranaki"
+],
+"Yeongwol Ground, Kangwon": [
+null,
+null,
+"not found",
+""
+],
+"Yerevan": [
+null,
+null,
+"not found",
+""
+],
+"Yio Chu Kang Stadium": [
+null,
+null,
+"not found",
+""
+],
+"Yio Chu Kang Stadium, Ang Mo Kio": [
+null,
+null,
+"not found",
+""
+],
+"Yio Chu Kang Stadium, Singapore": [
+null,
+null,
+"not found",
+""
+],
+"Yio Chu Kang Stadium, Singapur": [
+null,
+null,
+"not found",
+""
+],
+"York Community Stadium, York": [
+53.985,
+-1.053,
+"ground",
+"York Community Stadium"
+],
+"York Stadium, Toronto": [
+43.776,
+-79.512,
+"ground",
+"Alumni Field (York University)"
+],
+"York Stadium, Toronto, Ontario": [
+43.776,
+-79.512,
+"ground",
+"Alumni Field (York University)"
+],
+"Ystrad Mynach": [
+51.642,
+-3.24,
+"ground",
+""
+],
+"Yug Sport Stadium, Sochi": [
+43.565,
+39.753,
+"ground",
+"Slava Metreveli Central Stadium"
+],
+"Yurtec Stadium Sendai, Miyagi": [
+null,
+null,
+"not found",
+""
+],
+"Yurtec Stadium Sendai, Miyagi, Japan": [
+null,
+null,
+"not found",
+"Yurtec Stadium Sendai"
+],
+"Yurtec Stadium, Japan": [
+null,
+null,
+"not found",
+""
+],
+"Yurtec Stadium, Sendai, Japan": [
+38.268,
+140.869,
+"town",
+""
+],
+"Yves-du-Manoir, Colombes": [
+48.929,
+2.248,
+"search",
+"Stade Yves-du-Manoir"
+],
+"Zagorje": [
+46.1,
+16,
+"ground",
+""
+],
+"Zagreb": [
+45.813,
+15.977,
+"ground",
+""
+],
+"Zagreb, Croatia": [
+45.167,
+15.5,
+"town",
+""
+],
+"Zaprešić": [
+45.857,
+15.805,
+"ground",
+""
+],
+"Zemgale Olympic Center, Jelgava, Latvia": [
+56.661,
+23.756,
+"ground",
+"Zemgale Olympic Center"
+],
+"Zemgales Olimpiskais centrs, Jelgava": [
+56.648,
+23.714,
+"town",
+""
+],
+"Zenica": [
+44.204,
+17.908,
+"ground",
+""
+],
+"Zenica, Bosnia": [
+44.204,
+17.908,
+"ground",
+""
+],
+"Zenica, Bosnia and Herzegovina": [
+44.204,
+17.908,
+"ground",
+""
+],
+"Zentralstadion, Almaty": [
+43.233,
+76.95,
+"town",
+""
+],
+"Zentralstadion, Kaunas": [
+null,
+null,
+"not found",
+""
+],
+"Zentralstadion, Klaipėda": [
+55.712,
+21.135,
+"town",
+""
+],
+"Zentralstadion, Krasnojarsk": [
+56.009,
+92.872,
+"town",
+""
+],
+"Zentralstadion, Sotschi": [
+null,
+null,
+"not found",
+""
+],
+"Zerão, Macapá": [
+null,
+null,
+"not found",
+""
+],
+"Zlín": [
+null,
+null,
+"not found",
+""
+],
+"Zoetermeer": [
+52.067,
+4.5,
+"ground",
+""
+],
+"k. A.": [
+null,
+null,
+"not found",
+""
+],
+"| Enköping": [
+null,
+null,
+"not found",
+""
+],
+"| Helsingborg": [
+null,
+null,
+"not found",
+""
+],
+"Årstad": [
+null,
+null,
+"not found",
+""
+],
+"Évreux, France": [
+49.02,
+1.15,
+"ground",
+""
+],
+"Čunovo, Bratislava": [
+null,
+null,
+"not found",
+""
+],
+"Łódź": [
+null,
+null,
+"not found",
+""
+],
+"Ōita Stadium, Ōita (Japan)": [
+33.201,
+131.657,
+"ground",
+"Crasus Dome Oita"
+],
+"Ōita Stadium, Ōita, Japan": [
+33.201,
+131.657,
+"ground",
+"Crasus Dome Oita"
+],
+"Říčany": [
+null,
+null,
+"not found",
+""
+],
+"Šiauliai": [
+55.933,
+23.317,
+"ground",
+""
+],
+"Šiauliai, Lithuania": [
+55.933,
+23.317,
+"ground",
+""
+],
+"Šiaulių miesto savivaldybės stadionas, Šiauliai": [
+55.933,
+23.317,
+"town",
+""
+],
+"Športni Park Šiška, Ljubljana": [
+46.051,
+14.506,
+"town",
+""
+],
+"Šumperk": [
+null,
+null,
+"not found",
+""
+],
+"Żyrardów": [
+null,
+null,
+"not found",
+""
+],
+"ʻAtele Ground, Nukuʻalofa": [
+-21.133,
+-175.2,
+"town",
+""
+],
+"’s-Hertogenbosch": [
+51.683,
+5.3,
+"ground",
+""
+]
+}

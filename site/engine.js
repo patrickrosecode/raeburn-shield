@@ -7,10 +7,10 @@
 
   // Data rows -> objects, oldest first
   function unpack(D) {
-    return D.matches.map(function (r) {
+    return D.matches.map(function (r, i) {
       return {
         id: r[1] + '-' + r[0] + '-' + r[2] + '-' + r[3], date: r[0], g: r[1], home: r[2], away: r[3], hs: r[4], as: r[5],
-        win: r[6] === 'H' ? r[2] : r[6] === 'A' ? r[3] : 'D', venue: D.venues[r[7]] || '', comp: D.comps[r[8]] || ''
+        win: r[6] === 'H' ? r[2] : r[6] === 'A' ? r[3] : 'D', venue: D.venues[r[7]] || '', comp: D.comps[r[8]] || '', v: r[7], src: D.src ? D.src[i] : null
       };
     });
   }
@@ -69,6 +69,16 @@
     });
     return best;
   }
+  // Coming fixtures that are, or could become, shield matches: 'sure' (the holder's next match), 'if' (the holder's later
+  // matches, if they still hold it), or 'could' (a side that could have won it by then is playing)
+  function upcoming(holder, fixtures) {
+    var best = routes(holder, fixtures), first = true;
+    function can(t, d) { var r = best[t]; return !!r && (!r.length || r[r.length - 1].f.date < d); }
+    return fixtures.slice().sort(byDate).map(function (f) {
+      var mine = f.home === holder || f.away === holder, kind = mine ? (first ? 'sure' : 'if') : can(f.home, f.date) || can(f.away, f.date) ? 'could' : null;
+      if (mine) first = false; return kind ? { f: f, kind: kind } : null;
+    }).filter(Boolean);
+  }
   // Games the in-between holders must not lose for a route to stay alive
   function mustHold(route, holder, fixtures) {
     var out = [], cur = holder, since = '';
@@ -81,21 +91,45 @@
     return out;
   }
 
-  // Change one result and compare: when, if ever, do the two histories meet again?
-  function whatIf(matches, start, real, flips) {
-    var alt = run(matches, start, flips), first = null;
-    var dates = {}, all = [];
-    real.reigns.concat(alt.reigns).forEach(function (r) { if (!dates[r.from]) { dates[r.from] = 1; all.push(r.from); } });
+  // When do two histories part, and when (if ever) do they meet again? Once two timelines share a holder they stay together.
+  function compare(a, b) {
+    var dates = {}, all = [], i, differs = [], first = null, rejoin = null;
+    a.reigns.concat(b.reigns).forEach(function (r) { if (!dates[r.from]) { dates[r.from] = 1; all.push(r.from); } });
     all.sort();
-    var i, differs = [], ai, bi;
     for (i = 0; i < all.length; i++) {
-      ai = at(real, all[i]); bi = at(alt, all[i]);
-      differs.push(!ai || !bi || ai.team !== bi.team);
+      var x = at(a, all[i]), y = at(b, all[i]);
+      differs.push(!x || !y || x.team !== y.team);
       if (differs[i] && first === null) first = i;
     }
-    var rejoin = null;
     if (first !== null && !differs[differs.length - 1]) { for (i = differs.length - 1; i >= 0 && !differs[i]; i--) rejoin = all[i]; }
-    return { alt: alt, from: first === null ? null : all[first], rejoin: rejoin, same: first === null };
+    return { from: first === null ? null : all[first], rejoin: rejoin, same: first === null };
+  }
+
+  // Change one result and compare with real life
+  function whatIf(matches, start, real, flips) {
+    var alt = run(matches, start, flips), c = compare(real, alt);
+    return { alt: alt, from: c.from, rejoin: c.rejoin, same: c.same };
+  }
+
+  /* A chain of changed results, each made inside the timeline before it: [{id, win}, ...].
+     Lane 0 is real life. Lane k keeps every change before it, adds change k, and is compared with lane k-1.
+     A change has to be a shield match in that timeline, after the timeline split off and before it rejoined.
+     The chain stops at the first change that doesn't fit, or that changes nothing (only the first such is kept, to say so). */
+  function tree(matches, start, real, chain) {
+    var lanes = [{ h: real, flips: {}, parent: -1 }], used = {};
+    for (var k = 0; k < chain.length; k++) {
+      var c = chain[k], p = lanes[k], st = null, i, f;
+      for (i = 0; i < p.h.steps.length; i++) if (p.h.steps[i].m.id === c.id) { st = p.h.steps[i]; break; }
+      if (!st || !st.before || used[c.id] || (c.win !== 'D' && c.win !== st.m.home && c.win !== st.m.away) || c.win === st.win) break;
+      if (k && (st.m.date <= p.change.date || (p.rejoin && st.m.date >= p.rejoin))) break;
+      var flips = {}; for (f in p.flips) flips[f] = p.flips[f]; flips[c.id] = c.win;
+      var h = run(matches, start, flips), cmp = compare(p.h, h);
+      if (cmp.same && k) break;
+      used[c.id] = 1;
+      lanes.push({ h: h, flips: flips, parent: k, change: { id: c.id, win: c.win, date: st.m.date }, step: st, from: cmp.from, rejoin: cmp.rejoin, same: cmp.same });
+      if (cmp.same) break;
+    }
+    return lanes;
   }
 
   /* For every shield match: if the other side had won, when would history have rejoined the real one?
@@ -128,6 +162,6 @@
     return out;
   }
 
-  root.Shield = { ripples: ripples, days: days, unpack: unpack, byDate: byDate, run: run, at: at, length: length, routes: routes, mustHold: mustHold, whatIf: whatIf };
+  root.Shield = { upcoming: upcoming, compare: compare, tree: tree, ripples: ripples, days: days, unpack: unpack, byDate: byDate, run: run, at: at, length: length, routes: routes, mustHold: mustHold, whatIf: whatIf };
   if (typeof module !== 'undefined') module.exports = root.Shield;
 })(typeof window !== 'undefined' ? window : globalThis);

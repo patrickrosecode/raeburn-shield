@@ -1,0 +1,85 @@
+// Drives the second round of features in headless Chrome: every new page, the Features switches, the quiz, cards, the Shield Machine, the finder and the map.
+const { spawn } = require('child_process'), fs = require('fs'), path = require('path');
+const out = process.argv[2], only = process.argv[3], url = process.env.SITE_URL || 'file://' + encodeURI(path.resolve(__dirname, '../site/index.html'));  // SITE_URL tests the live site
+const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + path.join(out, '../chrome'), '--no-first-run', '--hide-scrollbars', '--allow-file-access-from-files', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+const ws = new Promise((ok, no) => { let b = ''; chrome.stderr.on('data', d => { b += d; const m = b.match(/ws:\/\/\S+/); if (m) ok(m[0]); }); chrome.on('exit', () => no(new Error('chrome exited ' + b.slice(0, 300)))); });
+const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.exit(2); }, 280000);
+(async () => {
+  const sock = new WebSocket(await ws); await new Promise(r => sock.onopen = r);
+  let n = 0, sid; const wait = {}, errors = [];
+  sock.onmessage = e => { const m = JSON.parse(e.data); if (m.id && wait[m.id]) { wait[m.id](m.error ? Promise.reject(new Error(JSON.stringify(m.error))) : m.result); delete wait[m.id]; } if (m.method === 'Runtime.exceptionThrown') errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text); if (m.method === 'Log.entryAdded' && m.params.entry.level === 'error') errors.push(m.params.entry.text); };
+  const send = (method, params = {}) => new Promise(r => { wait[++n] = r; sock.send(JSON.stringify({ id: n, method, params, sessionId: sid })); });
+  const { targetId } = await send('Target.createTarget', { url: 'about:blank' }); sid = (await send('Target.attachToTarget', { targetId, flatten: true })).sessionId;
+  for (const d of ['Page', 'Runtime', 'Log']) await send(d + '.enable');
+  const js = async x => { const r = await send('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
+  const until = async (x, t = 4000) => { const a = Date.now(); while (Date.now() - a < t) { if (await js(x)) return true; } return false; };
+  let bad = 0; const ok = (c, t) => { console.log((c ? 'ok   ' : 'FAIL ') + t); if (!c) bad++; };
+  const size = (w, h) => send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 700 });
+  const go = async h => { await js(`new Promise(r=>{const f=()=>requestAnimationFrame(()=>requestAnimationFrame(r)); if(location.hash===${JSON.stringify(h)}) f(); else { addEventListener('hashchange',f,{once:true}); location.hash=${JSON.stringify(h)}; }})`); };
+  const shot = async (name, h = 1200) => { if (only !== 'shots') return; const m = await send('Page.getLayoutMetrics'), w = m.cssLayoutViewport.clientWidth; const r = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: 0, y: 0, width: w, height: Math.min(h, Math.ceil(m.cssContentSize.height)), scale: 1 } }); fs.writeFileSync(path.join(out, name + '.png'), Buffer.from(r.data, 'base64')); };
+  const contrast = require('./contrast.js');
+  fs.mkdirSync(out, { recursive: true });
+  await size(1280, 860); await send('Page.navigate', { url: url + '#/m' }); await until("document.querySelector('#who')", 8000);
+  await js("localStorage.removeItem('shield-features'); Object.keys(localStorage).filter(k=>k.startsWith('shield-quiz')).forEach(k=>localStorage.removeItem(k))");
+  // every new page, on a laptop and a phone: a heading, nothing wider than the screen, no broken text, easy to read
+  const pages = ['more', 'records', 'table', 'table/rate', 'challengers', 'streaks', 'streaks/winless', 'decades', 'handovers', 'handovers/NZL/RSA', 'both', 'day/03-17', 'day/02-29', 'map', 'map/1905-12-16', 'quiz', 'quiz/practice', 'machine', 'chances', 'best', 'finder', 'compare', 'calendar', 'alerts', 'embed', 'features', 'ground/0', 'nation/NZL', 'h2h/ENG/SCO'];
+  for (const [w, h, n] of [[1280, 860, 'laptop'], [390, 844, 'phone']]) {
+    await size(w, h);
+    for (const g of ['m', 'w']) for (const p of pages) {
+      if (g === 'w' && /NZL\/RSA|ENG\/SCO|ground\/0|1905|02-29/.test(p)) continue;
+      await go('#/' + g + '/' + p);
+      const r = await js("({h:(document.querySelector('#app h1')||{textContent:''}).textContent.slice(0,50),over:document.documentElement.scrollWidth-innerWidth,bad:/undefined|NaN|\\[object|Infinity/.test(document.querySelector('#app').textContent)})"), c = await js(contrast);
+      ok(r.h && r.over <= 0 && !r.bad && !Object.keys(c).length, n + ' ' + g + '/' + p + ': ' + r.h + (r.over > 0 ? ' OVERFLOWS ' + r.over : '') + (r.bad ? ' BAD TEXT' : '') + (Object.keys(c).length ? ' HARD TO READ ' + JSON.stringify(c) : ''));
+      if (g === 'm' && !/\//.test(p)) await shot(n + '-' + p, 1400);
+    }
+  }
+  await size(1280, 860);
+  // Wikipedia: players, matches, grounds and nations link to their articles
+  const wiki = async h => { await go(h); return js("[...document.querySelectorAll('#app a[href*=\"wikipedia.org/wiki/\"]')].map(a=>decodeURIComponent(a.href.split('/wiki/')[1]))"); };
+  let w = await wiki('#/m/match/m-2019-11-02-ENG-RSA'); const grounds = await js("!!(ShieldApp.D.vwiki||[]).filter(Boolean).length"); ok(w.some(t => /World_Cup_final/i.test(t)) && (!grounds || w.some(t => /Yokohama/.test(t))), 'a match links to its report' + (grounds ? ' and its ground' : '') + ': ' + w.join(', '));
+  w = await wiki('#/m/player/0'); ok(w.length >= 1, 'a player links to their article: ' + w.join(', '));
+  w = await wiki('#/m/nation/IRE'); ok(w.some(t => t === 'Ireland_national_rugby_union_team'), 'a nation links to its team article');
+  w = await wiki('#/w/nation/ENG'); ok(w.some(t => /women/.test(t)), 'a women\'s nation links to the women\'s team: ' + w.join(', '));
+  if (grounds) { w = await wiki('#/m/ground/0'); ok(w.some(t => /Raeburn_Place/.test(t)), 'the first ground links to Raeburn Place: ' + w.join(', ')); }
+  // switching features off and on
+  await go('#/m/features'); const nf = await js("document.querySelectorAll('#app input[data-f]').length"); ok(nf >= 25, nf + ' features can be switched');
+  await js("(()=>{const b=document.querySelector('input[data-f=\"map\"]');b.checked=false;b.dispatchEvent(new Event('change'))})()");
+  ok(!await js("[...document.querySelectorAll('nav.main a')].some(a=>a.textContent==='Map')"), 'switching the map off takes it out of the menu');
+  await go('#/m/map'); ok(await js("!!document.querySelector('#who')"), 'and its address goes to the home page');
+  await go('#/m/more'); ok(!await js("[...document.querySelectorAll('.tiles b')].some(b=>/^Map/.test(b.textContent))"), 'and to the More page');
+  await go('#/m/features'); await js("document.querySelector('#fall').click()"); ok(await js("[...document.querySelectorAll('nav.main a')].some(a=>a.textContent==='Map')"), '"Show everything" brings it back');
+  await go('#/m/records'); await js("(()=>{location.hash='#/m/features'})()"); await until("document.querySelector('input[data-f=\"csv\"]')"); await js("(()=>{const b=document.querySelector('input[data-f=\"csv\"]');b.checked=false;b.dispatchEvent(new Event('change'))})()"); await go('#/m/records'); await new Promise(r => setTimeout(r, 200));
+  ok(!await js("document.querySelectorAll('button.csv').length"), 'spreadsheet buttons go when switched off'); await js("ShieldApp.tryFeature('csv', true); localStorage.removeItem('shield-features')"); await go('#/m'); await go('#/m/records'); await new Promise(r => setTimeout(r, 200));
+  ok(await js("document.querySelectorAll('button.csv').length===document.querySelectorAll('#app table').length"), 'and every table gets one when on');
+  // the daily quiz: the same five questions all day, answers are marked, the score is kept
+  await go('#/m/quiz'); const q1 = await js("document.querySelector('h1.q').textContent"); await go('#/m'); await go('#/m/quiz'); ok(await js("document.querySelector('h1.q').textContent") === q1, 'the same first question on a second visit: ' + q1);
+  ok(await js("(()=>{const a=ShieldApp.quiz.round('2026-12-21','2026-12-21'),b=ShieldApp.quiz.round('2026-12-21','2026-12-21'),c=ShieldApp.quiz.round('2026-12-22','2026-12-22');return JSON.stringify(a)===JSON.stringify(b)&&JSON.stringify(a)!==JSON.stringify(c)&&a.length===5&&a.every(q=>q.o.length>=3&&q.a>=0&&q.a<q.o.length&&new Set(q.o).size===q.o.length)})()"), 'each day has its own five questions, every one with distinct options and one right answer');
+  ok(await js("(()=>{const k={};for(let d=1;d<=28;d++){const r=ShieldApp.quiz.round('2027-02-'+String(d).padStart(2,'0'),'x'+d);r.forEach(q=>k[q.kind]=(k[q.kind]||0)+1)}return Object.keys(k).length>=6})()"), 'a month of quizzes uses every kind of question');
+  for (let i = 0; i < 5; i++) { await js("document.querySelector('.opt').click()"); ok(await js("document.querySelectorAll('.opt.right').length===1&&[...document.querySelectorAll('.opt')].every(b=>b.disabled)"), 'question ' + (i + 1) + ' shows the right answer and locks'); await js("(document.querySelector('#qnext')||document.querySelector('.quiz .btn')).click()"); }
+  ok(await js("/out of 5/.test(document.querySelector('h1').textContent)"), 'the results: ' + await js("document.querySelector('h1').textContent")); await shot('quiz-done', 1400);
+  await go('#/m'); await go('#/m/quiz'); ok(await js("/out of 5/.test(document.querySelector('h1').textContent)"), 'coming back shows the score, not the questions again');
+  // shareable cards
+  await go('#/m'); await js("[...document.querySelectorAll('.cardbtn')][0].click()"); ok(await until("document.querySelector('#cardbox:not([hidden]) img')&&document.querySelector('#cardbox img').naturalWidth===1080", 6000), 'the home card opens as a 1080 by 1080 picture'); await shot('card', 1100);
+  await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}))"); ok(await js("document.querySelector('#cardbox').hidden"), 'Escape closes it');
+  for (const h of ['#/m/match/m-1905-12-16-WAL-NZL', '#/m/player/0', '#/m/date/1958-09-20', '#/m/date/1980-01-01']) { await go(h); await new Promise(r => setTimeout(r, 300)); await js("[...document.querySelectorAll('.cardbtn')][0].click()"); ok(await until("document.querySelector('#cardbox:not([hidden]) img')&&document.querySelector('#cardbox img').naturalWidth===1080", 6000), 'card for ' + h.split('/').slice(2).join('/')); await shot('card-' + h.split('/').pop(), 1100); await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}))"); }
+  // the Shield Machine: picking the other side moves the shield
+  await go('#/m/machine'); const before = await js("document.querySelector('#mout').textContent");
+  await js("(()=>{const row=document.querySelector('tr.atstake'),b=[...row.querySelectorAll('.pick')].filter(x=>!x.classList.contains('fav')&&!/Draw/.test(x.textContent));b[0].click()})()");
+  const after = await js("document.querySelector('#mout').textContent"); ok(before !== after && /England/.test(after) && await js("document.querySelectorAll('.pick.on').length===1"), 'the Shield Machine: picking England in the first shield match changes the path: ' + after.slice(0, 160));
+  // finder, compare, chances
+  await go('#/m/finder'); const all = await js("parseInt(document.querySelector('#fcount').textContent.replace(/,/g,''))");
+  await js("(()=>{const s=document.querySelector('#fa');s.value='IRE';s.dispatchEvent(new Event('change',{bubbles:true}))})()"); const ire = await js("parseInt(document.querySelector('#fcount').textContent.replace(/,/g,''))");
+  await js("(()=>{const s=document.querySelector('#fu');s.checked=true;s.dispatchEvent(new Event('change',{bubbles:true}))})()"); const up = await js("parseInt(document.querySelector('#fcount').textContent.replace(/,/g,''))");
+  ok(all > 8000 && ire > 600 && ire < all && up > 5 && up < ire, 'finder: ' + all + ' Tests, ' + ire + ' with Ireland, ' + up + ' Irish upsets');
+  await go('#/m/compare/' + await js("String(ShieldApp.D.players.findIndex(p=>p[0]==='Dan Carter'))") + '/' + await js("String(ShieldApp.D.players.findIndex(p=>p[0]==='Jonny Wilkinson'))")); ok(await js("/Dan Carter/.test(document.title)&&/Wilkinson/.test(document.title)&&document.querySelectorAll('table.cmp-table tr').length>5"), 'compare: ' + await js("document.title"));
+  await go('#/m/chances'); ok(await js("(()=>{const v=[...document.querySelectorAll('.bars b')].map(b=>parseFloat(b.textContent)||0);const s=v.reduce((a,b)=>a+b,0);return s>95&&s<105})()"), 'the chances add up to about 100%');
+  // the map
+  const placed = await js("(ShieldApp.D.where||[]).filter(Boolean).length");
+  if (placed) {
+    await go('#/m/map'); ok(await js("document.querySelectorAll('#mdots circle').length>100"), 'the map shows ' + await js("document.querySelectorAll('#mdots circle').length") + ' grounds');
+    const at = await js("+document.querySelector('#mrange').value"); await js("document.querySelector('#mplay').click()"); await new Promise(r => setTimeout(r, 1500)); await js("document.querySelector('#mplay').click()");
+    ok(await js("+document.querySelector('#mrange').value") !== at, 'Play moves the shield on the map');
+    await go('#/m/map/1905-12-16'); ok(await js("document.documentElement.dataset.era==='s'&&/Wales/.test(document.querySelector('#mcap').textContent)"), 'the map opens on a date, dressed for its time'); await shot('map-1905', 1200);
+  } else console.log('skip the map: no grounds placed yet');
+  ok(!errors.length, 'no console errors ' + errors.slice(0, 5).join(' | ')); clearTimeout(kill); chrome.kill(); process.exit(bad ? 1 : 0);
+})().catch(e => { console.log('ERROR', e.message); chrome.kill(); process.exit(1); });

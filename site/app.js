@@ -95,7 +95,7 @@
   }
   function row(m, g) {
     var h = m.win === m.home, a = m.win === m.away;
-    return '<tr><td class="date">' + date(m.date, 'short') + '</td><td><a href="#/' + g + '/match/' + m.id + '">' + (h ? '<b>' : '') + esc(nm(m.home)) + (h ? '</b>' : '') + ' v ' + (a ? '<b>' : '') + esc(nm(m.away)) + (a ? '</b>' : '') + '</a></td><td class="score">' + scoreOf(m) + '</td><td>' + outcome(STEP[g][m.id], g) + '</td><td class="place soft">' + esc(m.comp) + (m.venue ? ', ' + esc(m.venue) : '') + '</td></tr>';
+    return '<tr><td class="date">' + date(m.date, 'short') + '</td><td><a href="#/' + g + '/match/' + m.id + '">' + (h ? '<b>' : '') + esc(nm(m.home)) + (h ? '</b>' : '') + ' v ' + (a ? '<b>' : '') + esc(nm(m.away)) + (a ? '</b>' : '') + '</a></td><td class="score">' + scoreOf(m) + '</td><td>' + outcome(STEP[g][m.id], g) + '</td><td class="place soft">' + esc(m.comp) + (m.venue ? ', ' + (on('grounds') && m.v != null && pages.ground ? '<a href="#/' + g + '/ground/' + m.v + '">' + esc(m.venue) + '</a>' : esc(m.venue)) : '') + '</td></tr>';
   }
   function table(list, g, box, cap) { // newest first, in pages
     cap = cap || 25;
@@ -178,11 +178,19 @@
       flood.getAnimations().forEach(function (x) { x.cancel(); }); flood.style.background = k[0]; flood.style.opacity = 1;
       var an = flood.animate([{ clipPath: 'circle(' + b.width * .4 + 'px at ' + at + ')' }, { clipPath: 'circle(' + Math.hypot(h.width, h.height) + 'px at ' + at + ')' }], { duration: 340, easing: 'ease-out' }); an.onfinish = function () { if (worn === c) commit(); };
     }
+    // one name size for the whole of a look, fitted to the longest name that held the shield in it, so the name doesn't grow and shrink as the holder changes
+    var fits = {};
+    function fitFor(d) {
+      var e = look(d), key = e + period; if (fits[key]) return fits[key];
+      var lo = '0000', hi = '9999', n = 1, len = 1;
+      if (period) LOOK.list.forEach(function (l, i) { if (l[1] === e) { hi = l[0]; lo = i ? LOOK.list[i - 1][0] : '0000'; } });
+      hist.reigns.forEach(function (r) { if (r.from < hi && (r.to || '9999') >= lo) { var t = nm(r.team); len = Math.max(len, t.length); t.split(' ').forEach(function (w) { n = Math.max(n, w.length); }); } });
+      return (fits[key] = { n: n, len: len });
+    }
     function stepAt(d) { var lo = 0, hi = steps.length - 1, hit = 0; while (lo <= hi) { var mid = (lo + hi) >> 1; if (steps[mid].m.date <= d) { hit = mid; lo = mid + 1; } else hi = mid - 1; } return steps[hit]; }
     function paint(d, settled) {
       var r = S.at(hist, d), c = r.team, today = d === last; wear(c, d);
-      el('when').innerHTML = '<span class="pg">P' + (100 + r.n) + '</span> <span class="no"><i>No. </i>' + r.n + '</span> ' + (!today ? '' : last === local() ? 'Today, ' : 'After the result you added, ') + date(d, 'full'); el('who').textContent = nm(c); el('who').style.setProperty('--n', Math.max.apply(null, nm(c).split(' ').map(function (w) { return w.length; })));
-      el('who').style.setProperty('--len', nm(c).length);
+      el('when').innerHTML = '<span class="pg">P' + (100 + r.n) + '</span> <span class="no"><i>No. </i>' + r.n + '</span> ' + (!today ? '' : last === local() ? 'Today, ' : 'After the result you added, ') + date(d, 'full'); el('who').textContent = nm(c); var f = fitFor(d); el('who').style.setProperty('--n', f.n); el('who').style.setProperty('--len', f.len);
       el('how').innerHTML = (today ? 'hold' : 'held') + ' the ' + SHIELDS[g].name + '. ' + story(r, g);
       var left = hist.reigns.length - r.n, seen = {}; hist.reigns.slice(r.n - 1).forEach(function (z) { seen[z.team] = 1; });
       el('since').textContent = 'Day ' + num(S.days(r.from, d) + 1) + ' of reign ' + r.n + '. ' + (today ? '' : left ? 'Since then it has changed hands ' + plural(left, 'time') + ' and ' + plural(Object.keys(seen).length, 'nation has', 'nations have') + ' held it.' : 'They still hold it.');
@@ -376,33 +384,161 @@
   };
 
   // ---------- what if
-  var RIP = {};
+  // A what-if is a chain of changed results. The first is made in real life, each later one inside the branch before it.
+  var RIP = {}, OPEN = {}, LANE = ['Real life', 'Branch A', 'Branch B', 'Branch C'], TAG = ['Real', 'A', 'B', 'C'];
+  function wlink(g, chain) { return '#/' + g + '/whatif' + chain.map(function (c) { return '/' + c.id + '/' + c.win; }).join(''); }
+  function beatText(m, w) { return esc(nm(w)) + ' beat ' + esc(nm(sideName(m, w))) + (m.hs == null ? '' : ' ' + (w === m.home ? m.hs + '–' + m.as : m.as + '–' + m.hs)); }
+  function changeText(m, w) { return w === 'D' ? esc(nm(m.home)) + ' and ' + esc(nm(m.away)) + ' draw' : esc(nm(w)) + ' beat ' + esc(nm(sideName(m, w))); }
+
+  /* The timelines drawn like a transit map: one line per timeline, coloured by whoever holds the shield,
+     a stop at each change of holder, branches splitting off at a changed result and joining again when the holders meet. */
+  function timelines(g, lanes, chain, n) {
+    var box = el('tree'), L = lanes.length, first = lanes[1].change.date, key = wlink(g, chain);
+    var end = lanes.slice(1).reduce(function (a, l) { var e = l.rejoin || n; return e > a ? e : a; }, first);
+    var live = lanes.filter(function (l, k) { return k && !l.rejoin; }).length > 0;
+    function into(k, d) { var t = lanes[k].parent; while (t && lanes[t].rejoin && lanes[t].rejoin <= d) t = lanes[t].parent; return t; }
+    var ev = [];
+    lanes.forEach(function (l, k) {
+      var lo = k ? l.change.date : first, hi = k ? l.rejoin || n : end, rs = l.h.reigns;
+      rs.forEach(function (r, j) {
+        if (r.from < lo || r.from > hi || (k && r.won && r.won.id === l.change.id)) return;
+        ev.push({ d: r.from, k: k, kind: 'took', r: r, team: r.team, prev: j ? rs[j - 1].team : null });
+      });
+      if (!k) return;
+      var st = l.step, c = l.change, after = c.win === 'D' ? st.before : c.win;
+      ev.push({ d: c.date, k: k, kind: 'flip', m: st.m, win: c.win, team: after, prev: st.before, from: l.parent });
+      if (st.after === st.before) ev.push({ d: c.date, k: l.parent, kind: 'kept', m: st.m, win: st.win, team: st.before });
+      if (l.rejoin) {
+        var t = into(k, l.rejoin), mine = ev.filter(function (e) { return e.k === k && e.d === l.rejoin; })[0];
+        if (mine) mine.join = t; else ev.push({ d: l.rejoin, k: k, kind: 'join', team: S.at(l.h, l.rejoin).team, join: t });
+      }
+    });
+    var by = {}; ev.forEach(function (e) { (by[e.d] = by[e.d] || []).push(e); });
+    var rows = Object.keys(by).sort().map(function (d) { return { d: d, ev: by[d].sort(function (a, b) { return a.k - b.k; }) }; });
+    // long stretches fold away, keeping the start, the end, and every split and join
+    var keep = rows.map(function (r, i) { return i < 4 || i >= rows.length - 3 || r.ev.some(function (e) { return e.kind === 'flip' || e.kind === 'kept' || e.join !== undefined; }); });
+    keep = keep.map(function (x, i) { return x || keep[i - 1] && rows[i - 1].ev.some(function (e) { return e.kind === 'flip' || e.join !== undefined; }) || keep[i + 1] && rows[i + 1] && rows[i + 1].ev.some(function (e) { return e.kind === 'flip' || e.join !== undefined; }); });
+    var shown = [];
+    for (var i = 0; i < rows.length;) {
+      var j = i; while (j < rows.length && !keep[j]) j++;
+      var id = key + '|' + (rows[i] && rows[i].d);
+      if (j - i >= 4 && !OPEN[id]) { shown.push({ gap: rows.slice(i, j), id: id }); i = j; continue; }
+      if (j > i) { rows.slice(i, j).forEach(function (r) { shown.push(r); }); i = j; continue; }
+      shown.push(rows[i]); i++;
+    }
+    function line(e, ri) {
+      var tag = '<span class="tr-tag" title="' + LANE[e.k] + '">' + TAG[e.k] + '</span>', txt = '', m = e.r ? e.r.won : e.m;
+      if (e.kind === 'flip') txt = '<strong class="tr-flip">Changed:</strong> ' + changeText(m, e.win) + (e.team === e.prev ? ', so ' + esc(nm(e.team)) + ' keep the shield' : ' and take the shield');
+      else if (e.kind === 'kept') txt = '<a href="#/' + g + '/match/' + m.id + '">' + (e.win === 'D' ? esc(nm(m.home)) + ' and ' + esc(nm(m.away)) + ' drew ' + scoreOf(m) : beatText(m, e.win)) + '</a>' + ', so ' + esc(nm(e.team)) + ' keep it';
+      else if (e.kind === 'join') txt = esc(nm(e.team)) + ' hold it in both';
+      else if (!m) txt = esc(nm(e.team)) + ' inherit it from ' + esc(nm(e.prev));
+      else {
+        txt = '<a href="#/' + g + '/match/' + m.id + '">' + beatText(m, e.team) + '</a>';
+        if (e.k && e.k < 3 && e.prev && e.join === undefined) txt += ' <a class="tr-go" href="' + wlink(g, chain.slice(0, e.k).concat([{ id: m.id, win: e.prev }])) + '"' + (e.k < L - 1 ? ' title="Replaces branch ' + TAG[e.k + 1] + '"' : '') + '>What if ' + esc(nm(e.prev)) + ' had held on?</a>';
+      }
+      if (e.join !== undefined) txt += '. <span class="tr-joins">Back in step with ' + (e.join ? 'branch ' + TAG[e.join] : 'real life') + ' from here.</span>';
+      return '<p class="tr-ev" id="te-' + ri + '-' + e.k + '">' + tag + '<span>' + txt + '</span></p>';
+    }
+    var html = shown.map(function (r, ri) {
+      if (r.gap) {
+        var a = r.gap[0].d, b = r.gap[r.gap.length - 1].d, count = r.gap.reduce(function (s, x) { return s + x.ev.length; }, 0);
+        return '<li class="tr-row tr-gap" id="tr-' + ri + '"><span class="tr-date">' + (a.slice(0, 4) === b.slice(0, 4) ? a.slice(0, 4) : a.slice(0, 4) + ' to ' + b.slice(0, 4)) + '</span><div class="tr-evs"><button type="button" class="tr-more" data-open="' + esc(r.id) + '">Show ' + plural(count, 'more change') + ' of holder</button></div></li>';
+      }
+      return '<li class="tr-row" id="tr-' + ri + '"><span class="tr-date">' + date(r.d, 'short') + '</span><div class="tr-evs">' + r.ev.map(function (e) { return line(e, ri); }).join('') + '</div></li>';
+    }).join('');
+    if (!live) html += '<li class="tr-row tr-gap" id="tr-same"><span class="tr-date">' + end.slice(0, 4) + ' to now</span><div class="tr-evs"><p class="soft tr-note">Every timeline is the same from here on.</p></div></li>';
+    html += '<li class="tr-row tr-today"><span class="tr-date">Today</span><div class="tr-evs">' + lanes.map(function (l, k) { return k && l.rejoin ? '' : '<p class="tr-ev" id="te-T-' + k + '"><span class="tr-tag" title="' + LANE[k] + '">' + TAG[k] + '</span><span><b>' + esc(nm(l.h.holder)) + '</b> hold it</span></p>'; }).join('') + '</div></li>';
+    box.style.setProperty('--rail', (26 + (L - 1) * 24) + 'px');
+    box.innerHTML = '<svg class="rails" aria-hidden="true"></svg><ol>' + html + '</ol>';
+    box.onclick = function (e) { var b = e.target.closest('[data-open]'); if (b) { OPEN[b.getAttribute('data-open')] = 1; timelines(g, lanes, chain, n); } };
+
+    // where each line goes, row by row: [{at, id, team, stop, from, to}]
+    var path = lanes.map(function () { return []; }), hold = lanes.map(function (l, k) { return k ? null : lanes[1].step.before; });
+    path[0].push({ at: 'top', team: hold[0] });
+    shown.forEach(function (r, ri) {
+      if (r.gap) {
+        lanes.forEach(function (l, k) { // a line only turns dotted where it hides a change of holder
+          if (!path[k].length || path[k].done) return; var moved = false;
+          r.gap.forEach(function (x) { x.ev.forEach(function (e) { if (e.k === k) { hold[k] = e.team; moved = true; } }); });
+          if (moved) path[k].push({ at: 'gap0', id: 'tr-' + ri }, { at: 'gap1', id: 'tr-' + ri, team: hold[k] });
+        });
+        return;
+      }
+      r.ev.forEach(function (e) {
+        var p = path[e.k], to = { at: 'ev', id: 'te-' + ri + '-' + e.k, team: e.team, stop: e.kind };
+        if (e.kind === 'flip') p.push({ at: 'split', id: 'te-' + ri + '-' + e.from, from: e.from, team: e.team });
+        p.push(to); hold[e.k] = e.team;
+        if (e.join !== undefined) { p.push({ at: 'merge', to: e.join, team: e.team }); p.done = true; }
+      });
+    });
+    lanes.forEach(function (l, k) { if (path[k].done || !path[k].length) return; if (!live) { path[k].push({ at: 'gap0', id: 'tr-same' }, { at: 'gap1', id: 'tr-same', team: hold[k] }); } path[k].push({ at: 'ev', id: 'te-T-' + k, team: l.h.holder, stop: 'end' }); });
+
+    function draw() {
+      var svg = box.querySelector('.rails'); if (!svg || !box.isConnected) return;
+      var top = box.getBoundingClientRect().top, X = function (k) { return 13 + k * 24; };
+      function y(id, part) { var e = document.getElementById(id); if (!e) return 0; var r = e.getBoundingClientRect(); return part === 'top' ? r.top - top : part === 'bottom' ? r.bottom - top : r.top - top + Math.min(r.height / 2, 12); }
+      var runs = [], gaps = [], stops = [];
+      path.forEach(function (p, k) {
+        var at = null;
+        p.forEach(function (q) {
+          var x = X(k), yy, next;
+          if (q.at === 'top') { at = { x: x, y: 0, team: q.team }; return; }
+          if (q.at === 'split') { at = { x: X(q.from), y: y(q.id), team: q.team }; return; }
+          if (q.at === 'gap0') { yy = y(q.id, 'top') + 4; runs.push({ d: 'M' + at.x + ' ' + at.y + 'V' + yy, team: at.team }); at = { x: x, y: yy, team: null }; return; }
+          if (q.at === 'gap1') { yy = y(q.id, 'bottom') - 4; gaps.push('M' + x + ' ' + at.y + 'V' + yy); at = { x: x, y: yy, team: q.team }; return; }
+          next = q.at === 'merge' ? { x: X(q.to), y: at.y + 20, team: q.team } : { x: x, y: y(q.id), team: q.team };
+          var ym = (at.y + next.y) / 2;
+          runs.push({ d: at.x === next.x ? 'M' + at.x + ' ' + at.y + 'V' + next.y : 'M' + at.x + ' ' + at.y + 'C' + at.x + ' ' + ym + ',' + next.x + ' ' + ym + ',' + next.x + ' ' + next.y, team: at.team === null ? q.team : (q.at === 'ev' && at.x !== next.x ? q.team : at.team) });
+          if (q.at === 'ev') stops.push({ x: next.x, y: next.y, kind: q.stop, team: q.team });
+          at = next;
+        });
+      });
+      var h = box.offsetHeight;
+      svg.setAttribute('width', 14 + 24 * L); svg.setAttribute('height', h); svg.setAttribute('viewBox', '0 0 ' + (14 + 24 * L) + ' ' + h);
+      svg.innerHTML = runs.map(function (r) { return '<path class="case" d="' + r.d + '"/>'; }).join('') + runs.map(function (r) { return '<path class="run" stroke="' + kit(r.team)[0] + '" d="' + r.d + '"/>'; }).join('') + gaps.map(function (d) { return '<path class="gap" d="' + d + '"/>'; }).join('') +
+        stops.map(function (s) {
+          if (s.kind === 'flip') return '<path class="flip" d="M' + s.x + ' ' + (s.y - 8) + 'l8 8l-8 8l-8 -8z"/>';
+          if (s.kind === 'end') return '<circle class="end" cx="' + s.x + '" cy="' + s.y + '" r="8" fill="' + kit(s.team)[0] + '"/>';
+          return '<circle class="stop" cx="' + s.x + '" cy="' + s.y + '" r="' + (s.kind === 'kept' ? 4 : 5.5) + '"/>';
+        }).join('');
+    }
+    draw(); cur.redraw = draw; if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+  }
+
   pages.whatif = function (g, args) {
-    var m = args[0] && M[g].filter(function (x) { return x.id === args[0]; })[0], s = m && STEP[g][m.id], n = now(g), html = '';
+    var m = args[0] && M[g].filter(function (x) { return x.id === args[0]; })[0], s = m && STEP[g][m.id], n = now(g), html = '', lanes = null, chain = [];
     if (!RIP[g] || RIP[g].h !== H[g]) RIP[g] = { h: H[g], l: S.ripples(M[g], D.start[g], H[g]) };
     var rip = RIP[g].l, today = rip.filter(function (r) { return !r.rejoin; }).sort(function (a, b) { return a.m.date < b.m.date ? 1 : -1; }), big = rip.filter(function (r) { return r.rejoin; }).sort(function (a, b) { return S.days(b.m.date, b.rejoin) - S.days(a.m.date, a.rejoin); }).slice(0, 40), picked = 0;
     big = big.filter(function (r) { if (picked >= 8) return false; var f = {}; f[r.m.id] = r.alt; var ok = !unsure(S.whatIf(M[g], D.start[g], H[g], f).alt, r.m.date, r.rejoin).length; if (ok) picked++; return ok; });
-    function li(r) { return '<li><a href="#/' + g + '/whatif/' + r.m.id + '/' + r.alt + '">' + esc(nm(r.alt)) + ' beat ' + esc(nm(sideName(r.m, r.alt))) + ', ' + date(r.m.date, 'short') + '</a></li>'; }
+    function li(r, then) { return '<li><a href="#/' + g + '/whatif/' + r.m.id + '/' + r.alt + '">' + esc(nm(r.alt)) + ' beat ' + esc(nm(sideName(r.m, r.alt))) + ', ' + date(r.m.date, 'short') + (then ? '<span class="then">' + sw(r.holder) + esc(nm(r.holder)) + ' today</span>' : '') + '</a></li>'; }
     function unsure(h, from, to) { var t = {}; h.reigns.forEach(function (z) { var known = D.full[g][z.team] || '', end = z.to && z.to < to ? z.to : to; if (z.from < to && (z.to || '9999') > from && known < end && S.days(known || '1871-01-01', end) > 200) t[z.team] = 1; }); return Object.keys(t); }
     if (s && s.before) {
-      var alt = args[1] === 'D' || args[1] === m.home || args[1] === m.away ? args[1] : sideName(m, m.win), fl = {}; fl[m.id] = alt;
-      var w = S.whatIf(M[g], D.start[g], H[g], fl), real = m.win === 'D' ? 'it was drawn' : nm(m.win) + ' won', end = w.rejoin || n, head, body = '';
-      if (w.same) head = 'Nothing would have changed. ' + esc(nm(s.after)) + ' would have kept the shield either way.';
-      else {
-        head = w.rejoin ? 'The shield would have taken a different path for ' + span(w.from, w.rejoin) + ', until ' + date(w.rejoin) + '.' : 'The change would still be felt today: ' + esc(nm(w.alt.holder)) + ' would hold the shield, not ' + esc(nm(H[g].holder)) + '.';
-        var cut = function (h) { return h.reigns.filter(function (r) { return r.from < end && (r.to || '9999') > w.from; }).map(function (r) { return { r: r, a: r.from < w.from ? w.from : r.from, b: (r.to || n) > end ? end : r.to || n }; }); };
-        var strip = function (h) { var T = Math.max(1, S.days(w.from, end)); return '<div class="strip">' + cut(h).map(function (z) { var d = S.days(z.a, z.b), p = d / T * 100; return '<i style="' + vars(z.r.team) + ';width:' + p.toFixed(2) + '%" data-tip="' + esc('<strong>' + nm(z.r.team) + '</strong><br>' + date(z.a) + ' to ' + date(z.b) + '<br>' + span(z.a, z.b)) + '">' + (p > 9 ? esc(nm(z.r.team)) : '') + '</i>'; }).join('') + '</div>'; };
-        var sum = function (h) { var t = {}; cut(h).forEach(function (z) { t[z.r.team] = (t[z.r.team] || 0) + S.days(z.a, z.b); }); return t; }, A = sum(H[g]), B = sum(w.alt), keys = {}; Object.keys(A).concat(Object.keys(B)).forEach(function (k) { keys[k] = 1; });
-        var shaky = unsure(w.alt, w.from, end);
-        body = (shaky.length ? '<p class="caution">Treat this one as approximate. We don’t have a full list of Tests for ' + esc(shaky.map(nm).join(' or ')) + ', so they may have lost the shield sooner than shown.</p>' : '') + '<h3 class="sub">What happened</h3>' + strip(H[g]) + '<h3 class="sub">What if</h3>' + strip(w.alt) + '<p class="soft small">' + date(w.from) + ' to ' + (w.rejoin ? date(w.rejoin) : 'today') + '. Hover over a block for its dates.</p>' +
-          '<section class="two"><div><h2>Who gains, who loses out</h2><table><thead><tr><th>Nation</th><th class="num">Really held it</th><th class="num">Would have</th><th class="num">Change</th></tr></thead><tbody>' + Object.keys(keys).map(function (k) { return [k, A[k] || 0, B[k] || 0]; }).sort(function (a, b) { return (b[2] - b[1]) - (a[2] - a[1]); }).map(function (z) { var d = z[2] - z[1]; return '<tr><td>' + team(z[0], g) + '</td><td class="num">' + plural(z[1], 'day') + '</td><td class="num">' + plural(z[2], 'day') + '</td><td class="num ' + (d > 0 ? 'took' : d < 0 ? 'lost' : '') + '">' + (d > 0 ? '+' : d < 0 ? '−' : '') + num(Math.abs(d)) + '</td></tr>'; }).join('') + '</tbody></table></div>' +
-          '<div><h2>The path it would have taken</h2><ol class="route">' + cut(w.alt).slice(0, 12).map(function (z) { return '<li style="' + vars(z.r.team) + '"><b>' + esc(nm(z.r.team)) + '</b><br><span class="soft">' + (z.a === w.from && z.r.won !== null && z.r.from < w.from ? 'Keep it on ' + date(w.from) : 'From ' + date(z.a) + (z.r.beat && z.r.won ? ', beating ' + esc(nm(z.r.beat)) : '')) + '</span></li>'; }).join('') + '</ol>' + (cut(w.alt).length > 12 ? '<p class="soft">Then ' + plural(cut(w.alt).length - 12, 'more reign') + '.</p>' : '') + '</div></section>';
-      }
+      var alt = args[1] === 'D' || args[1] === m.home || args[1] === m.away ? args[1] : sideName(m, m.win);
+      if (alt === m.win) alt = sideName(m, m.win);
+      chain = [{ id: m.id, win: alt }];
+      for (var i = 2; i + 1 < args.length && chain.length < 3; i += 2) chain.push({ id: args[i], win: args[i + 1] });
+      lanes = S.tree(M[g], D.start[g], H[g], chain); chain = lanes.slice(1).map(function (l) { return { id: l.change.id, win: l.change.win }; });
+      var real = m.win === 'D' ? 'it was drawn' : nm(m.win) + ' won', last = lanes[lanes.length - 1];
       var choices = [[m.home, nm(m.home) + ' win'], ['D', 'A draw'], [m.away, nm(m.away) + ' win']].filter(function (o) { return o[0] !== m.win; });
-      html = '<p class="lede">What if ' + (alt === 'D' ? esc(nm(m.home)) + ' and ' + esc(nm(m.away)) + ' had drawn' : esc(nm(alt)) + ' had beaten ' + esc(nm(sideName(m, alt)))) + ' on ' + date(m.date) + '? In real life ' + esc(real) + (m.hs == null ? '' : ' (<a href="#/' + g + '/match/' + m.id + '">' + scoreOf(m) + '</a>)') + '.</p><div class="chips">' + choices.map(function (o) { return '<a href="#/' + g + '/whatif/' + m.id + '/' + o[0] + '"' + (o[0] === alt ? ' aria-current="true" aria-pressed="true"' : '') + '>' + esc(o[1]) + '</a>'; }).join('') + '</div><div class="answer" style="' + vars(w.alt.holder) + ';margin-top:20px"><div class="big">' + head + '</div></div>' + body;
-    } else html = '<p class="lede">Change one result and replay every Test since. Every other score stays as it was.</p>';
+      html = '<p class="lede">What if ' + (alt === 'D' ? esc(nm(m.home)) + ' and ' + esc(nm(m.away)) + ' had drawn' : esc(nm(alt)) + ' had beaten ' + esc(nm(sideName(m, alt)))) + ' on ' + date(m.date) + '? In real life ' + esc(real) + (m.hs == null ? '' : ' (<a href="#/' + g + '/match/' + m.id + '">' + scoreOf(m) + '</a>)') + '.</p><div class="chips">' + choices.map(function (o) { return '<a href="#/' + g + '/whatif/' + m.id + '/' + o[0] + '"' + (o[0] === alt ? ' aria-current="true" aria-pressed="true"' : '') + '>' + esc(o[1]) + '</a>'; }).join('') + '</div>';
+      if (lanes[1].same) html += '<div class="answer" style="' + vars(s.after) + ';margin-top:20px"><div class="big">Nothing would have changed. ' + esc(nm(s.after)) + ' would have kept the shield either way.</div></div>';
+      else {
+        var vs = S.compare(H[g], last.h), hold = last.h.holder, rh = H[g].holder, many = lanes.length > 2 ? (lanes.length === 3 ? 'With both changes, ' : 'With all three changes, ') : '';
+        var head = many + (hold === rh ? esc(nm(rh)) + ' would still hold the shield today.' : esc(nm(hold)) + ' would hold the shield today, not ' + esc(nm(rh)) + '.');
+        var sub = vs.same ? 'In the end, history would run just as it really did.' : vs.rejoin ? 'This timeline rejoins real life on ' + date(vs.rejoin) + ', after ' + span(vs.from, vs.rejoin) + ' on a different path.' : 'It never rejoins real life. The timelines have been apart since ' + date(vs.from) + '.';
+        html += '<div class="answer" style="' + vars(hold) + ';margin-top:20px"><div class="big">' + head + '</div><p>' + sub + '</p><ul class="holders">' + lanes.map(function (l, k) { return '<li><span class="soft">' + LANE[k] + '</span><span class="team">' + sw(l.h.holder) + '<b>' + esc(nm(l.h.holder)) + '</b></span></li>'; }).join('') + '</ul></div>';
+        if (lanes.length > 2) html += '<h3 class="sub">Your changes</h3><ol class="changes">' + lanes.slice(1).map(function (l, j) { var k = j + 1, mm = l.step.m; return '<li><span class="tr-tag" title="' + LANE[k] + '">' + TAG[k] + '</span><span>' + changeText(mm, l.change.win) + ', ' + date(mm.date, 'short') + (k > 1 ? ' <span class="soft">(made in branch ' + TAG[k - 1] + ')</span>' : '') + '</span> <a href="' + (k > 1 ? wlink(g, chain.slice(0, k - 1)) : '#/' + g + '/whatif') + '">Remove' + (k < lanes.length - 1 ? ' this and later changes' : '') + '</a></li>'; }).join('') + '</ol>';
+        var end = vs.rejoin || n, shaky = unsure(last.h, vs.from || m.date, end);
+        var cut = function (h) { return h.reigns.filter(function (r) { return r.from < end && (r.to || '9999') > vs.from; }).map(function (r) { return { r: r, a: r.from < vs.from ? vs.from : r.from, b: (r.to || n) > end ? end : r.to || n }; }); };
+        var sum = function (h) { var t = {}; cut(h).forEach(function (z) { t[z.r.team] = (t[z.r.team] || 0) + S.days(z.a, z.b); }); return t; }, A = vs.same ? {} : sum(H[g]), B = vs.same ? {} : sum(last.h), keys = {}; Object.keys(A).concat(Object.keys(B)).forEach(function (k) { keys[k] = 1; });
+        html += (shaky.length ? '<p class="caution">Treat this one as approximate. We don’t have a full list of Tests for ' + esc(shaky.map(nm).join(' or ')) + ', so they may have lost the shield sooner than shown.</p>' : '') +
+          '<section><h2>How the timelines split</h2><p class="soft">Each line is a timeline, coloured by whoever holds the shield, with a stop at each change of holder.' + (lanes.length < 4 ? ' To split a branch again, pick “What if … had held on?” on it.' : '') + '</p><div class="tree" id="tree"></div></section>' +
+          (vs.same ? '' : '<section><h2>Who gains, who loses out</h2><p class="soft">' + (lanes.length > 2 ? 'With all your changes, compared' : 'Compared') + ' with real life, ' + date(vs.from) + ' to ' + (vs.rejoin ? date(vs.rejoin) : 'today') + '.</p><div class="scroll"><table class="narrow"><thead><tr><th>Nation</th><th class="num">Really held it</th><th class="num">Would have</th><th class="num">Change</th></tr></thead><tbody>' + Object.keys(keys).map(function (k) { return [k, A[k] || 0, B[k] || 0]; }).sort(function (a, b) { return (b[2] - b[1]) - (a[2] - a[1]); }).map(function (z) { var d = z[2] - z[1]; return '<tr><td>' + team(z[0], g) + '</td><td class="num">' + plural(z[1], 'day') + '</td><td class="num">' + plural(z[2], 'day') + '</td><td class="num ' + (d > 0 ? 'took' : d < 0 ? 'lost' : '') + '">' + (d > 0 ? '+' : d < 0 ? '−' : '') + num(Math.abs(d)) + '</td></tr>'; }).join('') + '</tbody></table></div></section>');
+      }
+    } else html = '<p class="lede">Change one result and replay every Test since. Every other score stays as it was. Then change a result inside that new timeline, to see where it branches next.</p>';
     app.innerHTML = '<div class="wrap page"><h1>What if?</h1>' + html + '<section><h2>' + (s ? 'Try another match' : 'Pick a match') + '</h2><div class="filters"><label class="wide">Find a shield match<input class="field" id="wq" type="search" placeholder="e.g. Japan 2019" autocomplete="off"></label></div><div id="wl"></div>' +
-      (today.length ? '<h3 class="sub">' + plural(today.length, 'result') + ' that would change who holds it today</h3><ul class="chips">' + today.map(li).join('') + '</ul>' : '') + '<h3 class="sub">Longest-lasting ripples</h3><ul class="chips">' + big.map(li).join('') + '</ul></section></div>';
+      (today.length ? '<h3 class="sub">' + plural(today.length, 'result') + ' that would change who holds it today</h3><ul class="chips">' + today.map(function (r) { return li(r, true); }).join('') + '</ul>' : '') + '<h3 class="sub">Longest-lasting ripples</h3><ul class="chips">' + big.map(function (r) { return li(r); }).join('') + '</ul></section></div>';
+    if (lanes && !lanes[1].same) timelines(g, lanes, chain, n);
     el('wq').oninput = function () {
       var q = Q.parse(this.value, D.teams), v = this.value.trim(); if (!v) { el('wl').innerHTML = ''; return; }
       var l = H[g].steps.filter(function (z) { var x = z.m; return z.before && q.nations.every(function (c) { return x.home === c || x.away === c; }) && (!q.from || (x.date >= q.from && x.date <= q.to)) && (!q.comp || q.comp.test(x.comp)) && (!q.rest || Q.venueHit(q.rest.split(' '), x.venue)); }).reverse().slice(0, 12);
@@ -466,18 +602,24 @@
   };
 
   // ---------- routing
-  var cur = { g: 'm' }, NAV = [['', 'The shield'], ['players', 'Players'], ['search', 'Matches'], ['h2h', 'Head-to-head'], ['whatif', 'What if?'], ['next', 'My team’s next chance'], ['admin', 'Add a result']];
-  var PARENT = { date: '', match: 'search', reigns: '', nation: 'h2h', player: 'players' };
+  var cur = { g: 'm' }, NAV = [['', 'The shield'], ['players', 'Players', 'players'], ['search', 'Matches'], ['h2h', 'Head-to-head', 'h2h'], ['whatif', 'What if?', 'whatif'], ['next', 'My team’s next chance', 'next'], ['admin', 'Add a result', 'admin']];
+  var PARENT = { date: '', match: 'search', reigns: '', nation: 'h2h', player: 'players' }, KEEP = ['search', 'h2h', 'players', 'whatif', 'next', 'admin', 'about'], NEEDS = { players: 'players', player: 'players', h2h: 'h2h', whatif: 'whatif', next: 'next', admin: 'admin' };
+  // ---------- features: features.js lists those hidden on the published site; the Features page tries them on or off in this browser
+  var FEATURES = [], tried = {}; try { tried = JSON.parse(localStorage.getItem('shield-features') || '{}') || {}; } catch (e) { tried = {}; }
+  var HOOKS = {}; function hook(pg, f) { (HOOKS[pg] = HOOKS[pg] || []).push(f); } // extra sections other scripts add to a page once it is drawn
+  function on(k) { if (!k) return true; if (tried[k] != null) return !!tried[k]; return (window.ShieldHidden || []).indexOf(k) < 0; }
+  function feature(k, name, about, group) { FEATURES.push({ k: k, name: name, about: about, group: group }); }
+  function tryFeature(k, v) { tried[k] = v; try { localStorage.setItem('shield-features', JSON.stringify(tried)); } catch (e) { /* this tab only */ } }
   function route() {
-    stop(); tip.hidden = true; if (cur.dial) cur.dial.stop(); cur.dial = cur.redress = null; closeSuggest();
-    var p = location.hash.replace(/^#\/?/, '').split('/').map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } }), g = p[0] === 'w' ? 'w' : 'm', page = pages[p[1] || ''] ? p[1] || '' : '', og = g === 'm' ? 'w' : 'm';
-    cur.g = g; cur.page = page; var on = PARENT[page] !== undefined ? PARENT[page] : page, keep = ['search', 'h2h', 'players', 'whatif', 'next', 'admin', 'about'].indexOf(page) > -1 ? '/' + page : '';
+    stop(); tip.hidden = true; if (cur.dial) cur.dial.stop(); cur.dial = cur.redress = cur.redraw = null; closeSuggest();
+    var p = location.hash.replace(/^#\/?/, '').split('/').map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } }), g = p[0] === 'w' ? 'w' : 'm', page = pages[p[1] || ''] && on(NEEDS[p[1]]) ? p[1] || '' : '', og = g === 'm' ? 'w' : 'm';
+    cur.g = g; cur.page = page; var here = PARENT[page] !== undefined ? PARENT[page] : page, keep = KEEP.indexOf(page) > -1 ? '/' + page : '';
     el('brand').textContent = SHIELDS[g].name; el('brand').href = '#/' + g; el('aboutlink').href = '#/' + g + '/about';
     el('switch').innerHTML = ['m', 'w'].map(function (k) { return '<a href="#/' + k + keep + '"' + (k === g ? ' aria-current="true"' : '') + '>' + SHIELDS[k].who + '</a>'; }).join('');
-    el('nav').innerHTML = NAV.map(function (n) { return '<a href="#/' + g + (n[0] ? '/' + n[0] : '') + '"' + (n[0] === on ? ' aria-current="page"' : '') + '>' + n[1] + '</a>'; }).join('');
+    el('nav').innerHTML = NAV.filter(function (n) { return on(n[2]); }).map(function (n) { return '<a href="#/' + g + (n[0] ? '/' + n[0] : '') + '"' + (n[0] === here ? ' aria-current="page"' : '') + '>' + n[1] + '</a>'; }).join('');
     if (page !== 'search') el('q').value = '';
     if (page !== '' && page !== 'date' && page !== 'match') dress(null);
-    var t = pages[page](g, p.slice(2)); document.title = t + (page ? ' | ' + SHIELDS[g].name : ''); scrollTo(0, 0);
+    var t = pages[page](g, p.slice(2)); (HOOKS[page] || []).forEach(function (f) { f(g, p.slice(2)); }); document.title = t + (page ? ' | ' + SHIELDS[g].name : ''); scrollTo(0, 0);
   }
   // ---------- suggestions as you type: players first, then nations and dates
   var sug = el('suggest'), picks = [], pick = -1;
@@ -504,10 +646,16 @@
   });
   document.addEventListener('pointerdown', function (e) { if (!el('search').contains(e.target)) closeSuggest(); });
   sug.addEventListener('click', closeSuggest);
+  addEventListener('resize', function () { if (cur.redraw) cur.redraw(); });
   el('search').onsubmit = function (e) { e.preventDefault(); closeSuggest(); location.hash = '#/' + cur.g + '/search/' + encodeURIComponent(el('q').value.trim()); };
   addEventListener('hashchange', function () { route(); app.focus({ preventScroll: true }); });
   document.addEventListener('pointermove', function (e) {
     var t = e.target; if (t && t.dataset && t.dataset.r != null && t.tagName === 'I') showTip(e, reignTip(H[cur.g].reigns[t.dataset.r], cur.g)); else if (t && t.dataset && t.dataset.tip) showTip(e, t.dataset.tip); else tip.hidden = true;
   });
-  load(); rebuild(); route();
+  // the other scripts (map, quiz and the rest) add their pages through this, then the first page is drawn
+  window.ShieldApp = { D: D, S: S, Q: Q, SHIELDS: SHIELDS, M: M, H: H, F: F, STEP: STEP, cur: cur, pages: pages, NAV: NAV, PARENT: PARENT, KEEP: KEEP, NEEDS: NEEDS, FEATURES: FEATURES, on: on, feature: feature, hook: hook, tryFeature: tryFeature, app: app,
+    el: el, esc: esc, nm: nm, pad: pad, local: local, num: num, plural: plural, MON: MON, WD: WD, date: date, span: span, kit: kit, ink: ink, lum: lum, vars: vars, sw: sw, team: team, opts: opts, now: now, start: start,
+    scoreOf: scoreOf, outcome: outcome, row: row, table: table, story: story, totals: totals, showTip: showTip, reignTip: reignTip, look: look, dress: dress, periodSwitch: periodSwitch, players: players, scorers: scorers,
+    matchCard: matchCard, worth: worth, nations: nations, sideName: sideName, reignTable: reignTable, playerTable: playerTable, coverage: coverage, route: route, stop: stop, LOOK: LOOK };
+  document.addEventListener('DOMContentLoaded', function () { load(); rebuild(); route(); });
 })();

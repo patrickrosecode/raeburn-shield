@@ -1,0 +1,472 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Raeburn Shield unofficial//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Raeburn Shield matches
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:m-2027-02-05-IRE-ENG@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Ireland v England (Raeburn Shield match)
+LOCATION:Aviva Stadium\, Dublin
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-02-13-ITA-IRE@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Italy v Ireland (Raeburn Shield match if Ireland still hold it)
+LOCATION:Stadio Olimpico\, Rome
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-02-14-ENG-FRA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:England v France (Could be a Raeburn Shield match)
+LOCATION:Twickenham Stadium\, London
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-02-20-ENG-ITA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:England v Italy (Could be a Raeburn Shield match)
+LOCATION:Twickenham Stadium\, London
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-02-20-WAL-IRE@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Wales v Ireland (Raeburn Shield match if Ireland still hold it)
+LOCATION:Millennium Stadium\, Cardiff
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-02-21-FRA-SCO@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:France v Scotland (Could be a Raeburn Shield match)
+LOCATION:Stade de France\, Saint-Denis
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-03-05-SCO-IRE@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Scotland v Ireland (Raeburn Shield match if Ireland still hold it)
+LOCATION:Murrayfield Stadium\, Edinburgh
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-03-06-ITA-FRA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Italy v France (Could be a Raeburn Shield match)
+LOCATION:Stadio Olimpico\, Rome
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-03-06-WAL-ENG@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Wales v England (Could be a Raeburn Shield match)
+LOCATION:Millennium Stadium\, Cardiff
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-03-13-ENG-SCO@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:England v Scotland (Could be a Raeburn Shield match)
+LOCATION:Twickenham Stadium\, London
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-03-13-IRE-FRA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ireland v France (Raeburn Shield match if Ireland still hold it)
+LOCATION:Aviva Stadium\, Dublin
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-03-13-ITA-WAL@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Italy v Wales (Could be a Raeburn Shield match)
+LOCATION:Stadio Olimpico\, Rome
+DESCRIPTION:Six Nations. Ireland hold the Raeburn Shield as of 20 December
+  2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-09-17-NZL-SCO@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:New Zealand v Scotland (Could be a Raeburn Shield match)
+LOCATION:Forsyth Barr Stadium\, Dunedin
+DESCRIPTION:Test match. Ireland hold the Raeburn Shield as of 20 December 
+ 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-09-18-AUS-IRE@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Australia v Ireland (Raeburn Shield match if Ireland still hold it
+ )
+LOCATION:Canberra Stadium
+DESCRIPTION:Test match. Ireland hold the Raeburn Shield as of 20 December 
+ 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-01-AUS-HKG@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Australia v Hong Kong (Could be a Raeburn Shield match)
+LOCATION:Perth Stadium\, Perth
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-02-ENG-TGA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:England v Tonga (Could be a Raeburn Shield match)
+LOCATION:Brisbane Stadium\, Brisbane
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-02-FRA-USA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:France v United States (Could be a Raeburn Shield match)
+LOCATION:Docklands Stadium\, Melbourne
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-02-NZL-CHI@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:New Zealand v Chile (Could be a Raeburn Shield match)
+LOCATION:Optus Stadium\, Perth
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-02-WAL-ZIM@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Wales v Zimbabwe (Could be a Raeburn Shield match)
+LOCATION:Adelaide Oval\, Adelaide
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-03-RSA-ITA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:South Africa v Italy (Could be a Raeburn Shield match)
+LOCATION:Adelaide Oval\, Adelaide
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-03-SCO-URU@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Scotland v Uruguay (Could be a Raeburn Shield match)
+LOCATION:Docklands Stadium\, Melbourne
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-04-IRE-POR@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Ireland v Portugal (Raeburn Shield match if Ireland still hold it)
+LOCATION:Sydney Football Stadium\, Sydney
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-08-ENG-ZIM@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:England v Zimbabwe (Could be a Raeburn Shield match)
+LOCATION:Adelaide Oval\, Adelaide
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-08-WAL-TGA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Wales v Tonga (Could be a Raeburn Shield match)
+LOCATION:Docklands Stadium\, Melbourne
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-09-CHI-HKG@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Chile v Hong Kong (Could be a Raeburn Shield match)
+LOCATION:North Queensland Stadium\, Townsville
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-09-FRA-JPN@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:France v Japan (Could be a Raeburn Shield match)
+LOCATION:Brisbane Stadium\, Brisbane\, Australia
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-09-NZL-AUS@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:New Zealand v Australia (Could be a Raeburn Shield match)
+LOCATION:Stadium Australia\, Sydney
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-09-USA-SAM@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:United States v Samoa (Could be a Raeburn Shield match)
+LOCATION:Perth Stadium\, Perth
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-10-IRE-SCO@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Ireland v Scotland (Raeburn Shield match if Ireland still hold it)
+LOCATION:Perth Stadium\, Perth
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-10-RSA-GEO@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:South Africa v Georgia (Could be a Raeburn Shield match)
+LOCATION:Brisbane Stadium\, Brisbane
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-11-ITA-ROU@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Italy v Romania (Could be a Raeburn Shield match)
+LOCATION:Sydney Football Stadium\, Sydney
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-11-URU-POR@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Uruguay v Portugal (Could be a Raeburn Shield match)
+LOCATION:Newcastle Stadium\, Newcastle
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-15-JPN-USA@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Japan v United States (Could be a Raeburn Shield match)
+LOCATION:Adelaide Oval\, Adelaide\, Australia
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-15-NZL-HKG@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:New Zealand v Hong Kong (Could be a Raeburn Shield match)
+LOCATION:Docklands Stadium\, Melbourne
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-15-TGA-ZIM@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Tonga v Zimbabwe (Could be a Raeburn Shield match)
+LOCATION:North Queensland Stadium\, Townsville
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-16-AUS-CHI@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Australia v Chile (Could be a Raeburn Shield match)
+LOCATION:Brisbane Stadium\, Brisbane
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-16-ENG-WAL@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:England v Wales (Could be a Raeburn Shield match)
+LOCATION:Stadium Australia\, Sydney
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-17-FRA-SAM@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:France v Samoa (Could be a Raeburn Shield match)
+LOCATION:Sydney Football Stadium\, Sydney
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-17-IRE-URU@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Ireland v Uruguay (Raeburn Shield match if Ireland still hold it)
+LOCATION:Docklands Stadium\, Melbourne
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-17-ITA-GEO@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Italy v Georgia (Could be a Raeburn Shield match)
+LOCATION:Newcastle Stadium\, Newcastle
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-17-RSA-ROU@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:South Africa v Romania (Could be a Raeburn Shield match)
+LOCATION:Perth Stadium\, Perth
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-10-17-SCO-POR@raeburn-shield
+DTSTAMP:20261220T060000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Scotland v Portugal (Could be a Raeburn Shield match)
+LOCATION:Brisbane Stadium\, Brisbane
+DESCRIPTION:Rugby World Cup. Ireland hold the Raeburn Shield as of 20 Dece
+ mber 2026. https://patrickrosecode.github.io/raeburn-shield/#/m/next
+URL:https://patrickrosecode.github.io/raeburn-shield/#/m/next
+END:VEVENT
+END:VCALENDAR

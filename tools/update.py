@@ -65,6 +65,8 @@ def main():
         if fresh and os.path.exists(os.path.join(HERE, '.parsed.pickle')): os.remove(os.path.join(HERE, '.parsed.pickle'))
         # 2. rebuild and check
         subprocess.run([sys.executable, os.path.join(HERE, 'export.py')], check=True, stdout=subprocess.DEVNULL)
+        try: subprocess.run([sys.executable, os.path.join(HERE, 'places.py')], check=True, timeout=900, stdout=subprocess.DEVNULL)  # places any new grounds on the map
+        except Exception as e: print('Grounds not looked up this time (the map keeps what it had):', e)
         new, now = load(), json.load(open(EXPECT))
         bad = problems(old, new, was, now, today)
         if bad and '--accept' not in sys.argv: stop('NOT PUBLISHED. The site still shows the last good data.\n - ' + '\n - '.join(bad), 1)
@@ -83,6 +85,8 @@ def main():
     age = (dt.date.fromisoformat(today) - dt.date.fromisoformat(old['built'])).days
     if same(old, new) and age < 25: stop('Nothing new.', 0)
     for f in (DATA, EXPECT): os.remove(f + '.before')
+    f = subprocess.run(['node', os.path.join(HERE, 'feeds.js')], capture_output=True, text=True)  # calendar, alerts feed and the holder box
+    if f.returncode: print('Calendar and feeds not rewritten:', (f.stdout + f.stderr)[-400:])
     had = {tuple(r[:7]) for r in old['matches']}; added = [r[:7] for r in new['matches'] if tuple(r[:7]) not in had]
     what = '%d new or corrected results' % len(added) if added else 'Fixtures and line-ups'
     tell(changed='true', what=what + (', new holder' if new_holder else ''))

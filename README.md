@@ -7,6 +7,20 @@ The shields were created by Dave Algie. Their official home is [raeburnandutrech
 - `tools/update.py` fetches pages edited on Wikipedia, rebuilds `site/data.js`, and puts the old data back if anything looks wrong.
 - `.github/workflows/publish.yml` runs that every morning, and hourly on Friday, Saturday and Sunday afternoons and evenings.
 
+Each run also looks up any new ground (`tools/places.py`) and rewrites the calendars, the alerts feeds and the
+current-holder box (`tools/feeds.js`).
+
+## Hiding features
+
+Every feature can be hidden without deleting it. List its key in `site/features.js`, for example
+`window.ShieldHidden = ['quiz', 'machine'];`, and it leaves the menu, the More page and its address.
+To try the site with something hidden first, open Add a result, then Features: the switches there change only your own browser.
+
+## Checks
+
+`node tools/test_engine.js` checks the lineage against the Python build. `node tools/browser_test.js <folder>` and
+`node tools/browser_test_more.js <folder>` drive the site in Chrome (pass `shots` after the folder to keep screenshots).
+
 When a safety check refuses an update, the site keeps its last good data and GitHub emails the owner. The run's log says why.
 After looking into it, run `python3 tools/update.py --accept`, or tick "accept" when starting the job by hand.
 
@@ -16,3 +30,9 @@ Results, line-ups and scorers come from English and German Wikipedia contributor
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). `site/data.js` is under the same licence.
 Corrections and additions, each with its source, are in `tools/corrections.json` and `tools/extra.json`.
 Font licences are in `site/fonts/OFL.txt`.
+Ground positions and articles come from Wikipedia's coordinates (`tools/places.json`; fixes made by hand are marked "manual").
+A ground is linked only when a page with its own name is found, or a search finds a page that shares a word of the
+ground's name (not just the town's) and describes itself as a stadium, ground or venue. Otherwise the ground is placed
+at its town, with no link. To correct one, edit its line in `tools/places.json` to `[lat, lon, "manual", "Page title"]`
+(leave the title empty for no link), then run `python3 tools/places.py`.
+The world map is drawn from [Natural Earth](https://www.naturalearthdata.com/) land (public domain) by `tools/world.py`.

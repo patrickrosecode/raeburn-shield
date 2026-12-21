@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shield holder</title>
+<style>
+  @font-face { font-family: Archivo; src: url(fonts/archivo-latin.woff2) format('woff2'); font-weight: 400 800; font-stretch: 62% 125%; }
+  :root { --ink: #15191c; --soft: #566069; --line: #d9deda; --panel: #ffffff; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eef1ee; --soft: #a3adb4; --line: #2e373d; --panel: #1a2025; } }
+  body { margin: 0; font: 400 14px/1.35 Archivo, 'Helvetica Neue', Arial, sans-serif; color: var(--ink); background: transparent; }
+  a.box { display: block; color: inherit; text-decoration: none; background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--kit, #14532d); border-radius: 8px; padding: 12px 14px; margin: 0 0 8px; }
+  a.box:hover .holder, a.box:focus-visible .holder { text-decoration: underline; }
+  .label, .meta { color: var(--soft); margin: 0; }
+  .holder { font-weight: 800; font-stretch: 78%; font-size: 30px; line-height: 1.05; margin: 2px 0 4px; }
+  .next { margin: 8px 0 0; padding-top: 8px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div id="out"></div>
+<script src="holder.js"></script>
+<script>
+(function () {
+  var H = window.ShieldHolder, g = (location.search.match(/[?&]g=(m|w|both)/) || [0, 'm'])[1], KIT = { IRE: '#00714b', ENG: '#c8102e', SCO: '#0b1f4b', WAL: '#c4122f', FRA: '#1f3fa6', ITA: '#1b6ac9', NZL: '#101214', AUS: '#f7b500', RSA: '#0b5133', ARG: '#8fc3ea', CAN: '#d4152c', USA: '#1b2a57', JPN: '#e06a78' };
+  var MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  function day(d) { return +d.slice(8) + ' ' + MON[d.slice(5, 7) - 1] + ' ' + d.slice(0, 4); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function box(k) {
+    var x = H[k], today = new Date(), since = new Date(x.since + 'T00:00:00'), days = Math.max(1, Math.round((today - since) / 864e5) + 1);
+    return '<a class="box" target="_blank" rel="noopener" href="./#/' + k + '" style="--kit:' + (KIT[x.code] || '#14532d') + '"><p class="label">' + esc(x.name) + ' holder</p><p class="holder">' + esc(x.holder) + '</p><p class="meta">Held for ' + days + ' day' + (days === 1 ? '' : 's') + (x.beat ? '. Beat ' + esc(x.beat) + (x.score ? ' ' + esc(x.score) : '') + ' on ' + day(x.since) : '') + '.</p>' +
+      (x.next ? '<p class="meta next">Next: <b>' + esc(x.next.home) + ' v ' + esc(x.next.away) + '</b>, ' + day(x.next.date) + '</p>' : '') + '</a>';
+  }
+  document.getElementById('out').innerHTML = H ? (g === 'both' ? box('m') + box('w') : box(g)) : '';
+})();
+</script>
+</body>
+</html>

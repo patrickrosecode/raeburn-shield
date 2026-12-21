@@ -1,8 +1,8 @@
 """Writes site/data.js: every Test, upcoming fixtures, and who played and scored in each shield match."""
 import collections, json, os, re, unicodedata
-import build, wiki, parse
+import build, wiki, parse, places
 from nations import NAMES
-OUT = os.path.join(wiki.HERE, '..', 'site', 'data.js')
+OUT = os.environ.get('SHIELD_OUT') or os.path.join(wiki.HERE, '..', 'site', 'data.js')  # SHIELD_OUT writes a test copy elsewhere
 
 DE = [(r'^WM-Qualifikation', 'World Cup qualifying'), (r'Weltmeisterschaft|^WM\b|World Cup \d{4}$', 'Rugby World Cup'), (r'Pacific Tri|Pacific Nations|Pacific Rim|Pacific Championship|Südpazifik', 'Pacific tournaments'), (r'Südamerika|Sudam|South America|Americas', 'South American / Americas Championship'),
       (r'FIRA|Europameister|Europapokal|Europe|European|EM\b', 'FIRA / European Championship'), (r'Asien|Asia', 'Asian championships'), (r'Afrika|Africa', 'African championships'), (r'Nations Cup', 'Nations Cup'), (r'Churchill', 'Churchill Cup'), (r'Mid-year', 'Summer internationals'), (r'End-of-year', 'Autumn internationals'), (r'Tour', 'Tour')]
@@ -68,7 +68,7 @@ def main():
                 if n in (m['a'], m['b']) and c >= 2: return n
     paths = {g: build.lineage(ms, g) for g in 'mw'}
     shield = {id(m) for g in 'mw' for m, _, _ in paths[g]}
-    venues, comps, pages = [], [], []
+    venues, comps, pages, src = [], [], [], []
     def ix(lst, v, memo={}):
         d = memo.setdefault(id(lst), {})
         if v not in d: d[v] = len(lst); lst.append(v)
@@ -140,6 +140,7 @@ def main():
         hs, as_ = (hi, lo) if m['win'] in (home, 'D') else (lo, hi)
         row = [m['date'], g, home, away, hs, as_, 'H' if m['win'] == home else 'A' if m['win'] == away else 'D', ix(venues, m['venue']), ix(comps, competition(m))]
         rows.append(row)
+        src.append(sorted([ix(pages, p) for p in m['pages'] if p != 'List of cited additions'], key=lambda i: (pages[i].split(' ')[0] in ('List', 'History'), i))[:3])  # the match's own pages first, then lists
         if id(m) not in shield: continue
         sides, ev, fit = chosen[id(m)]
         if sides:  # guard against pages listing the away side first
@@ -190,11 +191,12 @@ def main():
         if r['w'] and r.get('pair') and "women's national" in r['page'] and r['page'].startswith('List of'): ladies[r['pair'][0]] = build.TODAY
     ladies['GBR'] = '1990-05-01'
     full = {'m': until, 'w': ladies}
-    data = dict(built=build.TODAY, teams=teams, venues=venues, comps=comps, pages=pages, matches=rows, fixtures=fixtures, detail=squads, players=players, full=full, start={g: build.START[g] for g in 'mw'})
+    data = dict(built=build.TODAY, teams=teams, venues=venues, comps=comps, pages=pages, matches=rows, fixtures=fixtures, detail=squads, players=players, full=full, start={g: build.START[g] for g in 'mw'},
+                src=src, where=places.where(venues), vwiki=places.titles(venues))
     with open(OUT, 'w', encoding='utf8') as f:
         f.write('/* Compiled from Wikipedia contributors (CC BY-SA 4.0). Rebuild with tools/export.py */\nwindow.SHIELD_DATA=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
     expect = {g: dict(matches=len(paths[g]), reigns=sum(o != n for _, o, n in paths[g]), holder=paths[g][-1][2], path=[[m['date'], n] for m, o, n in paths[g]]) for g in 'mw'}
-    json.dump(expect, open(os.path.join(wiki.HERE, 'expected.json'), 'w'))
+    if not os.environ.get('SHIELD_OUT'): json.dump(expect, open(os.path.join(wiki.HERE, 'expected.json'), 'w'))
     print('size KB', os.path.getsize(OUT)//1024, 'matches', len(rows), 'fixtures', len(fixtures), 'shield detail', len(squads), 'players', len(players), 'swapped', swapped, 'surname-only scorers', sum(loose.values()))
     print({g: {k: v for k, v in e.items() if k != 'path'} for g, e in expect.items()})
     print(collections.Counter(comps[r[8]] for r in rows if r[1] == 'm').most_common(20)); print('score check passes', sum(x.get('ok', 0) for x in squads.values()), 'of', sum('e' in x for x in squads.values()), '| line-ups', sum('l' in x for x in squads.values()))
