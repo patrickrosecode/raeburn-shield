@@ -232,6 +232,7 @@
   });
 
   // ---------- Wikipedia links for players, matches, nations and grounds
+  A.feature('logos', 'Team logos', 'The holder\u2019s logo in the middle of the shield on the home page.', 'Stay up to date');
   A.feature('wiki', 'Wikipedia links', 'Every player, match, nation and ground links to its Wikipedia article.', 'Stay up to date');
   function wurl(t) { var de = t.slice(0, 3) === 'de:'; return 'https://' + (de ? 'de' : 'en') + '.wikipedia.org/wiki/' + encodeURIComponent((de ? t.slice(3) : t).replace(/ /g, '_')); }
   function wname(t) { return t.slice(0, 3) === 'de:' ? t.slice(3) + ' (German Wikipedia)' : t; }

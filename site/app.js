@@ -200,7 +200,7 @@
       var sw = periodSwitch(d); if (sw !== shownSwitch) { shownSwitch = sw; el('pswitch').innerHTML = sw; }
       if (settled && !playing) { el('live').textContent = date(d) + ': ' + nm(c) + ' held the shield.'; history.replaceState(null, '', today ? '#/' + g : '#/' + g + '/date/' + d); }
     }
-    var dial = window.ShieldDial(el('dial'), { women: g === 'w', title: 'The ' + SHIELDS[g].name + ', lineal champions since ' + y0, first: first, last: last, reigns: hist.reigns, kit: kit, ink: ink, name: nm, change: paint, holder: function (d) { var r = S.at(hist, d); return { team: r.team, day: 'day ' + num(S.days(r.from, d) + 1) }; } });
+    var dial = window.ShieldDial(el('dial'), { women: g === 'w', title: 'The ' + SHIELDS[g].name + ', lineal champions since ' + y0, first: first, last: last, reigns: hist.reigns, kit: kit, ink: ink, name: nm, logo: function (t) { return on('logos') && window.ShieldLogos && ShieldLogos[g][t] || ''; }, change: paint, holder: function (d) { var r = S.at(hist, d); return { team: r.team, day: 'day ' + num(S.days(r.from, d) + 1) }; } });
     cur.dial = dial; cur.redress = function () { wornAt = 0; paint(dial.get(), true); };
     function go(d) { stop(); dial.set(d); }
     dial.set(want < first ? first : want > last ? last : want, true);

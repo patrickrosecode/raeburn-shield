@@ -7,7 +7,7 @@
    Tools                machine (Shield Machine), chances, best (is the holder the best team), finder, compare, csv (spreadsheet buttons)
    Sharing              cards, embed (current-holder box)
    Staying up to date   calendar, alerts
-   Small extras         wiki (Wikipedia links), report (report a mistake)
+   Small extras         logos (team logos in the shield), wiki (Wikipedia links), report (report a mistake)
 
    The Features page (linked at the foot of Add a result and of More) lets you try switching these off in your own browser first. */
 window.ShieldHidden = [];

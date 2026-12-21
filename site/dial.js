@@ -39,11 +39,11 @@
         '<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="5" height="5" style="fill:var(--face)"/><rect width="2.6" height="5" style="fill:var(--rim)"/></pattern><path id="rim-text" d="M' + pt(-344, 88) + 'A344 344 0 0 0 ' + pt(-344, -88) + '"/></defs>' +
         '<g class="woods">' + wood(488, 24) + wood(339, 26) + wood(211, 22) + '</g>' + bevel(488, 24) + bevel(339, 26) + bevel(211, 22) +
         '<text class="carve" dy="0"><textPath href="#rim-text" startOffset="50%">' + o.title + '</textPath></text>' +
-        '<circle class="core" r="128"/><circle class="core2" r="121"/><text class="cn"></text><text class="cs" y="78"></text>' +
+        '<circle class="core" r="128"/><circle class="core2" r="121"/><g class="crest" style="display:none"><circle r="57" cy="-44"/><image width="92" height="92" x="-46" y="-90"/></g><text class="cn"></text><text class="cs" y="78"></text>' +
         '<g class="lens" data-ring="y" role="spinbutton" tabindex="0" aria-label="Year"><rect x="-64" y="-452" width="128" height="88" rx="10"/><path class="pin" d="M-15 -500h30l-15 46z"/><text y="-389">' + y1 + '</text></g>' +
         '<g class="lens" data-ring="m" role="spinbutton" tabindex="0" aria-label="Month"><rect x="-88" y="-301" width="176" height="66" rx="9"/><text y="-255"></text></g>' +
         '<g class="lens" data-ring="d" role="spinbutton" tabindex="0" aria-label="Day"><rect x="-36" y="-198" width="72" height="62" rx="9"/><text y="-151"></text></g>', 'role="group" aria-label="Date dial"');
-    var q = function (s) { return box.querySelector(s); }, R = { y: q('.ry'), m: q('.rm'), d: q('.rd') }, lens = { y: q('[data-ring=y]'), m: q('[data-ring=m]'), d: q('[data-ring=d]') }, core = q('.core'), core2 = q('.core2'), cn = q('.cn'), cs = q('.cs'), ms = q('.ms'), drawnYear = 0, drawnDays = 0, drawnTeam = '', look = '';
+    var q = function (s) { return box.querySelector(s); }, R = { y: q('.ry'), m: q('.rm'), d: q('.rd') }, lens = { y: q('[data-ring=y]'), m: q('[data-ring=m]'), d: q('[data-ring=d]') }, core = q('.core'), core2 = q('.core2'), cn = q('.cn'), cs = q('.cs'), crest = q('.crest'), ms = q('.ms'), drawnYear = 0, drawnDays = 0, drawnTeam = '', look = '';
 
     function drawYear(y) { // who held it on each day of this year, round the edge of the month band
       if (drawnYear === y) return; drawnYear = y;
@@ -63,15 +63,18 @@
       var h = o.holder(date);
       if (h.team !== drawnTeam) {
         drawnTeam = h.team; var k = o.kit(h.team), w = o.name(h.team).split(' '); core.style.fill = k[0]; core2.style.stroke = k[1]; cn.style.fill = cs.style.fill = o.ink(h.team);
-        cn.innerHTML = w.map(function (x, i) { return '<tspan x="0" y="' + (w.length > 1 ? -16 + i * 50 : 18) + '">' + x + '</tspan>'; }).join(''); fit();
+        var logo = o.logo ? o.logo(h.team) : ''; crest.style.display = logo ? '' : 'none'; if (logo) crest.lastChild.setAttribute('href', logo); else crest.lastChild.removeAttribute('href');
+        if (logo) w = [w.join(' ')]; // with a logo, the name sits on one line under it
+        var ys = logo ? [52] : (w.length > 1 ? [-16, 34] : [18]);
+        cn.innerHTML = w.map(function (x, i) { return '<tspan x="0" y="' + ys[i] + '">' + x + '</tspan>'; }).join(''); cs.setAttribute('y', logo ? 88 : 78); cs.style.fontSize = logo ? '20px' : ''; fit();
       }
       cs.textContent = h.day; if (look !== document.documentElement.dataset.era || lens.m.lastChild.textContent.length > 8) { look = document.documentElement.dataset.era; fit(); }
     }
 
     function fit() { // the name fills the centre whatever the typeface
-      var n = cn.children.length, size = n > 1 ? 54 : 68; cn.style.fontSize = size + 'px';
+      var n = cn.children.length, logo = crest.style.display !== 'none', size = logo ? 40 : (n > 1 ? 54 : 68), room = logo ? 200 : 212; cn.style.fontSize = size + 'px';
       var w = Math.max.apply(null, [].map.call(cn.children, function (t) { return t.getComputedTextLength(); }));
-      if (w > 212) cn.style.fontSize = (size * 212 / w).toFixed(1) + 'px';
+      if (w > room) cn.style.fontSize = (size * room / w).toFixed(1) + 'px';
       Object.keys(lens).forEach(function (k) { var t = lens[k].lastChild, room = { y: 112, m: 156, d: 58 }[k]; t.style.fontSize = ''; var l = t.getComputedTextLength(); if (l > room) t.style.fontSize = (parseFloat(getComputedStyle(t).fontSize) * room / l).toFixed(1) + 'px'; });
     }
 

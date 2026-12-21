@@ -35,4 +35,7 @@ A ground is linked only when a page with its own name is found, or a search find
 ground's name (not just the town's) and describes itself as a stadium, ground or venue. Otherwise the ground is placed
 at its town, with no link. To correct one, edit its line in `tools/places.json` to `[lat, lon, "manual", "Page title"]`
 (leave the title empty for no link), then run `python3 tools/places.py`.
+Team logos (`site/logos/`, 256 x 256 PNG) come from each team's Wikipedia infobox; `tools/logos.json` lists every file and its licence.
+Most are shown on Wikipedia as non-free logos, and all are trademarks of their unions: they are not covered by the CC BY-SA licence above.
+To take them off the site, add `'logos'` to the list in `site/features.js`.
 The world map is drawn from [Natural Earth](https://www.naturalearthdata.com/) land (public domain) by `tools/world.py`.
