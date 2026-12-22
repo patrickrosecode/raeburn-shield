@@ -219,9 +219,17 @@
     return SHIELDS[g].name + ': who holds it, and who held it on any day since ' + y0;
   };
 
-  // other scripts' pages a search can lead to: { rx (tested on the folded text), path(g, q), title, about, feat }
+  // other scripts' pages a search can lead to: { rx (tested on the folded text), path(g, q), title, about, feat },
+  // or { list(folded text, q, g) giving [{ path, title, about }], feat }: those are offered below the players
   var FINDS = [];
-  function finds(text, q, g) { var t = Q.fold(text); return FINDS.filter(function (f) { return on(f.feat) && f.rx.test(t); }).map(function (f) { return { href: '#/' + g + '/' + f.path(g, q), title: f.title, about: f.about }; }); }
+  function finds(text, q, g) {
+    var t = Q.fold(text), out = [];
+    FINDS.forEach(function (f) {
+      if (!on(f.feat)) return;
+      (f.list ? f.list(t, q, g) : f.rx.test(t) ? [{ path: f.path(g, q), title: f.title, about: f.about }] : []).forEach(function (h) { out.push({ href: '#/' + g + '/' + h.path, title: h.title, about: h.about, low: !!f.list }); });
+    });
+    return out;
+  }
   pages.search = function (g, args) {
     var text = args.join('/'), q = Q.parse(text, D.teams, local()), words = q.rest ? q.rest.split(' ') : [], notes = [], html = '', fx = finds(text, q, g);
     fx.forEach(function (f) { html += '<div class="answer" style="--a:var(--soft)"><div class="big"><a href="' + f.href + '">' + esc(f.title) + '</a></div><p>' + esc(f.about) + '</p></div>'; });
@@ -391,7 +399,7 @@
 
   // ---------- what if
   // A what-if is a chain of changed results. The first is made in real life, each later one inside the branch before it.
-  var RIP = {}, OPEN = {}, LANE = ['Real life', 'Branch A', 'Branch B', 'Branch C'], TAG = ['Real', 'A', 'B', 'C'];
+  var RIP = {}, OPEN = {}, LANE = ['What really happened', 'After your first change', 'After your second change', 'After your third change'], TAG = ['Real life', 'Change 1', 'Change 2', 'Change 3'];
   function wlink(g, chain) { return '#/' + g + '/whatif' + chain.map(function (c) { return '/' + c.id + '/' + c.win; }).join(''); }
   function beatText(m, w) { return esc(nm(w)) + ' beat ' + esc(nm(sideName(m, w))) + (m.hs == null ? '' : ' ' + (w === m.home ? m.hs + '–' + m.as : m.as + '–' + m.hs)); }
   function changeText(m, w) { return w === 'D' ? esc(nm(m.home)) + ' and ' + esc(nm(m.away)) + ' draw' : esc(nm(w)) + ' beat ' + esc(nm(sideName(m, w))); }
@@ -440,9 +448,9 @@
       else if (!m) txt = esc(nm(e.team)) + ' inherit it from ' + esc(nm(e.prev));
       else {
         txt = '<a href="#/' + g + '/match/' + m.id + '">' + beatText(m, e.team) + '</a>';
-        if (e.k && e.k < 3 && e.prev && e.join === undefined) txt += ' <a class="tr-go" href="' + wlink(g, chain.slice(0, e.k).concat([{ id: m.id, win: e.prev }])) + '"' + (e.k < L - 1 ? ' title="Replaces branch ' + TAG[e.k + 1] + '"' : '') + '>What if ' + esc(nm(e.prev)) + ' had held on?</a>';
+        if (e.k && e.k < 3 && e.prev && e.join === undefined) txt += ' <a class="tr-go" href="' + wlink(g, chain.slice(0, e.k).concat([{ id: m.id, win: e.prev }])) + '"' + (e.k < L - 1 ? ' title="This replaces the ' + TAG[e.k + 1].toLowerCase() + ' timeline"' : '') + '>What if ' + esc(nm(e.prev)) + ' had held on?</a>';
       }
-      if (e.join !== undefined) txt += '. <span class="tr-joins">Back in step with ' + (e.join ? 'branch ' + TAG[e.join] : 'real life') + ' from here.</span>';
+      if (e.join !== undefined) txt += '. <span class="tr-joins">Back in step with ' + (e.join ? 'the ' + TAG[e.join].toLowerCase() + ' timeline' : 'real life') + ' from here.</span>';
       return '<p class="tr-ev" id="te-' + ri + '-' + e.k + '">' + tag + '<span>' + txt + '</span></p>';
     }
     var html = shown.map(function (r, ri) {
@@ -533,12 +541,12 @@
         var head = many + (hold === rh ? esc(nm(rh)) + ' would still hold the shield today.' : esc(nm(hold)) + ' would hold the shield today, not ' + esc(nm(rh)) + '.');
         var sub = vs.same ? 'In the end, history would run just as it really did.' : vs.rejoin ? 'This timeline rejoins real life on ' + date(vs.rejoin) + ', after ' + span(vs.from, vs.rejoin) + ' on a different path.' : 'It never rejoins real life. The timelines have been apart since ' + date(vs.from) + '.';
         html += '<div class="answer" style="' + vars(hold) + ';margin-top:20px"><div class="big">' + head + '</div><p>' + sub + '</p><ul class="holders">' + lanes.map(function (l, k) { return '<li><span class="soft">' + LANE[k] + '</span><span class="team">' + sw(l.h.holder) + '<b>' + esc(nm(l.h.holder)) + '</b></span></li>'; }).join('') + '</ul></div>';
-        if (lanes.length > 2) html += '<h3 class="sub">Your changes</h3><ol class="changes">' + lanes.slice(1).map(function (l, j) { var k = j + 1, mm = l.step.m; return '<li><span class="tr-tag" title="' + LANE[k] + '">' + TAG[k] + '</span><span>' + changeText(mm, l.change.win) + ', ' + date(mm.date, 'short') + (k > 1 ? ' <span class="soft">(made in branch ' + TAG[k - 1] + ')</span>' : '') + '</span> <a href="' + (k > 1 ? wlink(g, chain.slice(0, k - 1)) : '#/' + g + '/whatif') + '">Remove' + (k < lanes.length - 1 ? ' this and later changes' : '') + '</a></li>'; }).join('') + '</ol>';
+        if (lanes.length > 2) html += '<h3 class="sub">Your changes</h3><ol class="changes">' + lanes.slice(1).map(function (l, j) { var k = j + 1, mm = l.step.m; return '<li><span class="tr-tag" title="' + LANE[k] + '">' + TAG[k] + '</span><span>' + changeText(mm, l.change.win) + ', ' + date(mm.date, 'short') + (k > 1 ? ' <span class="soft">(made in the ' + TAG[k - 1].toLowerCase() + ' timeline)</span>' : '') + '</span> <a href="' + (k > 1 ? wlink(g, chain.slice(0, k - 1)) : '#/' + g + '/whatif') + '">Remove' + (k < lanes.length - 1 ? ' this and later changes' : '') + '</a></li>'; }).join('') + '</ol>';
         var end = vs.rejoin || n, shaky = unsure(last.h, vs.from || m.date, end);
         var cut = function (h) { return h.reigns.filter(function (r) { return r.from < end && (r.to || '9999') > vs.from; }).map(function (r) { return { r: r, a: r.from < vs.from ? vs.from : r.from, b: (r.to || n) > end ? end : r.to || n }; }); };
         var sum = function (h) { var t = {}; cut(h).forEach(function (z) { t[z.r.team] = (t[z.r.team] || 0) + S.days(z.a, z.b); }); return t; }, A = vs.same ? {} : sum(H[g]), B = vs.same ? {} : sum(last.h), keys = {}; Object.keys(A).concat(Object.keys(B)).forEach(function (k) { keys[k] = 1; });
         html += (shaky.length ? '<p class="caution">Treat this one as approximate. We don’t have a full list of Tests for ' + esc(shaky.map(nm).join(' or ')) + ', so they may have lost the shield sooner than shown.</p>' : '') +
-          '<section><h2>How the timelines split</h2><p class="soft">Each line is a timeline, coloured by whoever holds the shield, with a stop at each change of holder.' + (lanes.length < 4 ? ' To split a branch again, pick “What if … had held on?” on it.' : '') + '</p><div class="tree" id="tree"></div></section>' +
+          '<section><h2>How the timelines split</h2><p class="soft">Each line is a timeline, coloured by whoever holds the shield, with a stop at each change of holder. The label on each line says which timeline it is: <b>Real life</b> is what actually happened, <b>Change 1</b> is what would have happened after the result you changed' + (lanes.length > 2 ? ', and <b>Change 2</b>' + (lanes.length > 3 ? ' and <b>Change 3</b>' : '') + ' split off from the one before' : '') + '.' + (lanes.length < 4 ? ' To split a timeline again, pick “What if … had held on?” on it.' : '') + '</p><div class="tree" id="tree"></div></section>' +
           (vs.same ? '' : '<section><h2>Who gains, who loses out</h2><p class="soft">' + (lanes.length > 2 ? 'With all your changes, compared' : 'Compared') + ' with real life, ' + date(vs.from) + ' to ' + (vs.rejoin ? date(vs.rejoin) : 'today') + '.</p><div class="scroll"><table class="narrow"><thead><tr><th>Nation</th><th class="num">Really held it</th><th class="num">Would have</th><th class="num">Change</th></tr></thead><tbody>' + Object.keys(keys).map(function (k) { return [k, A[k] || 0, B[k] || 0]; }).sort(function (a, b) { return (b[2] - b[1]) - (a[2] - a[1]); }).map(function (z) { var d = z[2] - z[1]; return '<tr><td>' + team(z[0], g) + '</td><td class="num">' + plural(z[1], 'day') + '</td><td class="num">' + plural(z[2], 'day') + '</td><td class="num ' + (d > 0 ? 'took' : d < 0 ? 'lost' : '') + '">' + (d > 0 ? '+' : d < 0 ? '−' : '') + num(Math.abs(d)) + '</td></tr>'; }).join('') + '</tbody></table></div></section>');
       }
     } else html = '<p class="lede">Change one result and replay every Test since. Every other score stays as it was. Then change a result inside that new timeline, to see where it branches next.</p>';
@@ -639,7 +647,9 @@
     if (q.day && q.day >= start(g) && q.day <= now(g)) { var r = S.at(H[g], q.day); picks.unshift(['#/' + g + '/date/' + q.day, sw(r.team) + '<b>' + esc(nm(r.team)) + '</b>', 'held the shield on ' + date(q.day)]); }
     if (q.nations.length === 2) picks.unshift(['#/' + g + '/h2h/' + q.nations.join('/'), '<b>' + esc(q.nations.map(nm).join(' v ')) + '</b>', 'Head-to-head']);
     if (q.nations.length === 1 && !q.rest) picks.unshift(['#/' + g + '/nation/' + q.nations[0], sw(q.nations[0]) + '<b>' + esc(nm(q.nations[0])) + '</b>', 'Nation']);
-    finds(text, q, g).reverse().forEach(function (f) { picks.unshift([f.href, '<b>' + esc(f.title) + '</b>', esc(f.about)]); });
+    var fx = finds(text, q, g);
+    fx.filter(function (f) { return !f.low; }).reverse().forEach(function (f) { picks.unshift([f.href, '<b>' + esc(f.title) + '</b>', esc(f.about)]); });
+    fx.filter(function (f) { return f.low; }).slice(0, 3).forEach(function (f) { picks.push([f.href, '<b>' + esc(f.title) + '</b>', esc(f.about)]); });
     picks.push(['#/' + g + '/search/' + encodeURIComponent(text), 'Search for “' + esc(text) + '”', '']);
     sug.innerHTML = picks.map(function (p, i) { return '<a id="sg' + i + '" role="option" aria-selected="false" tabindex="-1" href="' + p[0] + '"><span>' + p[1] + '</span><span class="soft">' + p[2] + '</span></a>'; }).join('');
     sug.hidden = false; el('q').setAttribute('aria-expanded', 'true');

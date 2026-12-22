@@ -7,7 +7,7 @@ The shields were created by Dave Algie. Their official home is [raeburnandutrech
 - `tools/update.py` fetches pages edited on Wikipedia, rebuilds `site/data.js`, and puts the old data back if anything looks wrong.
 - `.github/workflows/publish.yml` runs that every morning, and hourly on Friday, Saturday and Sunday afternoons and evenings.
 
-Each run also looks up any new ground (`tools/places.py`), adds any new defeat of a nation by the Lions, the Barbarians,
+Each run also looks up any new ground (`tools/places.py`), adds any new match between a nation and the Lions, the Barbarians,
 an invitation side or a club (`tools/special.py`), and rewrites the calendars, the alerts feeds and the current-holder box (`tools/feeds.js`).
 
 ## Hiding features
@@ -38,8 +38,10 @@ at its town, with no link. To correct one, edit its line in `tools/places.json` 
 Team logos (`site/logos/`, 256 x 256 PNG) come from each team's Wikipedia infobox; `tools/logos.json` lists every file and its licence.
 Most are shown on Wikipedia as non-free logos, and all are trademarks of their unions: they are not covered by the CC BY-SA licence above.
 To take them off the site, add `'logos'` to the list in `site/features.js`.
-`site/special.js` lists every match against the British & Irish Lions, and the matches nations lost or drew against other sides that aren't nations, read by `tools/special.py` from
-Wikipedia's tour pages and its pages on the Lions and the Barbarians. The Beaten page shows those that came while that nation held the shield; the Lions page shows every Lions match, won or lost.
+`site/special.js` lists every match a nation played against a side that isn't a nation (the Lions, the Barbarians, invitation sides, clubs, provinces and counties), read by `tools/special.py` from
+Wikipedia's tour pages and its pages on the Lions and the Barbarians. The Beaten page shows the holders' defeats and draws; the Lions & clubs pages show every match, with a page for each side.
+Where a table gives only a score, its score order is taken from the tour's Tests (known from `site/data.js`); rows that can't be told are left out,
+and a match two sources give opposite results for is left out too.
 Each run adds new finds and keeps the old ones; to build it again from scratch, run `python3 tools/special.py --fresh`.
 A wrong date in a source page can be put right in the script's `FIX` list.
 The world map is drawn from [Natural Earth](https://www.naturalearthdata.com/) land (public domain) by `tools/world.py`.

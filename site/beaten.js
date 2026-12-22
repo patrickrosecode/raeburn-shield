@@ -49,7 +49,7 @@
     var all = list(g), st = { k: '' }, by = {};
     all.forEach(function (x) { by[x.k] = (by[x.k] || 0) + 1; });
     var most = {}; all.forEach(function (x) { most[x.t] = (most[x.t] || 0) + 1; }); var top = Object.keys(most).sort(function (a, b) { return most[b] - most[a]; })[0];
-    A.app.innerHTML = '<div class="wrap page"><h1>Beaten, but kept the shield</h1><p class="lede">The times the holders of the ' + A.SHIELDS[g].name + ' lost to, or drew with, the Lions, the Barbarians, an invitation side or a club. ' + WHY + '</p>' +
+    A.app.innerHTML = '<div class="wrap page"><h1>Beaten, but kept the shield</h1><p class="lede">The times the holders of the ' + A.SHIELDS[g].name + ' lost to, or drew with, the Lions, the Barbarians, an invitation side or a club. ' + WHY + (A.on('holders') ? ' <a href="#/' + g + '/holders">Every match the holders played against these sides, won or lost</a>' : '') + '</p>' +
       (all.length ? '<dl class="figs"><div><dt>Matches</dt><dd>' + all.length + '</dd></div>' + ORDER.filter(function (k) { return by[k]; }).map(function (k) { return '<div><dt>' + KIND[k] + '</dt><dd>' + by[k] + '</dd></div>'; }).join('') + (top ? '<div><dt>Most often</dt><dd>' + esc(nm(top)) + ', ' + most[top] + '</dd></div>' : '') + '</dl>' +
         '<div class="chips" role="group" aria-label="Kind of side"><button type="button" class="chip" data-k="" aria-pressed="true">All</button>' + ORDER.filter(function (k) { return by[k]; }).map(function (k) { return '<button type="button" class="chip" data-k="' + k + '" aria-pressed="false">' + KIND[k] + '</button>'; }).join('') + '</div><div id="blist"></div>' +
         '<p class="soft small">Found in Wikipedia’s pages on tours, the Lions and the Barbarians. Scores are the holders’ first. Older tours and smaller nations’ tours are less complete.</p>'
@@ -75,7 +75,7 @@
   // ---------- on each player's page: for the holders that lost, or for the side that beat them
   A.hook('player', function (g, args) {
     var id = +args[0]; if (!A.on('beaten') || !D.players[id]) return;
-    var l = list(g).filter(function (x) { return (x.mine.indexOf(id) > -1 || x.theirs.indexOf(id) > -1) && !(x.k === 'lions' && A.on('lions')); }); if (!l.length) return;
+    var l = list(g).filter(function (x) { return (x.mine.indexOf(id) > -1 || x.theirs.indexOf(id) > -1) && !A.on(x.k === 'lions' ? 'lions' : 'others'); }); if (!l.length) return;  // shown under the Lions or other teams instead
     var body = '<ul class="beatenlist">' + l.slice().reverse().map(function (x) {
       var mine = x.mine.indexOf(id) > -1, sc = x.s ? (mine ? x.s[0] + '–' + x.s[1] : x.s[1] + '–' + x.s[0]) : '';
       var line = mine ? 'Played for ' + esc(nm(x.t)) + ', the holders, when they ' + (x.r === 'D' ? 'drew ' + sc + ' with ' : 'lost ' + sc + ' to ') + esc(the(x.o))

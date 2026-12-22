@@ -287,7 +287,7 @@ td b { font-weight: 700; }
 .tr-date { grid-column: 2; padding-top: 1px; color: var(--soft); font-size: .875rem; white-space: nowrap; }
 .tr-evs { grid-column: 3; display: grid; gap: 7px; min-width: 0; }
 .tr-ev { display: flex; align-items: baseline; gap: 10px; margin: 0; line-height: 1.45; }
-.tr-tag { flex: none; min-width: 2.7em; padding: 0 4px; border: 1px solid var(--edge); border-radius: 3px; font-size: .75rem; font-weight: 600; line-height: 1.6; text-align: center; }
+.tr-tag { flex: none; min-width: 2.7em; white-space: nowrap; padding: 0 4px; border: 1px solid var(--edge); border-radius: 3px; font-size: .75rem; font-weight: 600; line-height: 1.6; text-align: center; }
 .tr-go { margin-left: 6px; font-size: .875rem; white-space: nowrap; }
 .tr-joins { color: var(--soft); }
 .tr-gap { padding: 12px 0; }
@@ -780,17 +780,29 @@ table.switches td { vertical-align: middle; }
 .beatenlist { list-style: none; padding: 0; margin: 0 0 12px; }
 .beatenlist li { display: flex; align-items: center; gap: 4px; padding: 10px 0; border-top: 1px solid var(--line); }
 .beaten .src, .lionst .src { margin-left: 6px; font-size: .85em; }
-.lions .tour { margin-top: 32px; }
-.lions .tour h2 { margin-bottom: 4px; }
-.lions .tour p { margin: 0 0 8px; max-width: 70ch; }
+.sidepage .tour { margin-top: 32px; }
+.sidepage .tour h2 { margin-bottom: 4px; }
+.sidepage .tour p { margin: 0 0 8px; max-width: 70ch; }
 .lionst { table-layout: fixed; min-width: 640px; }
 .lionst th:nth-child(1) { width: 15%; } .lionst th:nth-child(2) { width: 30%; } .lionst th:nth-child(3) { width: 9%; } .lionst th:nth-child(4) { width: 9%; }
-.lions #lcsv { margin-top: 24px; }
+.sidepage #scsv { margin-top: 24px; }
+.sidetabs { margin: 0 0 24px; }
+.sidetabs [aria-current=page] { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+.sidepage .tour + .tour { margin-top: 32px; }
+.sidepage .chips + .chips { margin-top: 8px; }
+.holderst th:nth-child(1) { width: 13%; } .holderst th:nth-child(2) { width: 20%; } .holderst th:nth-child(3) { width: 25%; } .holderst th:nth-child(4), .holderst th:nth-child(5) { width: 8%; }
+.sidelist td:first-child { font-weight: 600; }
 @media (max-width: 560px) {
   .lionst { min-width: 0; }
   .lionst th:nth-child(1) { width: 30%; } .lionst th:nth-child(2) { width: 40%; } .lionst th:nth-child(3), .lionst th:nth-child(4) { width: 15%; }
   .lionst th:nth-child(5), .lionst td:nth-child(5) { display: none; }
   .lionst .tag { display: none; }
+  .lionst.holderst th:nth-child(1) { width: 28%; } .lionst.holderst th:nth-child(2) { width: 24%; } .lionst.holderst th:nth-child(3) { width: 32%; } .lionst.holderst th:nth-child(4) { width: 16%; }
+  .holderst td.date { padding-right: 10px; } .holderst { font-size: .875rem; }
+  .lionst.holderst th:nth-child(6), .lionst.holderst td:nth-child(6) { display: none; }
+  .holderst tr.rW td.score { color: var(--good); } .holderst tr.rL td.score { color: var(--bad); }
+  .holderst .team { white-space: normal; } .holderst .emblem { display: none; } .holderst td { overflow-wrap: break-word; }
+  .clublist th:last-child, .clublist td:last-child, .clublist th:nth-child(4), .clublist td:nth-child(4) { display: none; }
   .lionst tr.held td:nth-child(2)::after { content: ' (holders)'; color: var(--soft); font-size: .85em; }
   .titled h1 { flex: 1 1 0; min-width: 8ch; }
 }

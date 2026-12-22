@@ -73,7 +73,7 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
     if (w > 1000) await shot('whatif-branch', 2600); else await shot('phone-whatif-branch', 2600);
   }
   await size(1280, 860); await go('#/m/whatif/m-2026-11-07-SCO-NZL/SCO/m-2026-11-29-SCO-ARG/SCO');
-  ok(await js("[...document.querySelectorAll('.holders li')].map(e=>e.textContent).join()") === 'Real lifeIreland,Branch AArgentina,Branch BScotland', 'each timeline says who holds it today: ' + await js("[...document.querySelectorAll('.holders li')].map(e=>e.textContent).join(', ')"));
+  ok(await js("[...document.querySelectorAll('.holders li')].map(e=>e.textContent).join()") === 'What really happenedIreland,After your first changeArgentina,After your second changeScotland', 'each timeline says who holds it today: ' + await js("[...document.querySelectorAll('.holders li')].map(e=>e.textContent).join(', ')"));
   await go('#/m/whatif/m-2026-11-07-SCO-NZL/SCO/m-1999-10-14-XXX-YYY/SCO'); ok(await js("document.querySelectorAll('.holders li').length") === 2, 'a change that does not fit is left off');
   // player lookup by typing, then open the first result
   await go('#/m/players'); await js("(()=>{const e=document.querySelector('#pq');e.value='sexton';e.dispatchEvent(new Event('input'))})()"); const first = await js("document.querySelector('#plist td a').textContent"); ok(/Sexton/.test(first), 'player search finds ' + first); await js("document.querySelector('#plist td a').click()"); await until("/Sexton/.test(document.querySelector('h1').textContent)"); await shot('player', 1500);

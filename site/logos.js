@@ -3,6 +3,7 @@
 window.ShieldLogos = {
  "m": {
   "ARG": "logos/ARG.png",
+  "BAR": "logos/BAR.png",
   "BIL": "logos/BIL.png",
   "AUS": "logos/AUS.png",
   "CAN": "logos/CAN.png",
