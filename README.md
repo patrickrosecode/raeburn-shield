@@ -8,12 +8,20 @@ The shields were created by Dave Algie. Their official home is [raeburnandutrech
 - `.github/workflows/publish.yml` runs that every morning, and hourly on Friday, Saturday and Sunday afternoons and evenings.
 
 Each run also looks up any new ground (`tools/places.py`), adds any new match between a nation and the Lions, the Barbarians,
-an invitation side or a club (`tools/special.py`), and rewrites the calendars, the alerts feeds and the current-holder box (`tools/feeds.js`).
+an invitation side or a club (`tools/special.py`), and rewrites the calendars, the alerts feeds, the current-holder box and the widgets' data (`tools/feeds.js`).
 When either shield changes hands it also redraws `site/preview.png`, the picture WhatsApp, X and others show when someone shares a link (`tools/preview.js`, which needs Chrome).
 Kick-off times come from the match boxes on Wikipedia, with their time zone, so the home page shows the next defence at the visitor's own time.
 
 Add a result has no menu entry: it is at `#/m/admin`, and only changes the browser it is used in.
 If the site moves to its own domain, change the addresses in the `og:url` and `og:image` lines of `site/index.html`.
+
+## Widgets for other sites
+
+`site/widgets/` holds parts of the site that another website can show in a frame: the date dial, today's holder, the next defence,
+the latest shield matches, on this day, a birthday lookup and every holder. `site/widgets/index.html` (not linked from the site) shows
+each one with its code to copy, for either shield, in the site's colours or others. They read `site/widgets/data.js`, which
+`tools/feeds.js` rewrites on every update, so they stay current. The date dial uses `site/dial.js`; its look is copied into
+`site/widgets/dial.css`, so a change to the dial's look in `site/style.css` goes there too.
 
 ## Hiding features
 

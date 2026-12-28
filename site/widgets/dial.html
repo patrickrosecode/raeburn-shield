@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-era="n">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Who held the shield on any date</title>
+<link rel="stylesheet" href="w.css">
+<link rel="stylesheet" href="dial.css">
+<style>
+  html, body { height: 100%; overflow: hidden; }
+  body { display: grid; grid-template-areas: 'say' 'dial' 'foot'; grid-template-rows: auto minmax(0, 1fr) auto; gap: 12px; }
+  .say { grid-area: say; }
+  .top { display: flex; align-items: center; gap: 12px; }
+  .top .badge { font-size: clamp(34px, 9vw, 52px); }
+  h1 { font-size: clamp(2.25rem, 11vw, 4rem); line-height: .9; }
+  #when { margin: 6px 0 2px; font-weight: 600; }
+  #how { margin: 0; color: var(--soft); min-height: 3em; }
+  .dialbox { grid-area: dial; display: grid; place-items: center; min-height: 0; }
+  #dial { width: var(--size, 100%); }
+  .foot { grid-area: foot; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+  .foot .credit { margin: 0; }
+  #today[hidden] { display: none; }
+  body.wide { grid-template-areas: 'say dial' 'foot dial'; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: minmax(0, 1fr) auto; column-gap: 28px; }
+  body.wide .say { align-self: center; }
+</style>
+</head>
+<body>
+<div class="say">
+  <div class="top"><span id="badge"></span><h1 id="who"></h1></div>
+  <p id="when"></p>
+  <p id="how"></p>
+</div>
+<div class="dialbox"><div id="dial"></div></div>
+<div class="foot"><button class="btn" type="button" id="today" hidden>Back to today</button><p class="credit" id="credit"></p></div>
+<p class="sr" aria-live="polite" id="live" style="position:absolute;left:-9999px"></p>
+<script src="data.js"></script>
+<script src="w.js"></script>
+<script src="../dial.js"></script>
+<script>
+{
+  const X = ShieldWidget, S = X.S, el = X.el, last = X.today(), y0 = S.first.slice(0, 4);
+  function paint(d, settled) {
+    const r = X.at(d), now = d === last;
+    el('badge').innerHTML = X.badge(r.team);
+    el('who').textContent = X.nm(r.team);
+    el('when').textContent = (now ? 'Hold' : 'Held') + ' the ' + S.name + ' ' + (now ? 'today, ' : 'on ') + X.date(d, 'full') + '.';
+    el('how').innerHTML = X.story(r) + ' Day ' + X.num(X.days(r.from, d) + 1) + ' of reign ' + r.n + '.';
+    el('today').hidden = now;
+    if (settled) el('live').textContent = X.date(d) + ': ' + X.nm(r.team) + ' held the shield.';
+  }
+  const dial = ShieldDial(el('dial'), {
+    women: X.g === 'w', title: 'The ' + S.name + ', lineal champions since ' + y0, first: S.first, last: last,
+    reigns: X.R.map(r => ({ team: r.team, from: r.from, to: r.to })), kit: X.kit, ink: X.inkOn, name: X.nm, logo: X.logo, change: paint,
+    holder: d => { const r = X.at(d); return { team: r.team, day: 'day ' + X.num(X.days(r.from, d) + 1) }; }
+  });
+  const want = X.P.get('date');
+  dial.set(/^\d{4}-\d\d-\d\d$/.test(want || '') && want >= S.first && want <= last ? want : last, true);
+  el('today').onclick = () => dial.set(last);
+  X.credit(el('credit'));
+  // the dial takes all the room the frame has left: beside the words when the frame is wide, under them when it is not
+  function size() {
+    const wide = innerWidth >= 720 && innerWidth > innerHeight * 1.15; document.body.classList.toggle('wide', wide);
+    const box = document.querySelector('.dialbox'); el('dial').style.setProperty('--size', '0px');
+    const room = wide ? Math.min(innerHeight - 52, innerWidth * .56) : Math.min(box.clientWidth, box.clientHeight);
+    el('dial').style.setProperty('--size', Math.max(220, Math.floor(room)) + 'px'); dial.fit();
+  }
+  const ro = new ResizeObserver(size); ro.observe(document.body);
+  if (document.fonts) document.fonts.ready.then(size);
+}
+</script>
+</body>
+</html>

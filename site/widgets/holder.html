@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Who holds the shield</title>
+<link rel="stylesheet" href="w.css">
+<style>
+  .top { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  .top .badge { font-size: clamp(40px, 12vw, 64px); }
+  h1 { font-size: clamp(2.5rem, 13vw, 4.5rem); line-height: .9; }
+  .lead { font-weight: 600; margin-bottom: 4px; }
+  .next { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px; }
+  .next b { display: block; }
+</style>
+</head>
+<body>
+<div class="top"><span id="badge"></span><h1 id="who"></h1></div>
+<p class="lead" id="lead"></p>
+<p class="soft" id="how"></p>
+<div class="next" id="next"></div>
+<p class="credit" id="credit"></p>
+<script src="data.js"></script>
+<script src="w.js"></script>
+<script>
+{
+  const X = ShieldWidget, S = X.S, el = X.el, t = X.today(), r = X.R[X.R.length - 1], nx = S.next[0];
+  el('badge').innerHTML = X.badge(r.team); el('who').textContent = X.nm(r.team);
+  el('lead').textContent = 'Hold the ' + S.name + ', and have done for ' + X.span(r.from, t) + '.';
+  el('how').innerHTML = X.story(r) + (r.defences ? ' Defended ' + X.plural(r.defences, 'time') + ' since.' : '');
+  if (nx) { const left = X.days(X.local(), nx[0]); el('next').innerHTML = '<b>Next defence: ' + X.esc(X.nm(nx[1]) + ' v ' + X.nm(nx[2])) + '</b><span class="soft">' + X.date(nx[0], 'full') + (nx[3] ? ', ' + X.esc(nx[3]) : '') + '. ' + (left <= 0 ? 'Today.' : left === 1 ? 'Tomorrow.' : 'In ' + X.plural(left, 'day') + '.') + '</span>'; }
+  else el('next').textContent = 'No defence is listed yet.';
+  X.credit(el('credit'));
+}
+</script>
+</body>
+</html>

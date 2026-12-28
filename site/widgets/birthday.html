@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Who held the shield on your birthday</title>
+<link rel="stylesheet" href="w.css">
+<style>
+  label { display: grid; gap: 6px; font-weight: 600; margin-bottom: 16px; max-width: 22em; }
+  .top { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+  .top .badge { font-size: clamp(36px, 10vw, 52px); }
+  #who { font-size: clamp(2.25rem, 11vw, 3.75rem); line-height: .9; }
+  #what { font-weight: 600; }
+</style>
+</head>
+<body>
+<label for="d"><span>Who held the <span id="sn"></span> on your birthday?</span><input class="field" type="date" id="d"></label>
+<div id="out" aria-live="polite"><div class="top"><span id="badge"></span><p class="big" id="who"></p></div><p id="what"></p><p class="soft" id="how"></p></div>
+<p class="credit" id="credit"></p>
+<script src="data.js"></script>
+<script src="w.js"></script>
+<script>
+{
+  const X = ShieldWidget, S = X.S, el = X.el, last = X.today(), input = el('d');
+  el('sn').textContent = S.name; input.min = S.first; input.max = last;
+  function show() {
+    const d = input.value; if (!d || d < S.first || d > last) { el('what').textContent = 'Pick a date between ' + X.date(S.first) + ' and today.'; el('who').textContent = ''; el('badge').innerHTML = ''; el('how').textContent = ''; return; }
+    const r = X.at(d), end = r.to || last;
+    el('badge').innerHTML = X.badge(r.team); el('who').textContent = X.nm(r.team);
+    el('what').textContent = (r.to ? 'Held' : 'Hold') + ' the ' + S.name + ' on ' + X.date(d, 'full') + ', day ' + X.num(X.days(r.from, d) + 1) + ' of reign ' + r.n + '.';
+    el('how').innerHTML = X.story(r) + ' ' + (r.to ? 'They kept it for ' + X.span(r.from, end) + (r.defences ? ' and ' + X.plural(r.defences, 'defence') : '') + '.' : 'They still hold it.');
+  }
+  input.value = (+last.slice(0, 4) - 30) + last.slice(4).replace('-02-29', '-02-28'); // a sample date to start with
+  input.addEventListener('change', show); input.addEventListener('input', show); show();
+  X.credit(el('credit'));
+}
+</script>
+</body>
+</html>

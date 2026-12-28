@@ -1,0 +1,53 @@
+/* The date dial, as on the site's home page: these rules are copied from ../style.css (the dial and the Utrecht Shield's dial), so the dial looks the same wherever it is shown. */
+:root { --rim: #94592f; --face: #f4f4f1; --mark: #23282b; --lens: #15191c; --lens-ink: #ffffff; --carve: #f3dfc3; --hi: rgba(255, 226, 184, .55); --lo: rgba(20, 8, 0, .6); --focus: #1d5fd1; --heavy: 800; }
+.dial { --display: 'Big Shoulders Display', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif; } /* the dial keeps its own lettering, whatever the widget's fonts */
+.dial { position: relative; width: 100%; aspect-ratio: 1; border-radius: 50%; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; filter: drop-shadow(0 16px 22px rgba(0, 0, 0, .34)); }
+.dial[data-held] { cursor: grabbing; }
+.dial .l { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.dial .ry, .dial .rm, .dial .rd { will-change: transform; }
+.dial text { text-anchor: middle; fill: var(--mark); font-family: var(--display); font-variant-numeric: tabular-nums; }
+.face { fill: var(--face); }
+.hold { fill: var(--a); stroke: var(--rim); stroke-width: .6; }
+.yl { font-size: 15px; text-anchor: start !important; }
+.yl.bold { font-weight: 700; }
+.dec { font-size: 30px; font-weight: 700; font-stretch: 84%; }
+.dec.big { display: none; }
+.ml { font-size: 29px; font-weight: 600; font-stretch: 84%; }
+.ml.brief { display: none; }
+.dl { font-size: 23px; font-weight: 500; font-stretch: 80%; }
+.tick { stroke: var(--mark); stroke-width: 1.5; opacity: .35; }
+.wood { fill: none; stroke: var(--rim); }
+.woods { filter: url(#oak); }
+.hi, .lo { fill: none; stroke-width: 3; }
+.hi { stroke: var(--hi); }
+.lo { stroke: var(--lo); }
+.carve { font-size: 16.5px !important; letter-spacing: .05em; fill: var(--carve) !important; font-weight: 500; }
+.core { stroke: rgba(0, 0, 0, .25); stroke-width: 1; }
+.core2 { fill: none; stroke-width: 5; }
+.cn { font-weight: var(--heavy); font-stretch: 72%; }
+.cs { font-size: 23px; }
+.crest circle { fill: #fff; stroke: rgba(0, 0, 0, .25); stroke-width: 1; } /* the holder's logo sits on a white badge */
+.lens { outline: none; }
+.lens rect { fill: var(--lens); stroke: var(--face); stroke-width: 4; }
+.lens text { fill: var(--lens-ink); font-weight: 700; font-stretch: 84%; font-size: 37px; }
+.lens[data-ring=y] text { font-size: 55px; font-weight: 800; font-stretch: 76%; }
+.lens[data-ring=d] text { font-size: 44px; }
+.lens .pin { fill: var(--lens); stroke: var(--face); stroke-width: 3; }
+.lens:focus-visible rect { stroke: var(--focus); stroke-width: 9; }
+.dial[data-over=y] .lens[data-ring=y] rect, .dial[data-over=m] .lens[data-ring=m] rect, .dial[data-over=d] .lens[data-ring=d] rect, .dial[data-held=y] .lens[data-ring=y] rect, .dial[data-held=m] .lens[data-ring=m] rect, .dial[data-held=d] .lens[data-ring=d] rect { stroke: var(--rim); stroke-width: 7; }
+.dial.tiny .yl:not(.w), .dial.tiny .carve, .dial.tiny .dec { display: none; }
+.dial.tiny .dec.big { display: inline; font-size: 42px; }
+.dial.tiny .ml.long { display: none; }
+.dial.tiny .ml.brief { display: inline; font-size: 40px; }
+.dial.tiny .dl { font-size: 25px; }
+/* Big Shoulders is light at small sizes, so in the modern look the dial's labels take the holder's heavy weight */
+[data-era=n] .dial text, [data-era=n] .utrecht .yl.w { font-weight: var(--heavy); }
+[data-era=n] .dial .yl.bold { font-weight: 900; }
+[data-era=n] .carve { letter-spacing: .08em; }
+/* the Utrecht Shield: paler French oak, with round plaques */
+.utrecht { --rim: #a9743a; --face: #c08d4f; --carve: #2c1806; --hi: rgba(255, 240, 210, .6); --lo: rgba(70, 35, 5, .5); --mark: #221a12; }
+.utrecht .plaque { fill: #f7f7f4; stroke: rgba(60, 30, 5, .4); stroke-width: 1.5; }
+.utrecht .yl.w { font-size: 20px; text-anchor: middle !important; font-weight: 600; font-stretch: 76%; }
+.utrecht .ml { font-size: 31px; }
+.utrecht .tick { display: none; }
+.utrecht .lens rect { stroke: #f7f7f4; }

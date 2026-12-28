@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The next shield match</title>
+<link rel="stylesheet" href="w.css">
+<style>
+  .eyebrow { font-weight: 600; margin-bottom: 10px; }
+  .match { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px; text-align: center; }
+  .side { display: grid; justify-items: center; gap: 6px; }
+  .side .badge { font-size: clamp(38px, 11vw, 56px); }
+  .side .big { font-size: clamp(1.5rem, 7vw, 2.4rem); }
+  .holder { font-size: 13px; font-weight: 700; color: var(--soft); }
+  .v { font-family: var(--display); font-weight: 800; font-size: 1.5rem; color: var(--soft); }
+  .when { text-align: center; margin: 10px 0 4px; line-height: 1.4; }
+  .count { text-align: center; font-family: var(--display); font-weight: 800; font-size: clamp(1.75rem, 7vw, 2.5rem); line-height: 1; margin: 4px 0 10px; }
+  .then { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
+</style>
+</head>
+<body>
+<div id="box"></div>
+<p class="credit" id="credit"></p>
+<script src="data.js"></script>
+<script src="w.js"></script>
+<script>
+{
+  const X = ShieldWidget, S = X.S, el = X.el, h = X.R[X.R.length - 1].team, nx = S.next[0], esc = X.esc;
+  function kick(f) { // kick-off in UK time, when it is known
+    if (!f[4]) return ''; const t = new Date(f[0] + 'T' + f[4]); if (isNaN(t)) return '';
+    return ', ' + t.toLocaleTimeString('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit', timeZoneName: 'short' });
+  }
+  if (!nx) el('box').innerHTML = '<p class="eyebrow">Next defence of the ' + S.name + '</p><p>' + esc(X.nm(h)) + ' hold the shield. No match of theirs is listed yet.</p>';
+  else {
+    const other = nx[1] === h ? nx[2] : nx[1], left = X.days(X.local(), nx[0]), side = t => '<div class="side">' + X.badge(t) + '<span class="big">' + esc(X.nm(t)) + '</span><span class="holder">' + (t === h ? 'Holders' : 'Challengers') + '</span></div>';
+    const later = S.next.slice(1).filter(f => f[5] === 'if').slice(0, 2);
+    el('box').innerHTML = '<p class="eyebrow">Next defence of the ' + S.name + '</p><div class="match">' + side(nx[1]) + '<span class="v">v</span>' + side(nx[2]) + '</div>' +
+      '<p class="when">' + X.date(nx[0], 'full') + kick(nx) + (nx[3] ? '<br><span class="soft">' + esc(nx[3]) + '</span>' : '') + '</p>' +
+      '<p class="count">' + (left <= 0 ? 'Today' : left === 1 ? 'Tomorrow' : 'In ' + X.plural(left, 'day')) + '</p>' +
+      '<p>If ' + esc(X.nm(other)) + ' win, they take the shield. A win or a draw keeps it with ' + esc(X.nm(h)) + '.</p>' +
+      (later.length ? '<div class="then soft">If ' + esc(X.nm(h)) + ' keep it, they defend it next ' + later.map(f => 'against ' + esc(X.nm(f[1] === h ? f[2] : f[1])) + ' on ' + X.date(f[0])).join(', then ') + '.</div>' : '');
+  }
+  X.credit(el('credit'));
+}
+</script>
+</body>
+</html>

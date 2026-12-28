@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Every holder of the shield</title>
+<link rel="stylesheet" href="w.css">
+<style>
+  h2 { margin-bottom: 2px; }
+  .rows li { grid-template-columns: 3.2em minmax(0, 1fr) auto; align-items: center; }
+  .rows .no { font-family: var(--display); font-weight: 800; font-size: 1.25rem; color: var(--soft); }
+  .rows .t { font-weight: 700; }
+  .rows .len { text-align: right; font-size: 15px; }
+  .rows .when { grid-column: 2 / -1; font-size: 14px; color: var(--soft); }
+  .rows li.now { background: color-mix(in srgb, var(--accent) 12%, var(--bg)); }
+</style>
+</head>
+<body>
+<h2 id="h"></h2>
+<p class="soft" id="sub"></p>
+<ul class="rows" id="list"></ul>
+<p class="credit" id="credit"></p>
+<script src="data.js"></script>
+<script src="w.js"></script>
+<script>
+{
+  const X = ShieldWidget, S = X.S, el = X.el, esc = X.esc, t = X.today(), list = X.R.slice();
+  if (X.P.get('order') !== 'old') list.reverse();
+  el('h').textContent = 'Every holder of the ' + S.name;
+  el('sub').textContent = X.R.length + ' reigns since ' + X.date(S.first) + '.';
+  el('list').innerHTML = list.map(r => '<li' + (r.to ? '' : ' class="now"') + '><span class="no num">' + r.n + '</span><span class="team t">' + X.badge(r.team) + esc(X.nm(r.team)) + '</span><span class="len num">' + X.span(r.from, r.to || t) + '</span><span class="when">' + X.date(r.from, 'short') + ' to ' + (r.to ? X.date(r.to, 'short') : 'today') + (r.defences ? ', ' + X.plural(r.defences, 'defence') : '') + '</span></li>').join('');
+  X.credit(el('credit'));
+}
+</script>
+</body>
+</html>

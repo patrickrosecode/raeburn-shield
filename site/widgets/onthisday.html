@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The shield on this day</title>
+<link rel="stylesheet" href="w.css">
+<style>
+  h1 { font-size: clamp(2rem, 9vw, 3rem); margin-bottom: 12px; }
+  .rows li { grid-template-columns: 4.2em minmax(0, 1fr); align-items: center; }
+  .rows .soft { grid-column: 2; font-size: 15px; }
+  section + section { margin-top: 18px; }
+</style>
+</head>
+<body>
+<h1 id="h"></h1>
+<div id="box"></div>
+<p class="credit" id="credit"></p>
+<script src="data.js"></script>
+<script src="w.js"></script>
+<script>
+{
+  const X = ShieldWidget, S = X.S, el = X.el, t = X.local(), md = t.slice(5), y = +t.slice(0, 4), esc = X.esc;
+  el('h').textContent = 'On this day, ' + X.date(t, 'day');
+  const played = X.M.filter(m => m.date.slice(5) === md && m.date < t).reverse();
+  let html = '';
+  if (played.length) html += '<section><h2>' + S.name + ' matches played</h2><ul class="rows">' + played.slice(0, 4).map(m => '<li><span class="yr">' + m.date.slice(0, 4) + '</span><span>' + esc(X.nm(m.home)) + ' ' + X.score(m) + ' ' + esc(X.nm(m.away)) + '</span><span class="soft">' + esc(X.outcome(m)) + (m.venue ? ', ' + esc(m.venue) : '') + '</span></li>').join('') + '</ul></section>';
+  const back = [10, 25, 50, 100, 150].map(n => y - n).filter(v => v + '-' + md >= S.first);
+  html += '<section><h2>Who held the ' + S.name + '</h2><ul class="rows">' + back.map(v => { const r = X.at(v + '-' + md); return '<li><span class="yr">' + v + '</span><span class="team">' + X.badge(r.team) + esc(X.nm(r.team)) + '</span><span class="soft">' + (y - v) + ' years ago, in reign ' + r.n + ' of ' + X.R.length + '</span></li>'; }).join('') + '</ul></section>';
+  el('box').innerHTML = html;
+  X.credit(el('credit'));
+}
+</script>
+</body>
+</html>

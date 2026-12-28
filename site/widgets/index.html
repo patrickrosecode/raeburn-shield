@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shield widgets</title>
+<link rel="icon" href="../favicon.svg">
+<style>
+  @font-face { font-family: 'Public Sans'; src: url(../fonts/public-sans-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: 'Big Shoulders Display'; src: url(../fonts/big-shoulders-display-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+  :root { --ground: #f6f7f5; --panel: #ffffff; --ink: #15191c; --soft: #566069; --line: #d9deda; --gold: #d4a93e; --link: #7d5500; --focus: #1d5fd1; color-scheme: light; }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 16px/1.55 'Public Sans', 'Helvetica Neue', Arial, sans-serif; overflow-x: clip; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 max(20px, env(safe-area-inset-left)); }
+  header { background: #15191c; color: #fff; border-bottom: 4px solid var(--gold); padding: 36px 0 30px; }
+  header .mark { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; color: var(--gold); font-weight: 600; }
+  header svg { width: 30px; height: 33px; }
+  h1, h2 { font-family: 'Big Shoulders Display', 'Arial Narrow', sans-serif; font-weight: 800; line-height: 1.02; margin: 0; }
+  h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); }
+  h2 { font-size: 2rem; }
+  header p { max-width: 62ch; font-size: 1.125rem; color: #d6dcdf; margin: 12px 0 0; }
+  a { color: var(--link); }
+  header a { color: #fff; }
+  .pick { background: var(--panel); border-bottom: 1px solid var(--line); padding: 18px 0; }
+  .pick .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: end; }
+  fieldset { border: 0; margin: 0; padding: 0; }
+  legend, .lab { font-weight: 700; font-size: .9375rem; margin-bottom: 6px; padding: 0; }
+  .seg { display: flex; flex-wrap: wrap; gap: 6px; }
+  .seg button { font: 600 15px 'Public Sans', sans-serif; min-height: 44px; padding: 0 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+  .seg button[aria-pressed=true] { background: #15191c; color: #fff; border-color: #15191c; }
+  .sw { width: 18px; height: 18px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .25); flex: none; }
+  .own { display: flex; flex-wrap: wrap; gap: 10px 16px; }
+  .own label { display: grid; gap: 4px; font-size: .9375rem; font-weight: 600; }
+  .own input[type=color] { width: 64px; height: 44px; padding: 2px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+  .own input[type=text] { font: 16px 'Public Sans', sans-serif; height: 44px; padding: 0 10px; border: 1px solid var(--line); border-radius: 6px; width: 11em; }
+  .own[hidden] { display: none; }
+  main { padding: 12px 0 40px; }
+  .w { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 20px 40px; padding: 36px 0; border-bottom: 1px solid var(--line); align-items: start; }
+  .w .about p { max-width: 52ch; margin: 8px 0 14px; }
+  .w .frame { background: repeating-linear-gradient(135deg, #eceeeb 0 10px, #f3f4f2 10px 20px); border: 1px solid var(--line); border-radius: 8px; padding: 14px; display: grid; justify-items: center; }
+  .w iframe { width: 100%; border: 0; display: block; background: transparent; }
+  pre { margin: 0; background: #15191c; color: #e9ecee; border-radius: 8px; padding: 14px; font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .copy { font: 600 15px 'Public Sans', sans-serif; min-height: 44px; padding: 0 18px; margin-top: 10px; border-radius: 6px; border: 0; background: var(--gold); color: #15191c; cursor: pointer; }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .how { padding: 36px 0 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 40px; }
+  .how ol { padding-left: 1.3em; margin: 10px 0 0; }
+  .how li { margin-bottom: 8px; }
+  .how p { margin: 10px 0 0; max-width: 60ch; }
+  @media (max-width: 860px) { .w, .how { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="mark"><svg viewBox="0 0 40 44" aria-hidden="true"><path d="M20 1.5 37.5 6.6V21c0 11.2-7.6 17.9-17.5 21.5C10.1 38.9 2.5 32.2 2.5 21V6.6z" fill="currentColor"/></svg>Raeburn and Utrecht Shields</div>
+  <h1>Shield widgets</h1>
+  <p>Parts of the <a href="../">shield site</a> that any website can show. Each one sits in its own frame, takes the colours and fonts picked below, and updates itself every morning from the same results as the site. Nothing needs installing: copy a widget’s code into a page.</p>
+</div></header>
+<div class="pick"><div class="wrap">
+  <fieldset><legend>Shield</legend><div class="seg" id="shield"><button type="button" data-g="m" aria-pressed="true">Raeburn Shield</button><button type="button" data-g="w" aria-pressed="false">Utrecht Shield</button></div></fieldset>
+  <fieldset><legend>Colours and fonts</legend><div class="seg" id="style"></div></fieldset>
+  <div class="own" id="own" hidden>
+    <label>Background<input type="color" id="cbg" value="#ffffff"></label>
+    <label>Text<input type="color" id="cink" value="#15191c"></label>
+    <label>Accent<input type="color" id="cacc" value="#7d5500"></label>
+    <label>Heading font<input type="text" id="chead" placeholder="Google font, e.g. Oswald" spellcheck="false"></label>
+    <label>Text font<input type="text" id="cfont" placeholder="Google font, e.g. Lato" spellcheck="false"></label>
+  </div>
+</div></div>
+<main><div class="wrap">
+  <div id="list"></div>
+  <section class="how">
+    <div><h2>Adding one to a Squarespace page</h2>
+      <ol><li>Open the page in the editor and add a block where the widget should go. Choose Code.</li>
+        <li>Paste the widget’s code into the block and save.</li>
+        <li>To change its size, change the width and height in the code. Every widget fits whatever width it is given.</li></ol>
+      <p>Squarespace shows frames in a Code block on its Core plan and higher. On the Basic plan, try an Embed block with the code pasted in as a code snippet.</p></div>
+    <div><h2>Where the results come from</h2>
+      <p>The history is worked out from Test results on Wikipedia, under its CC BY-SA 4.0 licence, so each widget carries a small line saying so. The widgets live with the shield site, so they change when it does: a new result shows up the morning after, and within the hour on match weekends.</p>
+      <p>Add <code>&amp;link=0</code> to a widget’s address to leave out its link to the full history.</p></div>
+  </section>
+</div></main>
+<script>
+{
+  const BASE = 'https://patrickrosecode.github.io/raeburn-shield/widgets/';
+  const WIDGETS = [
+    ['dial', 'The shield dial', 'who held it on any date', 'Turn the rings to any date and see who held the shield that day, how they won it and how long they kept it. In a frame wider than it is tall, the words sit beside the dial.', 760, 620],
+    ['holder', 'Who holds it now', 'who holds it now', 'Today’s holders with their emblem, how they won the shield, how long they have held it and their next defence.', 360, 520],
+    ['next', 'Next defence', 'the next defence', 'The next shield match, with a countdown, what a win or a draw would mean, and who the holders face after that.', 520, 520],
+    ['results', 'Latest shield matches', 'the latest shield matches', 'The last five shield matches and what each did to the shield. Add &n=10 to the address for ten.', 470, 560],
+    ['onthisday', 'On this day', 'on this day', 'Shield matches played on today’s date, and who held the shield on this day 10, 25, 50, 100 and 150 years ago. It changes every day.', 620, 560],
+    ['birthday', 'Who held it on your birthday', 'who held it on your birthday', 'Pick any date and see who held the shield, and how their reign began and ended.', 420, 560],
+    ['roll', 'Every holder', 'every holder', 'The roll of honour: every reign, newest first, with dates, length and defences. It scrolls inside its frame. Add &order=old to start with the first holders.', 620, 560]];
+  const STYLES = [
+    ['site', 'The shield site', {}, ['#ffffff', '#15191c', '#7d5500']],
+    ['dark', 'The shield site, dark', { bg: '15191c', ink: 'eef1f0', accent: 'd4a93e' }, ['#15191c', '#eef1f0', '#d4a93e']],
+    ['navy', 'Navy and orange', { bg: '0e1e51', ink: 'ffffff', accent: 'ec9d53', head: 'Manrope', font: 'Poppins' }, ['#0e1e51', '#ffffff', '#ec9d53']],
+    ['white', 'White, navy and orange', { bg: 'ffffff', ink: '0e1e51', accent: 'ec9d53', head: 'Manrope', font: 'Poppins' }, ['#ffffff', '#0e1e51', '#ec9d53']],
+    ['own', 'Your own', null, []]];
+  const $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  let g = 'm', style = 'site';
+  $('style').innerHTML = STYLES.map(s => '<button type="button" data-s="' + s[0] + '" aria-pressed="' + (s[0] === style) + '">' + s[3].map(c => '<span class="sw" style="background:' + c + '"></span>').slice(0, 1).join('') + s[1] + '</button>').join('');
+  $('list').innerHTML = WIDGETS.map(w => '<section class="w" id="' + w[0] + '"><div class="about"><h2>' + w[1] + '</h2><p>' + esc(w[3]) + '</p><pre><code id="code-' + w[0] + '"></code></pre><button class="copy" type="button" data-copy="' + w[0] + '">Copy the code</button></div>' +
+    '<div class="frame"><iframe id="f-' + w[0] + '" title="' + esc(w[1]) + ', preview" style="max-width:' + w[5] + 'px;height:' + w[4] + 'px" loading="lazy"></iframe></div></section>').join('');
+  function opts() {
+    const s = STYLES.find(x => x[0] === style), o = { g: g === 'w' ? 'w' : '' };
+    if (s[2]) Object.assign(o, s[2]);
+    else { o.bg = $('cbg').value.slice(1); o.ink = $('cink').value.slice(1); o.accent = $('cacc').value.slice(1); o.head = $('chead').value.trim(); o.font = $('cfont').value.trim(); }
+    return Object.keys(o).filter(k => o[k]).map(k => k + '=' + encodeURIComponent(o[k]).replace(/%20/g, '+')).join('&');
+  }
+  function draw() {
+    const q = opts(), name = g === 'w' ? 'Utrecht Shield' : 'Raeburn Shield';
+    document.querySelectorAll('#shield button').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === g));
+    document.querySelectorAll('#style button').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === style));
+    $('own').hidden = style !== 'own';
+    WIDGETS.forEach(w => {
+      const src = w[0] + '.html' + (q ? '?' + q : ''), f = $('f-' + w[0]);
+      if (f.getAttribute('src') !== src) f.setAttribute('src', src);
+      $('code-' + w[0]).textContent = '<iframe src="' + BASE + src + '" title="' + name + ': ' + w[2] + '" loading="lazy" style="width:100%;max-width:' + w[5] + 'px;height:' + w[4] + 'px;border:0"></iframe>';
+    });
+  }
+  $('shield').onclick = e => { const b = e.target.closest('button'); if (b) { g = b.dataset.g; draw(); } };
+  $('style').onclick = e => { const b = e.target.closest('button'); if (b) { style = b.dataset.s; draw(); } };
+  let t = 0; $('own').addEventListener('input', () => { clearTimeout(t); t = setTimeout(draw, 400); });
+  $('list').addEventListener('click', async e => {
+    const b = e.target.closest('[data-copy]'); if (!b) return; const text = $('code-' + b.dataset.copy).textContent;
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; } catch (err) { const r = document.createRange(); r.selectNodeContents($('code-' + b.dataset.copy)); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = 'Selected: press Ctrl+C or Cmd+C'; }
+    setTimeout(() => { b.textContent = 'Copy the code'; }, 2500);
+  });
+  draw();
+}
+</script>
+</body>
+</html>

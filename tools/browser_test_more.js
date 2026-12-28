@@ -212,5 +212,26 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
     await js("document.querySelector('#mpswitch .period').click()"); ok(await js("document.documentElement.dataset.era==='s'"), 'its switch dresses it for its time'); await shot('map-1905', 1200);
     await js("document.querySelector('#mpswitch .period').click()"); ok(await js("document.documentElement.dataset.era==='n'"), 'and back');
   } else console.log('skip the map: no grounds placed yet');
+  // the widgets other sites can show: the same history as the site, each fitting a phone-sized frame
+  await go('#/m'); const site = JSON.parse(await js("JSON.stringify({m: ShieldApp.H.m.reigns.length, w: ShieldApp.H.w.reigns.length, holder: ShieldApp.nm(ShieldApp.H.m.holder), wfirst: ShieldApp.nm(ShieldApp.H.w.reigns[0].team), y1905: ShieldApp.nm(ShieldApp.S.at(ShieldApp.H.m, '1905-12-16').team)})"));
+  const wurl = new URL('widgets/', url).href, open = async (p, w = 360, h = 640) => { await size(w, h); await send('Page.navigate', { url: wurl + p }); await until("document.readyState==='complete' && window.ShieldWidget", 8000); await new Promise(r => setTimeout(r, 300)); };
+  const fits = () => js("document.documentElement.scrollWidth <= innerWidth");
+  await open('dial.html'); ok(await js("ShieldWidgetData.m.reigns.length") === site.m && await js("ShieldWidgetData.w.reigns.length") === site.w, 'the widgets have the same ' + site.m + ' and ' + site.w + ' reigns as the site');
+  ok(await js("document.querySelector('#who').textContent") === site.holder && await js("!!document.querySelector('#dial.dial svg') && document.querySelector('#today').hidden") && await fits(), 'the dial widget opens on today’s holder, ' + site.holder);
+  await open('dial.html?date=1905-12-16'); ok(await js("document.querySelector('#who').textContent") === site.y1905 && await js("!document.querySelector('#today').hidden"), 'and on any date it is given: ' + site.y1905 + ' on 16 December 1905, with a way back to today');
+  await open('dial.html', 1000, 520); ok(await js("document.body.classList.contains('wide') && document.querySelector('#dial').getBoundingClientRect().bottom <= innerHeight"), 'in a wide frame the dial sits beside the words and fits the height');
+  await open('holder.html'); ok(await js("document.querySelector('#who').textContent") === site.holder && /Next defence|No defence/.test(await js("document.querySelector('#next').textContent")) && await fits(), 'the holder widget names ' + site.holder + ' and their next defence');
+  await open('next.html'); ok(/take the shield|No match/.test(await js("document.body.textContent")) && await fits(), 'the next-defence widget says what a win would do');
+  await open('results.html'); ok(await js("document.querySelectorAll('#list li').length") === 5 && await fits(), 'the results widget lists five matches');
+  await open('results.html?n=10'); ok(await js("document.querySelectorAll('#list li').length") === 10, 'or ten');
+  await open('onthisday.html'); ok(/On this day/.test(await js("document.querySelector('h1').textContent")) && await js("document.querySelectorAll('.rows li').length") >= 3 && await fits(), 'on this day lists who held it years ago');
+  await open('birthday.html'); await js("(()=>{const i=document.querySelector('#d'); i.value='1905-12-16'; i.dispatchEvent(new Event('change'))})()");
+  ok(await js("document.querySelector('#who').textContent") === site.y1905 && await fits(), 'the birthday widget finds the holder on any date');
+  await open('roll.html'); ok(await js("document.querySelectorAll('#list li').length") === site.m && await js("document.querySelector('#list li .t').textContent") === site.holder, 'the roll lists all ' + site.m + ' reigns, newest first');
+  await open('roll.html?g=w&order=old'); ok(await js("document.querySelectorAll('#list li').length") === site.w && await js("document.querySelector('#list li .t').textContent") === site.wfirst, 'and the Utrecht Shield’s, oldest first');
+  await open('holder.html?bg=0e1e51&ink=ffffff&accent=ec9d53'); ok(await js("getComputedStyle(document.body).backgroundColor") === 'rgb(14, 30, 81)' && await js("getComputedStyle(document.body).color") === 'rgb(255, 255, 255)', 'a widget takes its colours from its address');
+  await open('index.html', 1280, 860); ok(await js("document.querySelectorAll('.w iframe').length") === 7 && /widgets\/dial\.html"/.test(await js("document.querySelector('#code-dial').textContent")), 'the widget page shows all seven, each with its code');
+  await js("document.querySelector('[data-s=navy]').click(); document.querySelector('[data-g=w]').click()");
+  ok(/dial\.html\?g=w&bg=0e1e51&ink=ffffff&accent=ec9d53&head=Manrope&font=Poppins"/.test(await js("document.querySelector('#code-dial').textContent")), 'picking a shield and a style changes the code');
   ok(!errors.length, 'no console errors ' + errors.slice(0, 5).join(' | ')); clearTimeout(kill); chrome.kill(); process.exit(bad ? 1 : 0);
 })().catch(e => { console.log('ERROR', e.message); chrome.kill(); process.exit(1); });
