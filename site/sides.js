@@ -220,6 +220,7 @@
     var lede = name + ' played a nation ' + times(s.list.length) + ': won ' + t.w + ', drew ' + t.d + ' and lost ' + t.l + '.' +
       (beat.length ? ' They beat the holders ' + times(beat.length) + (beat.length <= 3 ? ' (' + beat.map(function (x) { return esc(nm(x.t)) + ', ' + date(x.d); }).join('; ') + ')' : '') + ', but the shield stayed where it was, because only a Test between two nations can move it.' : ' ' + WHY) +
       (A.on('wiki') && s.wiki ? ' <a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(s.wiki.replace(/ /g, '_')) + '">' + esc(s.name) + ' on Wikipedia</a>' : '');
+    A.trail = [['lions', 'Lions & clubs'], [K[s.k].path, K[s.k].tab]];
     return teamPage(g, args.slice(1), { kind: s.k, l: s.list, title: s.name, lede: lede, head: 'Score', whose: s.name + '’s', file: s.key, back: ' <a href="#/' + g + '/' + K[s.k].path + '">Every ' + (s.k === 'club' ? 'club and province' : 'invitation side') + '</a>' });
   }, 'lions');
 

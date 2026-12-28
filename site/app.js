@@ -53,7 +53,7 @@
     ['m', 'w'].forEach(function (g) {
       M[g] = Object.keys(by).map(function (k) { return by[k]; }).filter(function (m) { return m.g === g; }).sort(S.byDate);
       H[g] = S.run(M[g], D.start[g]); STEP[g] = {}; H[g].steps.forEach(function (s) { STEP[g][s.m.id] = s; }); PLAYERS[g] = null;
-      F[g] = D.fixtures.filter(function (f) { return f[1] === g && !by[g + '-' + f[0] + '-' + f[2] + '-' + f[3]]; }).map(function (f) { return { date: f[0], g: g, home: f[2], away: f[3], venue: D.venues[f[4]], comp: D.comps[f[5]], id: g + '-' + f[0] + '-' + f[2] + '-' + f[3] }; }).sort(S.byDate);
+      F[g] = D.fixtures.filter(function (f) { return f[1] === g && !by[g + '-' + f[0] + '-' + f[2] + '-' + f[3]]; }).map(function (f) { return { date: f[0], g: g, home: f[2], away: f[3], venue: D.venues[f[4]], comp: D.comps[f[5]], kick: f[6] || '', id: g + '-' + f[0] + '-' + f[2] + '-' + f[3] }; }).sort(S.byDate);
     });
     var n = el('notice'); n.hidden = !added.length;
     n.innerHTML = '<div class="wrap"><span>Showing ' + plural(added.length, 'result') + ' you added in this browser.</span><a href="#/' + cur.g + '/admin">Review</a><button type="button" id="undo">Remove ' + (added.length === 1 ? 'it' : 'them') + '</button></div>';
@@ -138,7 +138,7 @@
 
   // ---------- pages
   var pages = {};
-  function stop() { if (playing) { clearTimeout(playing.t); playing = null; var b = el('play'); if (b) b.textContent = 'Play'; } }
+  function stop() { if (playing) { clearTimeout(playing.t); playing = null; var b = el('play'); if (b) b.textContent = 'Play every reign'; } }
   function scorers(m, t, n) { // [{id|null, name, pts, tries}] for one side, best first
     var x = D.detail[m.id] || {}, i = m.home === t ? 0 : 1, by = {};
     ((x.e || [])[i] || []).forEach(function (r) { var p = by[r[0]] = by[r[0]] || { id: typeof r[0] === 'number' ? r[0] : null, name: typeof r[0] === 'number' ? D.players[r[0]][0] : r[0], pts: 0, tries: 0 }; p.pts += worth(m.date, r[1]) * r[2]; if (!r[1]) p.tries += r[2]; });
@@ -155,17 +155,32 @@
     }
     return '<div class="versus card">' + side(m.home) + '<div class="mid"><strong>' + outcome(s, g) + '</strong><span class="soft">' + date(m.date) + '</span><span class="soft">' + esc(m.comp) + '</span><a class="btn" href="#/' + g + '/match/' + m.id + '">' + (has ? 'Line-ups and player stats' : 'Match details') + '</a></div>' + side(m.away) + '</div>';
   }
+  // the holder's next match, at the visitor's own time when the match box gives the kick-off and its offset from UTC
+  function kickoff(f) {
+    var m = /^(\d\d:\d\d)([+-]\d\d:\d\d)?$/.exec(f.kick || ''); if (!m) return null;
+    if (!m[2]) return { local: m[1] };
+    var t = new Date(f.date + 'T' + m[1] + ':00' + m[2]), z = ''; if (isNaN(t)) return null;
+    try { z = (new Intl.DateTimeFormat('en-GB', { timeZoneName: 'short' }).formatToParts(t).filter(function (p) { return p.type === 'timeZoneName'; })[0] || {}).value || ''; } catch (e) { z = ''; }
+    return { at: t, time: pad(t.getHours()) + ':' + pad(t.getMinutes()), zone: z, day: t.getFullYear() + '-' + pad(t.getMonth() + 1) + '-' + pad(t.getDate()) };
+  }
+  function nextUp(g, nx, holder) {
+    if (!nx) return '<div class="nextup"><div class="wrap"><span class="nl">Next defence</span><span class="nm">Not arranged yet</span><span class="nw">' + esc(nm(holder)) + ' keep the shield until their next Test</span></div></div>';
+    var k = kickoff(nx), day = k && k.day || nx.date, left = S.days(local(), day), mins = k && k.at ? Math.round((k.at - Date.now()) / 60000) : null;
+    var when = date(day, 'full') + (k ? ', ' + (k.at ? k.time + (k.zone ? ' ' + k.zone : '') : k.local + ' local time') : '');
+    var count = mins !== null && mins <= 0 ? (mins > -120 ? 'Under way' : 'Result to come') : mins !== null && mins < 60 ? 'Kick-off in ' + plural(mins, 'minute') : mins !== null && mins < 1440 ? 'Kick-off in ' + plural(Math.round(mins / 60), 'hour') : left <= 0 ? 'Today' : left === 1 ? 'Tomorrow' : 'In ' + num(left) + ' days';
+    return '<div class="nextup"><div class="wrap"><span class="nl">Next defence</span><a class="nm" href="#/' + g + '/h2h/' + nx.home + '/' + nx.away + '">' + esc(nm(nx.home)) + ' v ' + esc(nm(nx.away)) + '</a><span class="nw">' + when + (nx.venue ? '<span class="nv">, ' + esc(nx.venue) + '</span>' : '') + '</span><span class="nc">' + count + '</span></div></div>';
+  }
   pages[''] = pages.date = function (g, args) {
     var first = start(g), last = now(g), y0 = +first.slice(0, 4), want = /^\d{4}-\d\d-\d\d$/.test(args[0] || '') ? args[0] : last, hist = H[g], steps = hist.steps;
     var long = hist.reigns.slice().sort(function (a, b) { return S.length(b, last) - S.length(a, last); })[0], most = hist.reigns.slice().sort(function (a, b) { return b.defences - a.defences; })[0];
     var nx = F[g].filter(function (f) { return f.home === hist.holder || f.away === hist.holder; })[0], days = nx && S.days(local(), nx.date), opp = nx && (nx.home === hist.holder ? nx.away : nx.home);
-    app.innerHTML = '<div class="hero" id="hero"><div class="flood" id="flood"></div><div class="wrap"><div class="say"><p class="when" id="when"></p><h1 class="who" id="who"></h1><p class="how" id="how"></p><p class="since" id="since"></p><p class="press" id="press"></p></div>' +
+    app.innerHTML = nextUp(g, nx, hist.holder) + '<div class="hero" id="hero"><div class="flood" id="flood"></div><div class="wrap"><div class="say"><p class="when" id="when"></p><h1 class="who" id="who"></h1><p class="how" id="how"></p><p class="since" id="since"></p><p class="press" id="press"></p></div>' +
       '<div class="dialbox">' + LOOK.around + '<div id="dial"></div><p class="hint">Twist or scroll the outer ring for years, the inner ring for months, and the centre for days.</p></div>' +
-      '<div class="controls"><button class="btn" type="button" id="prev">Previous holder</button><button class="btn" type="button" id="nextr">Next holder</button><button class="btn" type="button" id="play">Play</button><button class="btn" type="button" id="today">Today</button>' +
-      '<label class="born">Who held it the day you were born?<input class="field" type="date" id="born" min="' + first + '" max="' + last + '"></label><span id="pswitch"></span></div></div><p class="sr" aria-live="polite" id="live"></p></div>' +
+      '<div class="controls"><button class="btn" type="button" id="prev">Previous holder</button><button class="btn" type="button" id="nextr">Next holder</button><button class="btn" type="button" id="today">Back to today</button></div></div><p class="sr" aria-live="polite" id="live"></p></div>' +
+      '<div class="heroextra"><div class="wrap"><div class="tools"><button class="btn quiet" type="button" id="play">Play every reign</button><label class="born">Who held it the day you were born?<input class="field" type="date" id="born" min="' + first + '" max="' + last + '"></label><span id="pswitch"></span></div></div></div>' +
       '<div class="wrap"><section><div class="head"><h2 id="lasth">Latest shield match</h2><span class="soft" id="lastn"></span></div><div id="last"></div></section>' +
       '<section><div class="head"><h2>Every holder since ' + y0 + '</h2><span class="soft">Pick a bar to go to that reign</span></div>' + lanes(g) + '</section>' +
-      '<section class="two"><div><h2>Next on the line</h2>' + (nx ? '<p class="lede" style="margin-top:12px"><strong>' + esc(nm(nx.home)) + ' v ' + esc(nm(nx.away)) + '</strong><br>' + date(nx.date, 'full') + (nx.venue ? ', ' + esc(nx.venue) : '') + '</p><p>' + (days > 0 ? plural(days, 'day') + ' to go. ' : '') + 'If ' + esc(nm(opp)) + ' win, they take the shield. A draw keeps it with ' + esc(nm(hist.holder)) + '.</p><p><a href="#/' + g + '/next">How soon could your team win it?</a></p>' : '<p class="lede" style="margin-top:12px">No fixture is listed yet for ' + esc(nm(hist.holder)) + '.</p>') + '</div>' +
+      '<section class="two"><div><h2>Next on the line</h2>' + (nx ? '<p class="lede" style="margin-top:12px">If ' + esc(nm(opp)) + ' beat ' + esc(nm(hist.holder)) + ' on ' + date(nx.date) + ', they take the shield. A win or a draw keeps it with ' + esc(nm(hist.holder)) + '.</p><p><a href="#/' + g + '/next">How soon could your team win it?</a></p>' : '<p class="lede" style="margin-top:12px">No fixture is listed yet for ' + esc(nm(hist.holder)) + '.</p>') + '</div>' +
       '<div><h2>Records</h2><dl class="figs"><div><dt>Longest reign: ' + esc(nm(long.team)) + ', from ' + long.from.slice(0, 4) + '</dt><dd>' + span(long.from, long.to || last) + '</dd></div><div><dt>Most defences in a row: ' + esc(nm(most.team)) + ', from ' + most.from.slice(0, 4) + '</dt><dd>' + most.defences + '</dd></div></dl><p><a href="#/' + g + '/reigns">See all ' + hist.reigns.length + ' reigns in a table</a></p></div></section></div>';
     var root = el('hero'), flood = el('flood'), worn = null, wornAt = 0, waiting = 0, lastStep = null, shownSwitch = '';
     function wear(c, d) { // the holder's colour spreads out from the shield. Colour and look together change at most about three times a second
@@ -197,7 +212,7 @@
       var left = hist.reigns.length - r.n, seen = {}; hist.reigns.slice(r.n - 1).forEach(function (z) { seen[z.team] = 1; });
       el('since').textContent = 'Day ' + num(S.days(r.from, d) + 1) + ' of reign ' + r.n + '. ' + (today ? '' : left ? 'Since then it has changed hands ' + plural(left, 'time') + ' and ' + plural(Object.keys(seen).length, 'nation has', 'nations have') + ' held it.' : 'They still hold it.');
       el('mark').style.setProperty('--x', S.days(first, d) / S.days(first, last));
-      el('prev').disabled = r.n === 1; el('nextr').disabled = r.n === hist.reigns.length;
+      el('prev').disabled = r.n === 1; el('nextr').hidden = r.n === hist.reigns.length; el('today').hidden = today;
       var s = stepAt(d); if (s !== lastStep) { lastStep = s; el('last').innerHTML = matchCard(s, g); el('press').innerHTML = press(s, g); el('lasth').textContent = s === steps[steps.length - 1] ? 'Latest shield match' : 'Last shield match before this date'; }
       var sw = periodSwitch(d); if (sw !== shownSwitch) { shownSwitch = sw; el('pswitch').innerHTML = sw; }
       if (settled && !playing) { el('live').textContent = date(d) + ': ' + nm(c) + ' held the shield.'; history.replaceState(null, '', today ? '#/' + g : '#/' + g + '/date/' + d); }
@@ -628,12 +643,13 @@
     stop(); tip.hidden = true; if (cur.dial) cur.dial.stop(); cur.dial = cur.redress = cur.redraw = null; closeSuggest();
     var p = location.hash.replace(/^#\/?/, '').split('/').map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } }), g = p[0] === 'w' ? 'w' : 'm', page = pages[p[1] || ''] && on(NEEDS[p[1]]) ? p[1] || '' : '', og = g === 'm' ? 'w' : 'm';
     cur.g = g; cur.page = page; var here = PARENT[page] !== undefined ? PARENT[page] : page, keep = KEEP.indexOf(page) > -1 ? '/' + page : '';
-    el('brand').textContent = SHIELDS[g].name; el('brand').href = '#/' + g; el('aboutlink').href = '#/' + g + '/about';
+    el('brandname').textContent = SHIELDS[g].name; el('brandtag').textContent = (g === 'w' ? 'Women’s rugby’s' : 'Rugby union’s') + ' lineal world title'; el('brand').href = '#/' + g;
+    document.querySelectorAll('[data-to]').forEach(function (a) { a.href = '#/' + g + '/' + a.dataset.to; });
     el('switch').innerHTML = ['m', 'w'].map(function (k) { return '<a href="#/' + k + keep + '"' + (k === g ? ' aria-current="true"' : '') + '>' + SHIELDS[k].who + '</a>'; }).join('');
     el('nav').innerHTML = NAV.filter(function (n) { return on(n[2]); }).map(function (n) { return '<a href="#/' + g + (n[0] ? '/' + n[0] : '') + '"' + (n[0] === here ? ' aria-current="page"' : '') + '>' + n[1] + '</a>'; }).join('');
     if (page !== 'search') el('q').value = '';
     if (page !== '' && page !== 'date' && page !== 'match') dress(null);
-    var t = pages[page](g, p.slice(2)); (HOOKS[page] || []).forEach(function (f) { f(g, p.slice(2)); }); document.title = t + (page ? ' | ' + SHIELDS[g].name : ''); scrollTo(0, 0);
+    var t = pages[page](g, p.slice(2)); (HOOKS[page] || []).forEach(function (f) { f(g, p.slice(2)); }); (HOOKS['*'] || []).forEach(function (f) { f(g, page, p.slice(2), t); }); document.title = t + (page ? ' | ' + SHIELDS[g].name : ''); scrollTo(0, 0);
   }
   // ---------- suggestions as you type: players first, then nations and dates
   var sug = el('suggest'), picks = [], pick = -1;

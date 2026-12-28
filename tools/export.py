@@ -6,6 +6,27 @@ OUT = os.environ.get('SHIELD_OUT') or os.path.join(wiki.HERE, '..', 'site', 'dat
 
 DE = [(r'^WM-Qualifikation', 'World Cup qualifying'), (r'Weltmeisterschaft|^WM\b|World Cup \d{4}$', 'Rugby World Cup'), (r'Pacific Tri|Pacific Nations|Pacific Rim|Pacific Championship|Südpazifik', 'Pacific tournaments'), (r'Südamerika|Sudam|South America|Americas', 'South American / Americas Championship'),
       (r'FIRA|Europameister|Europapokal|Europe|European|EM\b', 'FIRA / European Championship'), (r'Asien|Asia', 'Asian championships'), (r'Afrika|Africa', 'African championships'), (r'Nations Cup', 'Nations Cup'), (r'Churchill', 'Churchill Cup'), (r'Mid-year', 'Summer internationals'), (r'End-of-year', 'Autumn internationals'), (r'Tour', 'Tour')]
+# kick-off as the match box gives it: local time and, where the box says, its offset from UTC
+ZONES = {'GMT': 0, 'UTC': 0, 'WET': 0, 'BST': 60, 'IST': 60, 'WEST': 60, 'CET': 60, 'CEST': 120, 'EET': 120, 'EEST': 180, 'SAST': 120, 'CAT': 120, 'EAT': 180,
+         'GET': 240, 'HKT': 480, 'SGT': 480, 'AWST': 480, 'JST': 540, 'KST': 540, 'ACST': 570, 'AEST': 600, 'ACDT': 630, 'AEDT': 660, 'NZST': 720, 'FJT': 720,
+         'NZDT': 780, 'FJST': 780, 'TOT': 780, 'WSST': 780, 'ART': -180, 'UYT': -180, 'BRT': -180, 'CLT': -240, 'CLST': -180, 'EDT': -240, 'EST': -300,
+         'CDT': -300, 'CST': -360, 'MDT': -360, 'MST': -420, 'PDT': -420, 'PST': -480}
+def kickoff(m):
+    """'20:10+01:00' when the offset is known, '20:10' when only the local time is, '' when the box gives none."""
+    for r in m.get('boxes') or []:
+        t = r.get('time') or ''
+        hm = re.match(r'\s*(\d{1,2})[:.](\d\d)\b', t)
+        if not hm or int(hm.group(1)) > 23: continue
+        at = '%02d:%s' % (int(hm.group(1)), hm.group(2))
+        u = re.search(r'UTC\s*([+\u2212\u2013-])\s*(\d{1,2})(?::?(\d\d))?', t)
+        if u: off = (int(u.group(2)) * 60 + int(u.group(3) or 0)) * (1 if u.group(1) == '+' else -1)
+        else:
+            z = [w for w in re.findall(r'\b([A-Z]{3,4})\b', t) if w in ZONES]
+            if not z: return at
+            off = ZONES[z[0]]
+        return at + '%s%02d:%02d' % ('+' if off >= 0 else '-', abs(off) // 60, abs(off) % 60)
+    return ''
+
 def competition(m):
     if m.get('de_comp') is not None: return next((n for rx, n in DE if re.search(rx, m['de_comp'])), 'Test match')
     t = ' | '.join([m['comp'] or ''] + m['pages'])
@@ -133,7 +154,7 @@ def main():
         home = m['home'] or host(m) or m['a']; away = m['b'] if home == m['a'] else m['a']
         g = m['g']; uid = '%s-%s-%s-%s' % (g, m['date'], home, away)
         if m['win'] is None:
-            if m['date'] > build.TODAY: fixtures.append([m['date'], g, home, away, ix(venues, m['venue']), ix(comps, competition(m))])
+            if m['date'] > build.TODAY: fixtures.append([m['date'], g, home, away, ix(venues, m['venue']), ix(comps, competition(m)), kickoff(m)])
             continue
         if m['date'] > build.TODAY: continue
         hi, lo = m['hilo'] or (None, None)

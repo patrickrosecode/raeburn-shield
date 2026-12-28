@@ -89,6 +89,9 @@ def main():
     for f in (DATA, EXPECT): os.remove(f + '.before')
     f = subprocess.run(['node', os.path.join(HERE, 'feeds.js')], capture_output=True, text=True)  # calendar, alerts feed and the holder box
     if f.returncode: print('Calendar and feeds not rewritten:', (f.stdout + f.stderr)[-400:])
+    try:  # the picture shown when someone shares a link: today's holders, taken again only when a shield changes hands
+        f = subprocess.run(['node', os.path.join(HERE, 'preview.js')], capture_output=True, text=True, timeout=150); print((f.stdout + f.stderr).strip()[-300:])
+    except Exception as e: print('Link-preview picture not redrawn (the site keeps the old one):', e)
     had = {tuple(r[:7]) for r in old['matches']}; added = [r[:7] for r in new['matches'] if tuple(r[:7]) not in had]
     what = '%d new or corrected results' % len(added) if added else 'Fixtures and line-ups'
     tell(changed='true', what=what + (', new holder' if new_holder else ''))

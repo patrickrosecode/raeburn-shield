@@ -23,7 +23,7 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   await js("['shield-features', 'shield-period'].forEach(k=>localStorage.removeItem(k)); Object.keys(localStorage).filter(k=>k.startsWith('shield-quiz')).forEach(k=>localStorage.removeItem(k))");
   await send('Page.reload'); await new Promise(r => setTimeout(r, 500)); await until("document.querySelector('#who')", 8000);  // start as a new visitor would
   // every new page, on a laptop and a phone: a heading, nothing wider than the screen, no broken text, easy to read
-  const pages = ['more', 'records', 'table', 'table/rate', 'challengers', 'streaks', 'streaks/winless', 'decades', 'handovers', 'handovers/NZL/RSA', 'both', 'day/03-17', 'day/02-29', 'map', 'map/1905-12-16', 'quiz', 'quiz/practice', 'beaten', 'lions', 'lions/RSA', 'barbarians', 'clubs', 'clubs/NZL', 'invitation', 'side/munster', 'side/nothing', 'holders', 'machine', 'chances', 'best', 'finder', 'compare', 'calendar', 'alerts', 'embed', 'features', 'ground/0', 'nation/NZL', 'h2h/ENG/SCO'];
+  const pages = ['nations', 'rules', 'reigns', 'more', 'records', 'table', 'table/rate', 'challengers', 'streaks', 'streaks/winless', 'decades', 'handovers', 'handovers/NZL/RSA', 'both', 'day/03-17', 'day/02-29', 'map', 'map/1905-12-16', 'quiz', 'quiz/practice', 'beaten', 'lions', 'lions/RSA', 'barbarians', 'clubs', 'clubs/NZL', 'invitation', 'side/munster', 'side/nothing', 'holders', 'machine', 'chances', 'best', 'finder', 'compare', 'calendar', 'alerts', 'embed', 'features', 'ground/0', 'nation/NZL', 'h2h/ENG/SCO'];
   for (const [w, h, n] of [[1280, 860, 'laptop'], [390, 844, 'phone']]) {
     await size(w, h);
     for (const g of ['m', 'w']) for (const p of pages) {
@@ -45,10 +45,12 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   // switching features off and on
   await go('#/m/features'); const nf = await js("document.querySelectorAll('#app input[data-f]').length"); ok(nf >= 25, nf + ' features can be switched');
   await js("(()=>{const b=document.querySelector('input[data-f=\"map\"]');b.checked=false;b.dispatchEvent(new Event('change'))})()");
-  ok(!await js("[...document.querySelectorAll('nav.main a')].some(a=>a.textContent==='Map')"), 'switching the map off takes it out of the menu');
+  await js("(()=>{const b=document.querySelector('input[data-f=\"records\"]');b.checked=false;b.dispatchEvent(new Event('change'))})()");
+  ok(!await js("[...document.querySelectorAll('nav.main a')].some(a=>a.textContent==='Records')"), 'switching the record book off takes Records out of the menu');
   await go('#/m/map'); ok(await js("!!document.querySelector('#who')"), 'and its address goes to the home page');
   await go('#/m/more'); ok(!await js("[...document.querySelectorAll('.tiles b')].some(b=>/^Map/.test(b.textContent))"), 'and to the More page');
-  await go('#/m/features'); await js("document.querySelector('#fall').click()"); ok(await js("[...document.querySelectorAll('nav.main a')].some(a=>a.textContent==='Map')"), '"Show everything" brings it back');
+  await go('#/m/features'); await js("document.querySelector('#fall').click()"); ok(await js("[...document.querySelectorAll('nav.main a')].some(a=>a.textContent==='Records')"), '"Show everything" brings Records back to the menu');
+  await go('#/m/more'); ok(await js("[...document.querySelectorAll('.tiles b')].some(b=>/^Map/.test(b.textContent))"), 'and the map back to More');
   await go('#/m/records'); await js("(()=>{location.hash='#/m/features'})()"); await until("document.querySelector('input[data-f=\"csv\"]')"); await js("(()=>{const b=document.querySelector('input[data-f=\"csv\"]');b.checked=false;b.dispatchEvent(new Event('change'))})()"); await go('#/m/records'); await new Promise(r => setTimeout(r, 200));
   ok(!await js("document.querySelectorAll('button.csv').length"), 'spreadsheet buttons go when switched off'); await js("ShieldApp.tryFeature('csv', true); localStorage.removeItem('shield-features')"); await go('#/m'); await go('#/m/records'); await new Promise(r => setTimeout(r, 200));
   ok(await js("document.querySelectorAll('button.csv').length===document.querySelectorAll('#app table').length"), 'and every table gets one when on');
@@ -96,6 +98,38 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   ok(others.filter(x => x.t === 'NZL' && x.d >= '1924-09' && x.d <= '1925-02').every(x => x.r === 'W') && others.filter(x => x.t === 'NZL' && x.d >= '1924-09' && x.d <= '1925-02').length >= 25, 'the 1924–25 Invincibles won every match outside the Tests');
   await go('#/m/barbarians'); ok(await js("document.querySelectorAll('.lionst tbody tr').length") === others.filter(x => x.k === 'barbarians').length && await js("document.querySelector('.titled .emblem img').getAttribute('src')") === 'logos/BAR.png', 'the Barbarians page lists their matches, with their emblem');
   ok(await js("[...document.querySelectorAll('.sidetabs a')].map(a=>a.textContent).join()") === 'The holders,The Lions,The Barbarians,Clubs and provinces,Invitation sides', 'tabs lead between the holders and the four kinds of side');
+  // the frame: a short menu, the next defence, trails, Nations, the rules, the footer
+  await size(1280, 860); await go('#/m');
+  ok(await js("[...document.querySelectorAll('#nav a')].map(a=>a.textContent).join()") === 'The shield,Matches,Nations,Players,Records,Lions & clubs,More', 'the menu has seven entries: ' + await js("[...document.querySelectorAll('#nav a')].map(a=>a.textContent).join()"));
+  ok(!await js("[...document.querySelectorAll('#nav a')].some(a=>/admin/.test(a.href))") && !await js("[...document.querySelectorAll('.tiles a')].some(a=>/admin/.test(a.href))"), 'Add a result is in neither the menu nor More');
+  const nx = await js("(()=>{const h=ShieldApp.H.m.holder, f=ShieldApp.F.m.filter(f=>f.home===h||f.away===h)[0]; return f ? ShieldApp.nm(f.home)+' v '+ShieldApp.nm(f.away) : 'Not arranged yet'})()");
+  ok(await js("document.querySelector('.nextup .nm').textContent") === nx, 'the next defence sits above the dial: ' + nx);
+  await js("(()=>{const h=ShieldApp.H.m.holder, f=ShieldApp.F.m.filter(f=>f.home===h||f.away===h)[0]; if (f) f.kick='20:10+00:00'})()"); await go('#/m/nations'); await go('#/m');
+  ok(nx === 'Not arranged yet' || /, \d\d:\d\d/.test(await js("document.querySelector('.nextup .nw').textContent")), 'with its kick-off at the visitor’s own time: ' + await js("document.querySelector('.nextup .nw').textContent"));
+  ok(await js("document.querySelector('#nextr').hidden && document.querySelector('#today').hidden && !document.querySelector('#prev').hidden"), 'today, only Previous holder sits by the dial');
+  await go('#/m/date/1999-10-15'); ok(await js("!document.querySelector('#nextr').hidden && !document.querySelector('#today').hidden"), 'on another date, Next holder and Back to today come back');
+  ok(await js("document.querySelector('#stamp').textContent") === 'Results last updated ' + await js("ShieldApp.date(ShieldApp.D.built)") + '.', 'the footer says when the results were last updated');
+  ok(await js("!!document.querySelector('meta[property=\"og:image\"]') && !!document.querySelector('link[rel=icon][href=\"favicon.svg\"]')"), 'links shared elsewhere get a picture, and the tab an icon');
+  await go('#/m/nations'); const heldBy = await js("ShieldApp.stats('m').filter(x=>x.reigns).length"), played = await js("ShieldApp.stats('m').filter(x=>x.played).length");
+  ok(await js("document.querySelectorAll('.nationgrid a').length") === played && await js("document.querySelectorAll('.nationgrid')[0].children.length") === heldBy, 'Nations lists all ' + played + ' nations, the ' + heldBy + ' holders first');
+  ok(await js("document.querySelector('.nationgrid .tag') && document.querySelector('.nationgrid .tag').closest('a').getAttribute('href')") === '#/m/nation/' + await js("ShieldApp.H.m.holder"), 'and marks today’s holders');
+  await js("(()=>{document.querySelector('#ha').value='SCO'; document.querySelector('#hb').value='ENG'; document.querySelector('#h2hf').requestSubmit()})()"); await until("location.hash==='#/m/h2h/SCO/ENG'", 3000);
+  ok(await js("location.hash") === '#/m/h2h/SCO/ENG', 'its head-to-head picker opens Scotland v England');
+  ok(await js("[...document.querySelectorAll('.crumbs li')].map(l=>l.textContent).join(' > ')") === 'Nations > Scotland v England', 'which shows its place: ' + await js("[...document.querySelectorAll('.crumbs li')].map(l=>l.textContent).join(' > ')"));
+  await go('#/m/nation/IRE'); ok(await js("document.querySelector('.crumbs a').getAttribute('href')") === '#/m/nations' && await js("document.querySelector('#nav [aria-current]').textContent") === 'Nations', 'a nation’s page sits under Nations');
+  await go('#/m/side/munster'); ok(await js("[...document.querySelectorAll('.crumbs li')].map(l=>l.textContent).join(' > ')") === 'Lions & clubs > Clubs and provinces > Munster', 'a club’s page shows the way back to every club');
+  await go('#/m/player/599'); ok(await js("[...document.querySelectorAll('.crumbs li')].map(l=>l.textContent).join(' > ')") === 'Players > Neil Jenkins', 'and a player’s page to Players');
+  await go('#/m/players'); ok(!await js("document.querySelector('.crumbs')"), 'menu pages need no trail');
+  await go('#/m/table'); ok(await js("[...document.querySelectorAll('.sidetabs a')].map(a=>a.textContent).join()") === 'Record book,All-time table,Challenge record,Streaks,All reigns' && await js("document.querySelector('.sidetabs [aria-current]').textContent") === 'All-time table' && await js("document.querySelector('#nav [aria-current]').textContent") === 'Records', 'Records has tabs, and the all-time table is one of them');
+  await go('#/m/rules'); ok(await js("document.querySelectorAll('.rulelist li').length") >= 4 && await js("document.querySelector('a[href=\"#/m/match/m-1871-03-27-SCO-ENG\"]') !== null"), 'the rules page sets out the rules and links the first match');
+  await go('#/w/rules'); ok(/Great Britain/.test(await js("document.querySelector('.rulelist').textContent")) && /Utrecht/.test(await js("document.querySelector('#app').textContent")), 'and for the women explains Great Britain and Utrecht');
+  await size(390, 844); await go('#/m/nations');
+  ok(await js("getComputedStyle(document.querySelector('#nav')).display") === 'none' && await js("getComputedStyle(document.querySelector('#menu')).display") !== 'none', 'on a phone the menu folds behind a button');
+  await js("document.querySelector('#menu').click()"); ok(await js("getComputedStyle(document.querySelector('#nav')).display") === 'flex' && await js("document.querySelector('#menu').getAttribute('aria-expanded')") === 'true', 'which opens it');
+  await js("document.querySelector('#nav a[href=\"#/m/records\"]').click()"); await until("location.hash==='#/m/records'", 3000); ok(await js("getComputedStyle(document.querySelector('#nav')).display") === 'none', 'and picking a page closes it');
+  await size(1200, 630); await go('#/m/preview'); ok(await js("!!document.querySelector('.preview') && /^m:\\d+[A-Z]+ w:\\d+[A-Z]+$/.test(ShieldApp.preview) && document.documentElement.scrollWidth <= 1200"), 'the link-preview picture is drawn: ' + await js('ShieldApp.preview'));
+  await go('#/m'); ok(!await js("document.documentElement.classList.contains('shot')"), 'and leaving it brings the site back');
+  await size(1280, 860);
   // the holders against other teams: every match, won or lost, with filters
   const held = others.filter(x => x.holders).length + lions.filter(x => x.holders).length;
   await go('#/m/holders'); ok(await js("document.querySelectorAll('.holderst tbody tr').length") === held && held > 300, 'the holders page lists every match the holders played against another team: ' + held);

@@ -152,7 +152,7 @@ def boxes(t, page):
         end = spans[i+1][0] if i+1 < len(spans) else len(t)
         chunk = t[b:end]; cut = re.search(r'^==', chunk, re.M); chunk = chunk[:cut.start()] if cut else chunk
         heads = re.findall(r'^={2,5}\s*(.*?)\s*={2,5}\s*$', t[:a], re.M)
-        yield dict(date=d, home=H, away=A, hs=hs, as_=as_, raw=raw, win=None, venue=plain(f.get('stadium', '')), att=plain(f.get('attendance', '')),
+        yield dict(date=d, home=H, away=A, hs=hs, as_=as_, raw=raw, win=None, venue=plain(f.get('stadium', '')), att=plain(f.get('attendance', '')), time=f.get('time', ''),
                    ref=plain(f.get('referee', '')), page=page, kind='box', w=women, teams=lineups(chunk) or [x for x in (lineup_field(f.get('lineup1')), lineup_field(f.get('lineup2'))) if x], head=plain(heads[-1]) if heads else '',
                    ev={s: {k: scorers(f.get(k+s, '')) for k in ('try','con','pen','drop')} for s in '12'})
 
