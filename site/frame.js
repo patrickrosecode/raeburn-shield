@@ -4,8 +4,8 @@
   'use strict';
   var A = window.ShieldApp, D = A.D, esc = A.esc, nm = A.nm, num = A.num, plural = A.plural, date = A.date, el = A.el;
 
-  // ---------- the menu: seven entries; What if?, the map, the quiz and the rest are under More, and Add a result has no entry
-  var MENU = [['', 'The shield'], ['search', 'Matches'], ['nations', 'Nations'], ['players', 'Players', 'players'], ['records', 'Records', 'records'], ['lions', 'Lions & clubs', 'lions'], ['more', 'More']];
+  // ---------- the menu: eight entries; What if?, the map, the quiz and the rest are under More, Add a result has no entry, and the last sends people to Dave Algie's own shields
+  var MENU = [['', 'The shield'], ['search', 'Matches'], ['nations', 'Nations'], ['players', 'Players', 'players'], ['records', 'Records', 'records'], ['lions', 'Lions & clubs', 'lions'], ['more', 'More'], ['support', 'Support the shield']];
   A.NAV.length = 0; MENU.forEach(function (n) { A.NAV.push(n); });
   A.FEATURES.forEach(function (f) { if (f.k === 'admin') f.group = null; });  // its page still works at #/m/admin
   var RECORDS = [['records', 'Record book', 'records'], ['table', 'All-time table', 'table'], ['challengers', 'Challenge record', 'challengers'], ['streaks', 'Streaks', 'streaks'], ['reigns', 'All reigns']];
@@ -85,6 +85,30 @@
     return 'How the shield works';
   }, '');
 
+  // ---------- Support the shield: everything of Dave Algie's, who devised both shields. Every link goes to his own site or accounts.
+  var DAVE = 'https://raeburnandutrechtshields.com/';
+  var BACK = [
+    [DAVE + 'support-us-merchandise', 'Shop and donate', 'Mugs, hoodies, and donations toward having the shields made.'],
+    [DAVE + 'support-us-merchandise', 'Have your name engraved on a shield', 'Dave’s shop sells places in the silverwork of the Raeburn Shield and the Utrecht Shield.'],
+    [DAVE + 'our-shield-bearers', 'Become a Shield Bearer', 'Any purchase or donation puts your name on the roll of honour.']];
+  var FOLLOW = [
+    ['https://x.com/RaeburnShield', '@RaeburnShield on X', 'Posting about a shield match? Tag @RaeburnShield.'],
+    ['https://www.instagram.com/utrechtshield/', '@utrechtshield on Instagram', ''],
+    ['https://www.tiktok.com/@utrechtshield', '@utrechtshield on TikTok', ''],
+    [DAVE + 'rugbys-raeburn-and-utrecht-shield-blog', 'The shields’ blog', 'On the official site.']];
+  var READ = [
+    [DAVE + 'pressandmedia', 'Who is Dave Algie?', 'How the shield began, and the people who helped make it.'],
+    [DAVE + 'raeburn-shield', 'The Raeburn Shield', 'The men’s shield, on the official site.'],
+    [DAVE + 'the-utrecht-shield', 'The Utrecht Shield', 'The women’s shield, on the official site.']];
+  function offsite(list) { return '<ul class="offsite">' + list.map(function (l) { return '<li><a href="' + l[0] + '">' + l[1] + '</a>' + (l[2] ? '<span>' + l[2] + '</span>' : '') + '</li>'; }).join('') + '</ul>'; }
+  A.page('support', null, function () {
+    A.app.innerHTML = '<div class="wrap page support"><h1>Support the shield</h1><p class="lede">Dave Algie devised the Raeburn Shield and the Utrecht Shield, and keeps the official record of both. The idea began in a chat on a rugby fan forum in 2008. This site is an unofficial fan companion: everything below goes to Dave and the official shields.</p>' +
+      '<section><h2>Back the shields</h2>' + offsite(BACK) + '</section>' +
+      '<section><h2>Follow Dave</h2>' + offsite(FOLLOW) + '</section>' +
+      '<section><h2>Read more</h2>' + offsite(READ) + '<p class="aside">The official home of both shields is <a href="' + DAVE + '">raeburnandutrechtshields.com</a>.</p></section></div>';
+    return 'Support the shield';
+  }, 'support');
+
   function nth(n) { var t = n % 100, e = n % 10; return n + (t > 10 && t < 14 ? 'th' : e === 1 ? 'st' : e === 2 ? 'nd' : e === 3 ? 'rd' : 'th'); }
   // ---------- the picture shown when someone shares a link: today's holders of both shields, 1200 by 630
   A.pages.preview = function () {
@@ -94,7 +118,7 @@
     A.app.innerHTML = '<div class="preview" style="--jersey:' + k[0] + ';--jersey-ink:' + A.ink(m.team) + '"><div class="pv-top">' + document.querySelector('.crest').outerHTML.replace(/markcut/g, 'pvcut') + '<span class="pv-name">Raeburn Shield<small>Rugby union’s lineal world title</small></span></div>' +
       '<div class="pv-main"><div class="pv-say"><p class="pv-who">' + esc(nm(m.team)) + '</p><p class="pv-how">hold the Raeburn Shield. They won it on ' + date(m.r.from) + ', starting the ' + nth(m.r.n) + ' reign since 1871.</p></div>' + logo(m) + '</div>' +
       '<div class="pv-foot"><span>Utrecht Shield: ' + A.sw(w.team) + '<b>' + esc(nm(w.team)) + '</b></span><span>Who held it on the day you were born?</span></div></div>';
-    var who = A.app.querySelector('.pv-who'), n = nm(m.team).length; who.style.fontSize = Math.min(190, Math.round(1300 / Math.max(n, 6))) + 'px';
+    var who = A.app.querySelector('.pv-who'), n = nm(m.team).length; who.style.fontSize = Math.min(200, Math.round(1480 / Math.max(n, 6))) + 'px';
     A.preview = 'm:' + m.r.n + m.team + ' w:' + w.r.n + w.team;  // tools/preview.js redraws the picture only when this changes
     return 'Preview';
   };

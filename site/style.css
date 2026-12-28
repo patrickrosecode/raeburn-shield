@@ -1,5 +1,9 @@
-@font-face { font-family: Archivo; src: url(fonts/archivo-latin-ext.woff2) format('woff2'); font-weight: 400 800; font-stretch: 62% 125%; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF; }
-@font-face { font-family: Archivo; src: url(fonts/archivo-latin.woff2) format('woff2'); font-weight: 400 800; font-stretch: 62% 125%; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215; }
+@font-face { font-family: 'Big Shoulders Display'; src: url(fonts/big-shoulders-display-latin-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Big Shoulders Display'; src: url(fonts/big-shoulders-display-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Public Sans'; src: url(fonts/public-sans-latin-ext-italic.woff2) format('woff2'); font-weight: 100 900; font-style: italic; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Public Sans'; src: url(fonts/public-sans-latin-italic.woff2) format('woff2'); font-weight: 100 900; font-style: italic; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Public Sans'; src: url(fonts/public-sans-latin-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Public Sans'; src: url(fonts/public-sans-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: Besley; src: url(fonts/besley-latin.woff2) format('woff2'); font-weight: 400 900; font-display: swap; }
 @font-face { font-family: 'League Gothic'; src: url(fonts/league-gothic-latin.woff2) format('woff2'); font-stretch: 75% 100%; font-display: swap; }
 @font-face { font-family: Caprasimo; src: url(fonts/caprasimo-latin.woff2) format('woff2'); font-display: swap; }
@@ -15,7 +19,7 @@
   --ground: #f6f7f5; --panel: #ffffff; --ink: #15191c; --soft: #566069; --line: #d9deda; --wash: #ebeeea;
   --link: #7d5500; --good: #14693a; --bad: #a3261c; --focus: #1d5fd1; --edge: rgba(20, 25, 28, .28);
   --jersey: #00714b; --jersey-2: #ffffff; --jersey-ink: #ffffff;
-  --body: Archivo, 'Helvetica Neue', Arial, sans-serif; --display: Archivo, 'Helvetica Neue', Arial, sans-serif; --heavy: 800; --narrow: 78%; --fit: 2.12; --round: 6px;
+  --body: 'Public Sans', 'Helvetica Neue', Arial, sans-serif; --display: 'Big Shoulders Display', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif; --heavy: 800; --narrow: 78%; --fit: 2.42; --round: 6px;
   /* the dial */ --rim: #94592f; --face: #f4f4f1; --mark: #23282b; --lens: #15191c; --lens-ink: #ffffff; --carve: #f3dfc3; --hi: rgba(255, 226, 184, .55); --lo: rgba(20, 8, 0, .6);
   color-scheme: light;
 }
@@ -152,6 +156,11 @@ nav.main a[aria-current] { border-color: var(--accent, var(--ink)); font-weight:
 .dial.tiny .ml.long { display: none; }
 .dial.tiny .ml.brief { display: inline; font-size: 40px; }
 .dial.tiny .dl { font-size: 25px; }
+/* Big Shoulders is light at small sizes, so in the modern look the dial's labels take the holder's heavy weight */
+[data-era=n] .yl { font-weight: 600; }
+[data-era=n] .yl.bold, [data-era=n] .dec, [data-era=n] .ml, [data-era=n] .lens text { font-weight: 800; }
+[data-era=n] .dl { font-weight: 700; }
+[data-era=n] .carve { font-weight: 700; letter-spacing: .08em; }
 /* the Utrecht Shield: paler French oak, with round plaques */
 .utrecht { --rim: #a9743a; --face: #c08d4f; --carve: #2c1806; --hi: rgba(255, 240, 210, .6); --lo: rgba(70, 35, 5, .5); --mark: #221a12; }
 .utrecht .plaque { fill: #f7f7f4; stroke: rgba(60, 30, 5, .4); stroke-width: 1.5; }
@@ -391,6 +400,13 @@ footer .stamp { margin: 28px 0 0; padding-top: 16px; border-top: 1px solid var(-
 .rulelist li { margin: 0 0 10px; padding-left: 6px; }
 .rulelist li::marker { font-weight: 700; }
 .rules section h2 { margin-bottom: 10px; }
+.offsite { list-style: none; padding: 0; margin: 0 0 8px; max-width: 64ch; }
+.offsite li { border-top: 1px solid var(--line); padding: 12px 0; }
+.offsite li:last-child { border-bottom: 1px solid var(--line); }
+.offsite a { font-weight: 700; font-size: 1.125rem; }
+.offsite span { display: block; color: var(--soft); margin-top: 2px; }
+.support .aside { color: var(--soft); margin-top: 14px; }
+.support section h2 { margin-bottom: 8px; }
 .nationgrid .tag { align-self: flex-start; margin-bottom: 2px; }
 /* tables: links in the text colour with a light underline, so a column of links doesn't shout; headings stay in view on long tables */
 [data-era=n] td a:not(.btn):not(.src) { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }

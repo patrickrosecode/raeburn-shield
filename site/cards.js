@@ -13,7 +13,7 @@
     k: { bg: '#ffffff', ink: '#35102e', soft: '#6b4463', acc: '#e0236e', acc2: '#ffc61a', big: '400 {s}px Caprasimo', body: '700 {s}px "Helvetica Neue", Helvetica, Arial, sans-serif', frame: 'round' },
     t: { bg: '#000000', ink: '#ffffff', soft: '#00ffff', acc: '#ffff00', big: '400 {s}px Bedstead', body: '400 {s}px Bedstead', frame: 'teletext' },
     w: { bg: '#e8eef6', ink: '#000000', soft: '#4a4a4a', acc: '#003366', big: '700 {s}px "Trebuchet MS", Verdana, sans-serif', body: '400 {s}px Verdana, sans-serif', frame: 'bevel' },
-    n: { bg: null, ink: null, soft: null, acc: null, big: '800 {s}px Archivo', body: '500 {s}px Archivo', frame: 'jersey' }
+    n: { bg: null, ink: null, soft: null, acc: null, big: "800 {s}px 'Big Shoulders Display'", body: "500 {s}px 'Public Sans'", frame: 'jersey' }
   };
   function font(t, s) { return t.replace('{s}', Math.round(s)); }
   function fit(ctx, text, tmpl, max, size) { do { ctx.font = font(tmpl, size); size -= 4; } while (ctx.measureText(text).width > max && size > 20); return size + 4; }

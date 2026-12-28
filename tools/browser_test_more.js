@@ -100,7 +100,7 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   ok(await js("[...document.querySelectorAll('.sidetabs a')].map(a=>a.textContent).join()") === 'The holders,The Lions,The Barbarians,Clubs and provinces,Invitation sides', 'tabs lead between the holders and the four kinds of side');
   // the frame: a short menu, the next defence, trails, Nations, the rules, the footer
   await size(1280, 860); await go('#/m');
-  ok(await js("[...document.querySelectorAll('#nav a')].map(a=>a.textContent).join()") === 'The shield,Matches,Nations,Players,Records,Lions & clubs,More', 'the menu has seven entries: ' + await js("[...document.querySelectorAll('#nav a')].map(a=>a.textContent).join()"));
+  ok(await js("[...document.querySelectorAll('#nav a')].map(a=>a.textContent).join()") === 'The shield,Matches,Nations,Players,Records,Lions & clubs,More,Support the shield', 'the menu has eight entries: ' + await js("[...document.querySelectorAll('#nav a')].map(a=>a.textContent).join()"));
   ok(!await js("[...document.querySelectorAll('#nav a')].some(a=>/admin/.test(a.href))") && !await js("[...document.querySelectorAll('.tiles a')].some(a=>/admin/.test(a.href))"), 'Add a result is in neither the menu nor More');
   const nx = await js("(()=>{const h=ShieldApp.H.m.holder, f=ShieldApp.F.m.filter(f=>f.home===h||f.away===h)[0]; return f ? ShieldApp.nm(f.home)+' v '+ShieldApp.nm(f.away) : 'Not arranged yet'})()");
   ok(await js("document.querySelector('.nextup .nm').textContent") === nx, 'the next defence sits above the dial: ' + nx);
@@ -122,6 +122,11 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   await go('#/m/players'); ok(!await js("document.querySelector('.crumbs')"), 'menu pages need no trail');
   await go('#/m/table'); ok(await js("[...document.querySelectorAll('.sidetabs a')].map(a=>a.textContent).join()") === 'Record book,All-time table,Challenge record,Streaks,All reigns' && await js("document.querySelector('.sidetabs [aria-current]').textContent") === 'All-time table' && await js("document.querySelector('#nav [aria-current]').textContent") === 'Records', 'Records has tabs, and the all-time table is one of them');
   await go('#/m/rules'); ok(await js("document.querySelectorAll('.rulelist li').length") >= 4 && await js("document.querySelector('a[href=\"#/m/match/m-1871-03-27-SCO-ENG\"]') !== null"), 'the rules page sets out the rules and links the first match');
+  await go('#/m/support');
+  ok(await js("document.querySelector('#nav a[aria-current]').textContent") === 'Support the shield' && /Dave Algie/.test(await js("document.querySelector('.lede').textContent")), 'Support the shield has its own menu entry, and names Dave Algie');
+  ok(await js("(()=>{const h=[...document.querySelectorAll('.offsite a')].map(a=>a.href); return h.length===10 && h.every(x=>new URL(x).protocol==='https:' && ['raeburnandutrechtshields.com','x.com','www.instagram.com','www.tiktok.com'].includes(new URL(x).hostname)) && h.some(x=>x.includes('support-us-merchandise')) && h.some(x=>x.includes('our-shield-bearers')) && h.some(x=>x.includes('x.com/RaeburnShield'))})()"), 'its ten links all go to Dave’s own site and accounts, shop and Shield Bearers included');
+  ok(/#\/m\/support$/.test(await js("document.querySelector('footer a[data-to=support]').href")), 'the footer links to it too');
+  await go('#/w/support'); ok(await js("document.querySelectorAll('.offsite a').length") === 10, 'and it is there for the Utrecht Shield');
   await go('#/w/rules'); ok(/Great Britain/.test(await js("document.querySelector('.rulelist').textContent")) && /Utrecht/.test(await js("document.querySelector('#app').textContent")), 'and for the women explains Great Britain and Utrecht');
   await size(390, 844); await go('#/m/nations');
   ok(await js("getComputedStyle(document.querySelector('#nav')).display") === 'none' && await js("getComputedStyle(document.querySelector('#menu')).display") !== 'none', 'on a phone the menu folds behind a button');
