@@ -910,3 +910,30 @@ table.switches td { vertical-align: middle; }
   .lionst tr.held td:nth-child(2)::after { content: ' (holders)'; color: var(--soft); font-size: .85em; }
   .titled h1 { flex: 1 1 0; min-width: 8ch; }
 }
+
+/* the handover, when the shield has just changed hands (handover.js) */
+.hero .when, .hero .how, .hero .since, .hero .press, .hero .controls, .hero .hint { transition: opacity .45s; }
+.hero.handing .when, .hero.handing .how, .hero.handing .since, .hero.handing .press, .hero.handing .controls, .hero.handing .hint { opacity: 0; }
+.hero.snap .when, .hero.snap .how, .hero.snap .since, .hero.snap .press, .hero.snap .controls, .hero.snap .hint { transition: none; }
+.ho { position: absolute; inset: 0; z-index: 3; pointer-events: none; overflow: hidden; }
+.ho > * { position: absolute; }
+.hdisc { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 calc(var(--u) * 4.5) var(--bg), inset 0 0 0 calc(var(--u) * 9.5) var(--ring), 0 0 0 1px rgba(0, 0, 0, .25); backface-visibility: hidden; overflow: hidden; }
+.hdisc i { position: absolute; left: calc(var(--u) * 71); top: calc(var(--u) * 27); width: calc(var(--u) * 114); height: calc(var(--u) * 114); border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .25); display: grid; place-items: center; }
+.hdisc img { width: calc(var(--u) * 92); height: calc(var(--u) * 92); }
+.hdisc b { position: absolute; left: 0; right: 0; top: calc(var(--u) * 146); text-align: center; font: var(--heavy) calc(var(--u) * 40)/1 var(--display); white-space: nowrap; }
+.hdisc b.bare { top: calc(var(--u) * 100); font-size: calc(var(--u) * 60); }
+.hcoin, .hshadow { width: calc(var(--u) * 256); height: calc(var(--u) * 256); }
+.hcoin { z-index: 2; }
+.hcoin .spin { position: absolute; inset: 0; transform-style: preserve-3d; }
+.hcoin .front { transform: translateZ(calc(var(--u) * 6)); }
+.hcoin .back { transform: rotateY(180deg) translateZ(calc(var(--u) * 6)); }
+.hcoin .edge { position: absolute; top: 0; height: 100%; left: 50%; width: calc(var(--u) * 12); margin-left: calc(var(--u) * -6); border-radius: calc(var(--u) * 6); background: linear-gradient(90deg, #8a6a1f, #e2c46f 45%, #8a6a1f); transform: rotateY(90deg); }
+.hshadow { border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, .55), rgba(0, 0, 0, 0)); opacity: .5; }
+.hname { margin: 0; font-family: var(--display); font-weight: var(--heavy); color: var(--jersey-ink); transform-origin: left bottom; }
+.hplate { display: inline-block; position: relative; overflow: hidden; padding: .06em .09em .02em; margin: -.06em 0 0 -.09em; border-radius: .035em; border: 1px solid #7e878d;
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .09) 0 1px, rgba(0, 0, 0, 0) 1px 3px), linear-gradient(180deg, #f2f4f5, #c9cfd3 46%, #e3e7e9 54%, #aeb6bc);
+  box-shadow: 0 .02em .05em rgba(0, 0, 0, .4), inset 0 1px 0 rgba(255, 255, 255, .8); }
+.hplate .cut { display: inline-block; color: #4c555c; text-shadow: 0 .012em 0 rgba(255, 255, 255, .8), 0 -.01em 0 rgba(0, 0, 0, .45); }
+.hplate .sheen { position: absolute; top: -10%; bottom: -10%; left: 0; width: 30%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .75), rgba(255, 255, 255, 0)); transform: translateX(-120%); }
+.hspark { width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: radial-gradient(circle, #fff 0 30%, #ffe9a8 45%, rgba(255, 200, 80, 0) 72%); box-shadow: 0 0 14px 6px rgba(255, 236, 170, .55); }
+.hbit { width: 4px; height: 3px; background: #dfe4e7; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .3); }

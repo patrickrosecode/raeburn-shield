@@ -132,6 +132,23 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   ok(await js("(()=>{const h=[...document.querySelectorAll('.offsite a')].map(a=>a.href); return h.length===10 && h.every(x=>new URL(x).protocol==='https:' && ['raeburnandutrechtshields.com','x.com','www.instagram.com','www.tiktok.com'].includes(new URL(x).hostname)) && h.some(x=>x.includes('support-us-merchandise')) && h.some(x=>x.includes('our-shield-bearers')) && h.some(x=>x.includes('x.com/RaeburnShield'))})()"), 'its ten links all go to Dave’s own site and accounts, shop and Shield Bearers included');
   ok(/#\/m\/support$/.test(await js("document.querySelector('footer a[data-to=support]').href")), 'the footer links to it too');
   await go('#/w/support'); ok(await js("document.querySelectorAll('.offsite a').length") === 10, 'and it is there for the Utrecht Shield');
+  // the handover: due on the day the shield changed hands and the day after, once per browser
+  await js("localStorage.removeItem('shield-handover'); 1");
+  const due = await js("(()=>{const H=ShieldHandover, r=ShieldApp.H.m.reigns.at(-1), d=n=>new Date(Date.parse(r.from+'T12:00:00Z')+n*864e5).toISOString().slice(0,10); return [H.due('m',d(-1)),H.due('m',r.from),H.due('m',d(1)),H.due('m',d(2))].join()})()");
+  ok(due === 'false,true,true,false', 'the handover is due on the day the shield changed hands and the day after, and not before or later: ' + due);
+  ok(await js("localStorage.setItem('shield-handover', JSON.stringify({m: ShieldApp.H.m.reigns.length})); !ShieldHandover.due('m', ShieldApp.H.m.reigns.at(-1).from)"), 'and not once this browser has seen it');
+  await size(1280, 860); await go('#/m');
+  const holder = await js("ShieldApp.nm(ShieldApp.H.m.holder)"), was = await js("ShieldApp.nm(ShieldApp.H.m.reigns.at(-2).team)");
+  await js("ShieldHandover.play('both','m'); 1"); await new Promise(r => setTimeout(r, 1700));
+  ok(await js("ShieldHandover.playing() && document.querySelector('#hero').classList.contains('handing') && !!document.querySelector('.ho .hcoin') && !!document.querySelector('.ho .hplate')"), 'it plays the coin toss and the engraving together');
+  ok(await js("document.querySelector('.ho .hname[style*=z-index]').textContent") === was && await js("document.querySelector('#who').textContent") === holder, 'it opens on ' + was + ', and the heading underneath still names ' + holder);
+  await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'x'})); 1"); await new Promise(r => setTimeout(r, 100));
+  ok(await js("!ShieldHandover.playing() && !document.querySelector('.ho') && !document.querySelector('#hero.handing') && getComputedStyle(document.querySelector('#who')).visibility==='visible'"), 'a key ends it at once, on the finished page');
+  ok(await js("getComputedStyle(document.querySelector('#hero')).getPropertyValue('--jersey').trim()") === await js("ShieldApp.kit(ShieldApp.H.m.holder)[0]"), 'in the holder’s colour');
+  await js("ShieldHandover.play('both','m'); 1"); await new Promise(r => setTimeout(r, 5200));
+  ok(await js("!ShieldHandover.playing() && !document.querySelector('.ho') && document.querySelector('#who').textContent===ShieldApp.nm(ShieldApp.H.m.holder)"), 'played through, it leaves the page as it was');
+  await go('#/w'); await js("ShieldHandover.play('toss','w'); 1"); await new Promise(r => setTimeout(r, 400)); await go('#/w/records');
+  ok(await js("!ShieldHandover.playing() && !document.querySelector('.ho')"), 'and leaving the page ends it');
   await go('#/w/rules'); ok(/Great Britain/.test(await js("document.querySelector('.rulelist').textContent")) && /Utrecht/.test(await js("document.querySelector('#app').textContent")), 'and for the women explains Great Britain and Utrecht');
   await size(390, 844); await go('#/m/nations');
   ok(await js("getComputedStyle(document.querySelector('#nav')).display") === 'none' && await js("getComputedStyle(document.querySelector('#menu')).display") !== 'none', 'on a phone the menu folds behind a button');
