@@ -81,6 +81,6 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/data.js tools/expected.json tools/places.json site/holder.js site/shield-*.ics site/feed-*.xml site/special.js site/preview.png site/preview.txt
+          git add site/data.js tools/expected.json tools/places.json site/holder.js site/widgets/data.js site/shield-*.ics site/feed-*.xml site/special.js site/preview.png site/preview.txt
           git commit -m "Update results: $WHAT"
           git push
