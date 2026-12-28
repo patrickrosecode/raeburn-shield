@@ -1,7 +1,7 @@
 // Drives the second round of features in headless Chrome: every new page, the Features switches, the quiz, cards, the Shield Machine, the finder and the map.
 const { spawn } = require('child_process'), fs = require('fs'), path = require('path');
 const out = process.argv[2], only = process.argv[3], url = process.env.SITE_URL || 'file://' + encodeURI(path.resolve(__dirname, '../site/index.html'));  // SITE_URL tests the live site
-const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + path.join(out, '../chrome'), '--no-first-run', '--hide-scrollbars', '--allow-file-access-from-files', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + path.join(out, '../chrome'), '--no-first-run', '--hide-scrollbars', '--allow-file-access-from-files', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--disable-features=IntensiveWakeUpThrottling', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
 const ws = new Promise((ok, no) => { let b = ''; chrome.stderr.on('data', d => { b += d; const m = b.match(/ws:\/\/\S+/); if (m) ok(m[0]); }); chrome.on('exit', () => no(new Error('chrome exited ' + b.slice(0, 300)))); });
 const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.exit(2); }, 280000);
 (async () => {
@@ -15,7 +15,7 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   const until = async (x, t = 4000) => { const a = Date.now(); while (Date.now() - a < t) { if (await js(x)) return true; } return false; };
   let bad = 0; const ok = (c, t) => { console.log((c ? 'ok   ' : 'FAIL ') + t); if (!c) bad++; };
   const size = (w, h) => send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 700 });
-  const go = async h => { await js(`new Promise(r=>{const f=()=>requestAnimationFrame(()=>requestAnimationFrame(r)); if(location.hash===${JSON.stringify(h)}) f(); else { addEventListener('hashchange',f,{once:true}); location.hash=${JSON.stringify(h)}; }})`); };
+  const go = async h => { await js(`new Promise(r=>{setTimeout(r,3000); const f=()=>{requestAnimationFrame(()=>requestAnimationFrame(r)); setTimeout(r,500)}; if(location.hash===${JSON.stringify(h)}) f(); else { addEventListener('hashchange',f,{once:true}); location.hash=${JSON.stringify(h)}; }})`); };
   const shot = async (name, h = 1200) => { if (only !== 'shots') return; const m = await send('Page.getLayoutMetrics'), w = m.cssLayoutViewport.clientWidth; const r = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: 0, y: 0, width: w, height: Math.min(h, Math.ceil(m.cssContentSize.height)), scale: 1 } }); fs.writeFileSync(path.join(out, name + '.png'), Buffer.from(r.data, 'base64')); };
   const contrast = require('./contrast.js');
   fs.mkdirSync(out, { recursive: true });
@@ -122,7 +122,12 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   await go('#/m/players'); ok(!await js("document.querySelector('.crumbs')"), 'menu pages need no trail');
   await go('#/m/table'); ok(await js("[...document.querySelectorAll('.sidetabs a')].map(a=>a.textContent).join()") === 'Record book,All-time table,Challenge record,Streaks,All reigns' && await js("document.querySelector('.sidetabs [aria-current]').textContent") === 'All-time table' && await js("document.querySelector('#nav [aria-current]').textContent") === 'Records', 'Records has tabs, and the all-time table is one of them');
   await go('#/m/rules'); ok(await js("document.querySelectorAll('.rulelist li').length") >= 4 && await js("document.querySelector('a[href=\"#/m/match/m-1871-03-27-SCO-ENG\"]') !== null"), 'the rules page sets out the rules and links the first match');
-  await go('#/m/support');
+  for (const w of [870, 900, 1000]) { await size(w, 860);
+    for (const [g, name] of [['m', 'Argentina'], ['w', 'Netherlands']]) {
+      const d = await js(`ShieldApp.H.${g}.reigns.filter(r=>ShieldApp.nm(r.team)==='${name}')[0].from`); await go('#/' + g + '/date/' + d); await js("document.fonts.ready.then(()=>new Promise(r=>setTimeout(r,200)))");
+      const gap = await js("(()=>{const r=document.createRange(); r.selectNodeContents(document.querySelector('.hero .who')); const who=document.querySelector('.hero .who').getBoundingClientRect(); return Math.round(Math.min(who.right, document.querySelector('#dial').getBoundingClientRect().left) - r.getBoundingClientRect().right)})()");
+      ok(gap >= 0, w + 'px: ' + name + ' stays inside its column, clear of the dial (' + gap + 'px)'); } }
+  await size(1280, 860); await go('#/m/support');
   ok(await js("document.querySelector('#nav a[aria-current]').textContent") === 'Support the shield' && /Dave Algie/.test(await js("document.querySelector('.lede').textContent")), 'Support the shield has its own menu entry, and names Dave Algie');
   ok(await js("(()=>{const h=[...document.querySelectorAll('.offsite a')].map(a=>a.href); return h.length===10 && h.every(x=>new URL(x).protocol==='https:' && ['raeburnandutrechtshields.com','x.com','www.instagram.com','www.tiktok.com'].includes(new URL(x).hostname)) && h.some(x=>x.includes('support-us-merchandise')) && h.some(x=>x.includes('our-shield-bearers')) && h.some(x=>x.includes('x.com/RaeburnShield'))})()"), 'its ten links all go to Dave’s own site and accounts, shop and Shield Bearers included');
   ok(/#\/m\/support$/.test(await js("document.querySelector('footer a[data-to=support]').href")), 'the footer links to it too');

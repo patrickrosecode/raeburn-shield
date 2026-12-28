@@ -89,7 +89,7 @@
   var DAVE = 'https://raeburnandutrechtshields.com/';
   var BACK = [
     [DAVE + 'support-us-merchandise', 'Shop and donate', 'Mugs, hoodies, and donations toward having the shields made.'],
-    [DAVE + 'support-us-merchandise', 'Have your name engraved on a shield', 'Dave’s shop sells places in the silverwork of the Raeburn Shield and the Utrecht Shield.'],
+    [DAVE + 'support-us-merchandise', 'Have your name engraved on a shield', 'Dave’s shop will engrave your name on the Raeburn Shield or the Utrecht Shield.'],
     [DAVE + 'our-shield-bearers', 'Become a Shield Bearer', 'Any purchase or donation puts your name on the roll of honour.']];
   var FOLLOW = [
     ['https://x.com/RaeburnShield', '@RaeburnShield on X', 'Posting about a shield match? Tag @RaeburnShield.'],

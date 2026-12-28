@@ -1,7 +1,7 @@
 // Drives the real site in headless Chrome: screenshots, console errors and key interactions.
 const { spawn } = require('child_process'), fs = require('fs'), path = require('path');
 const out = process.argv[2], only = process.argv[3], url = process.env.SITE_URL || 'file://' + encodeURI(path.resolve(__dirname, '../site/index.html'));  // SITE_URL tests the live site
-const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + path.join(out, '../chrome'), '--no-first-run', '--hide-scrollbars', '--allow-file-access-from-files', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + path.join(out, '../chrome'), '--no-first-run', '--hide-scrollbars', '--allow-file-access-from-files', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--disable-features=IntensiveWakeUpThrottling', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
 const ws = new Promise((ok, no) => { let b = ''; chrome.stderr.on('data', d => { b += d; const m = b.match(/ws:\/\/\S+/); if (m) ok(m[0]); }); chrome.on('exit', () => no(new Error('chrome exited ' + b.slice(0, 300)))); });
 const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.exit(2); }, 280000);
 (async () => {
@@ -14,7 +14,7 @@ const kill = setTimeout(() => { console.log('timeout'); chrome.kill(); process.e
   const js = async x => { const r = await send('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
   const until = async (x, t = 4000) => { const a = Date.now(); while (Date.now() - a < t) { if (await js(x)) return true; } return false; };
   const size = (w, h, dark) => Promise.all([send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 700 }), send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: dark ? 'dark' : 'light' }] })]);
-  const go = async h => { await js(`new Promise(r=>{const f=()=>requestAnimationFrame(()=>requestAnimationFrame(r)); if(location.hash===${JSON.stringify(h)}) f(); else { addEventListener('hashchange',f,{once:true}); location.hash=${JSON.stringify(h)}; }})`); };
+  const go = async h => { await js(`new Promise(r=>{setTimeout(r,3000); const f=()=>{requestAnimationFrame(()=>requestAnimationFrame(r)); setTimeout(r,500)}; if(location.hash===${JSON.stringify(h)}) f(); else { addEventListener('hashchange',f,{once:true}); location.hash=${JSON.stringify(h)}; }})`); };
   const shot = async (name, full) => { const p = { format: 'png' }; if (full) { const m = await send('Page.getLayoutMetrics'); p.captureBeyondViewport = true; p.clip = { x: 0, y: 0, width: m.cssContentSize.width, height: Math.min(full, m.cssContentSize.height), scale: 1 }; } fs.writeFileSync(path.join(out, name + '.png'), Buffer.from((await send('Page.captureScreenshot', p)).data, 'base64')); };
   let bad = 0; const ok = (c, t) => { console.log((c ? 'ok   ' : 'FAIL ') + t); if (!c) bad++; };
   await size(1280, 860); await send('Page.navigate', { url }); await until("document.readyState==='complete' && !!document.querySelector('#who')"); await js('document.fonts.ready.then(()=>1)');
